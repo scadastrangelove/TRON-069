@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light">
 <link rel="icon" type="image/svg+xml" sizes="any" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cg transform='rotate(-10 16 16)'%3E%3Crect x='3.75' y='3.75' width='11' height='11' rx='3.5' fill='%237a63ea'/%3E%3Crect x='18.25' y='3.75' width='11' height='11' rx='3.5' fill='%238fb8ff'/%3E%3Crect x='3.75' y='18.25' width='11' height='11' rx='3.5' fill='%236fd0c8'/%3E%3Crect x='18.25' y='18.25' width='11' height='11' rx='3.5' fill='%23e3d9fb'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="canonical" href="https://scadastrangelove.github.io/TRON-069/">
 <title>TRON-069 by SCADA StrangeLove — A Global TR-069 Atlas</title>
 <meta name="description" content="TRON-069 by SCADA StrangeLove: a global atlas of TR-069/CWMP signatures, countries and operators built from dated Shodan aggregates.">
 <style>
@@ -859,7 +860,7 @@ dialog b{color:var(--ink)}
      <a href="https://github.com/scadastrangelove/genieacs/security/advisories/GHSA-q8c4-88vj-32ww" data-i18n="eco_s7_cr"></a>
     </dd>
    </dl>
-   <a href="https://github.com/scadastrangelove/TRON-069/blob/main/ACS-LANDSCAPE.md#scenario-tracker" data-i18n="eco_scenario_evidence"></a>
+   <a href="https://scadastrangelove.github.io/TRON-069/publications/bad-cpe.html#scenario-tracker" data-i18n="eco_scenario_evidence"></a>
   </section>
  </section>
 </section>
@@ -893,7 +894,7 @@ dialog b{color:var(--ink)}
  <div class="news-grid" id="newsGrid"></div>
 </section>
 
-<footer><span>TRON-069 by SCADA StrangeLove <b>·</b> <span data-i18n="footer_l">локальный исследовательский срез</span></span><span><span data-i18n="footer_r">пассивные агрегаты Shodan · без запросов к устройствам · OFFLINE READY</span></span></footer>
+<footer><a id="readerNews" href="https://scadastrangelove.github.io/TRON-069/publications/news-en.html" data-i18n="news_title">TR-069 news</a><a id="readerReports" href="https://scadastrangelove.github.io/TRON-069/publications/index.html" data-i18n="news_kind_disclosure">TR-069 public disclosures</a><span>TRON-069 by SCADA StrangeLove <b>·</b> <span data-i18n="footer_l">локальный исследовательский срез</span></span><span><span data-i18n="footer_r">пассивные агрегаты Shodan · без запросов к устройствам · OFFLINE READY</span></span></footer>
 </main>
 
 <dialog id="aboutDlg"><button class="iconbtn" id="aboutX" data-i18n-aria="close" style="position:absolute;top:12px;right:12px">×</button>
@@ -2121,8 +2122,10 @@ function sourcesHtml(items){
  const prefix=/\/atlas\/tr-atlas\.html$/.test(location.pathname||"")?"../":"";
  return `<span class="note source-links" style="display:block">${esc(t("sources_label"))}: `+items.map(item=>{
   if(!item.file||!/^[a-zA-Z0-9_./-]+$/.test(item.file)||item.file.split("/").some(p=>p===".."||!p))return "";
-  const href=prefix+item.file.split("/").map(encodeURIComponent).join("/")+(item.anchor?"#"+encodeURIComponent(item.anchor):"");
-  return `<a target="_blank" rel="noopener" href="${esc(href)}">${esc(item.title||item.file)}</a>`;
+  const key=item.file+(item.anchor?"#"+item.anchor:"");
+  const reader=DATA.readerRoutes?.[key];
+  const href=reader?prefix+"publications/"+reader:prefix+item.file.split("/").map(encodeURIComponent).join("/")+(item.anchor?"#"+encodeURIComponent(item.anchor):"");
+  return `<a target="_blank" rel="noopener" href="${esc(href)}">${esc(item.title||(reader?item.file.replace(/\.md$/,"").replaceAll("-"," "):item.file))}</a>`;
  }).filter(Boolean).join(" · ")+"</span>";
 }
 function variantHtml(slug){
@@ -3047,12 +3050,21 @@ function renderRelatedNews(){
  $('#relatedNewsGrid').innerHTML=rows.slice(0,3).map(({item,reasons})=>`<a class="related-news-card${newsImportant(item)?' important':''}" data-news-open="${esc(item.id)}" href="${esc(newsHref(item.id))}"><time datetime="${esc(item.date)}">${esc(newsDate(item.date))}</time><strong>${esc(newsText(item,'title'))}</strong><span class="news-relations" title="${esc(reasons.join(' · '))}">${esc(reasons.slice(0,3).join(' · '))}</span><span class="note">${esc(t('news_open'))} →</span></a>`).join('');
 }
 function renderNews(){
+ const prefix=/\/atlas\/tr-atlas\.html$/.test(location.pathname||"")?"../":"";
+ $('#readerNews').href=prefix+"publications/news-"+LANG+".html";
+ $('#readerReports').href=prefix+"publications/index.html";
+
+ function newsLinkUrl(link){
+  const source=link.url.replace("https://github.com/scadastrangelove/TRON-069/blob/main/","");
+  const reader=DATA.readerRoutes?.[source];
+  return reader?prefix+"publications/"+reader:link.url;
+ }
  let items=DATA.news||[];
  if(S.newsFilter==='related')items=relatedNewsItems().map(row=>row.item);
  else if(S.newsFilter!=='all')items=items.filter(item=>(item.kind==='fleet')===(S.newsFilter==='fleet'));
  $$('#newsFilters button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.newsFilter===S.newsFilter)));
  $('#newsEmpty').hidden=!!items.length;
- $('#newsGrid').innerHTML=items.map(item=>`<article class="news-card${newsImportant(item)?' important':''}${S.newsId===item.id?' news-selected':''}" id="news-${esc(item.id)}" tabindex="-1"><div class="news-meta">${item.pinned?`<span class="news-pin">${esc(t('news_pinned'))}</span>`:''}${newsImportant(item)?`<span class="news-important">${esc(t('news_important'))}</span>`:''}<time datetime="${esc(item.date)}">${esc(newsDate(item.date))}</time><span class="news-tag">${esc(t('news_kind_'+item.kind))}</span></div><h3>${esc(newsText(item,'title'))}</h3>${newsText(item,'body').split(/\n\n+/).map(p=>`<p>${esc(p)}</p>`).join('')}${newsRelations(item).length?`<div class="news-relations">${esc(t('news_related_to'))}: ${esc(newsRelations(item).join(' · '))}</div>`:''}${item.links?.length?`<div class="news-links">${item.links.map(link=>`<a href="${esc(link.url)}" target="_blank" rel="noopener">${esc(link.label)}</a>`).join('')}</div>`:''}${sourcesHtml(item.evidence)}<div class="news-links"><a data-news-open="${esc(item.id)}" href="${esc(newsHref(item.id))}">${esc(t('news_permalink'))} ↗</a></div>${item.view==='scenarios'?`<div class="actrow"><a class="btn soft" href="${esc(newsHref(item.id,'scenarios'))}">${esc(t('eco_scenarios'))} →</a></div>`:''}${item.view==='ecosystem'?`<div class="actrow"><button class="btn soft" ${item.ecosystem_node?`data-eco-open="${esc(item.ecosystem_node)}"`:"data-eco-news"}>${t('eco_news_link')}</button></div>`:''}${item.view==='wanted'?`<div class="actrow"><button class="btn soft" data-wanted-open>${t('wanted_news_link')}</button></div>`:''}</article>`).join('');
+ $('#newsGrid').innerHTML=items.map(item=>`<article class="news-card${newsImportant(item)?' important':''}${S.newsId===item.id?' news-selected':''}" id="news-${esc(item.id)}" tabindex="-1"><div class="news-meta">${item.pinned?`<span class="news-pin">${esc(t('news_pinned'))}</span>`:''}${newsImportant(item)?`<span class="news-important">${esc(t('news_important'))}</span>`:''}<time datetime="${esc(item.date)}">${esc(newsDate(item.date))}</time><span class="news-tag">${esc(t('news_kind_'+item.kind))}</span></div><h3>${esc(newsText(item,'title'))}</h3>${newsText(item,'body').split(/\n\n+/).map(p=>`<p>${esc(p)}</p>`).join('')}${newsRelations(item).length?`<div class="news-relations">${esc(t('news_related_to'))}: ${esc(newsRelations(item).join(' · '))}</div>`:''}${item.links?.length?`<div class="news-links">${item.links.map(link=>`<a href="${esc(newsLinkUrl(link))}" target="_blank" rel="noopener">${esc(link.label)}</a>`).join('')}</div>`:''}${sourcesHtml(item.evidence)}<div class="news-links"><a data-news-open="${esc(item.id)}" href="${esc(newsHref(item.id))}">${esc(t('news_permalink'))} ↗</a></div>${item.view==='scenarios'?`<div class="actrow"><a class="btn soft" href="${esc(newsHref(item.id,'scenarios'))}">${esc(t('eco_scenarios'))} →</a></div>`:''}${item.view==='ecosystem'?`<div class="actrow"><button class="btn soft" ${item.ecosystem_node?`data-eco-open="${esc(item.ecosystem_node)}"`:"data-eco-news"}>${t('eco_news_link')}</button></div>`:''}${item.view==='wanted'?`<div class="actrow"><button class="btn soft" data-wanted-open>${t('wanted_news_link')}</button></div>`:''}</article>`).join('');
  renderNewsTicker();
  renderRelatedNews();
 }

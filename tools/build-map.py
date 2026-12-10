@@ -3,6 +3,7 @@
 import argparse
 import csv
 import json
+import shutil
 import re
 from datetime import date
 from pathlib import Path
@@ -13,6 +14,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from collection_catalog import bind_facts, collected_facts
 from snapshot_history import snapshot_history, write_history
 from index_comparison import read_comparison
+from publications import build_news, documents, reader_routes
 from wanted import read_wanted, render_wanted
 from attribution import read_attributions, render_attributions
 from specimens import read_specimens, render_specimens
@@ -447,6 +449,16 @@ def build(snapshot, output_root=ROOT):
         raise ValueError('Template must contain exactly one DATA placeholder')
     if template.count('/*__UI__*/{}') != 1:
         raise ValueError('Template must contain exactly one UI placeholder')
+    docs = list(documents(ROOT))
+    routes = reader_routes(docs)
+    data['readerRoutes'] = routes
+    reader_out = output_root/'publications'
+    reader_out.mkdir(exist_ok=True, parents=True)
+    if output_root != ROOT:
+        for name in ['index.html', 'reader.css', *(slug+'.html' for _,slug,_,_ in docs)]:
+            shutil.copyfile(ROOT/'publications'/name, reader_out/name)
+        shutil.copyfile(ROOT/'sitemap.xml', output_root/'sitemap.xml')
+    build_news(reader_out, data['news'], routes)
     ui = json.dumps(read(ROOT/'data/ui-i18n.json'), ensure_ascii=False).replace('<', '\\u003c')
     template = template.replace('/*__UI__*/{}', ui)
     payload = json.dumps(data, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c').replace('\u2028','\\u2028').replace('\u2029','\\u2029')

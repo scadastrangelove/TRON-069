@@ -1,0 +1,53 @@
+{
+ "dork": "\"mini_httpd\" country:NC",
+ "total": 8,
+ "taken": "2026-11-30T23:28:47+00:00",
+ "run_id": "fb070c46-3656-443c-b038-76dd72addfe6",
+ "collection_status": "ok",
+ "requested_facets": "org:100,asn:100",
+ "facet_meta": {
+  "org": {
+   "values_returned": 4,
+   "covered": 8,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 2,
+   "covered": 8,
+   "remainder": 0
+  }
+ },
+ "countries": [],
+ "asn": [
+  {
+   "count": 7,
+   "value": "as56055"
+  },
+  {
+   "count": 1,
+   "value": "as56089"
+  }
+ ],
+ "ports": [],
+ "orgs": [
+  {
+   "count": 4,
+   "value": "MLS static pool"
+  },
+  {
+   "count": 2,
+   "value": "MLS dynamic pool"
+  },
+  {
+   "count": 1,
+   "value": "Broadband ADSL 250"
+  },
+  {
+   "count": 1,
+   "value": "MLS statik"
+  }
+ ],
+ "line": "mini_httpd (all ports)",
+ "line_id": "mini-httpd",
+ "cc": "NC"
+}

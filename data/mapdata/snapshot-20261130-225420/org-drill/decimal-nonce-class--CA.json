@@ -1,0 +1,61 @@
+{
+ "dork": "port:7547 \"algorithm=\\\"MD5\\\",qop=\\\"auth\\\"\" \"nonce=\\\"17\" country:CA",
+ "total": 7,
+ "taken": "2026-11-30T23:37:08+00:00",
+ "run_id": "fb070c46-3656-443c-b038-76dd72addfe6",
+ "collection_status": "ok",
+ "requested_facets": "org:100,asn:100",
+ "facet_meta": {
+  "org": {
+   "values_returned": 5,
+   "covered": 7,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 3,
+   "covered": 7,
+   "remainder": 0
+  }
+ },
+ "countries": [],
+ "asn": [
+  {
+   "count": 5,
+   "value": "as1403"
+  },
+  {
+   "count": 1,
+   "value": "as21949"
+  },
+  {
+   "count": 1,
+   "value": "as397545"
+  }
+ ],
+ "ports": [],
+ "orgs": [
+  {
+   "count": 3,
+   "value": "EBOX"
+  },
+  {
+   "count": 1,
+   "value": "B2B2C Inc"
+  },
+  {
+   "count": 1,
+   "value": "Beanfield Technologies Inc."
+  },
+  {
+   "count": 1,
+   "value": "Navigata Communications Limited"
+  },
+  {
+   "count": 1,
+   "value": "Purple Cow Internet Inc"
+  }
+ ],
+ "line": "decimal-nonce class",
+ "line_id": "decimal-nonce-class",
+ "cc": "CA"
+}

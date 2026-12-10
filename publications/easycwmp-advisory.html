@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EasyCwmp 1.8.6 security advisory | TRON-069</title><link rel="canonical" href="https://scadastrangelove.github.io/TRON-069/publications/easycwmp-advisory.html">
+<meta name="description" content="Published 22 November 2026 by Sergey Gordeychik, SCADA StrangeLove. We will publish the technical details on 1 December 2026."><link rel="stylesheet" href="reader.css"></head>
+<body><header><nav><a href="../index.html">TRON-069</a><a href="news-en.html">News</a><a href="index.html">Public disclosures</a></nav></header>
+<main><h1>EasyCwmp 1.8.6 security advisory</h1><p>Published 22 November 2026 by Sergey Gordeychik, SCADA StrangeLove.
+We will publish the technical details on <strong>1 December 2026</strong>.</p>
+<p>The research covered EasyCwmp 1.8.6 at upstream revision
+<a href="https://github.com/pivasoftware/easycwmp/tree/6094b8676bf59e25277958a8291d8fc673251311"><code>6094b86</code></a>.
+Integrators should review their firmware's actual build, configuration and patches.</p>
+<h2>How the agent establishes trust</h2>
+<p>The Auto Configuration Server (ACS) is authorized to manage the device.
+That trust depends on the device authenticating its peer. In the reviewed
+configuration, certificate verification is disabled by default. Changing the
+ACS URL to HTTPS alone leaves verification disabled (#6). The HTTP client
+also permits Basic authentication when the peer requests it (#3).</p>
+<p>These findings have distinct consequences. Missing certificate verification
+lets an active intermediary on the management connection impersonate the ACS.
+Basic authentication can then expose the device's ACS login to that peer.
+Impersonation changes the prerequisites for the parameter-handling and transfer
+findings below. An operator assessing them must account for an on-path attacker
+as well as compromise of the real ACS.</p>
+<h2>Findings and operator action</h2>
+<p>The numbers follow the original report to the maintainer.</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Finding</th>
+<th>Scope and impact</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>#1, #7, #8 · Management parameters and file transfers</td>
+<td>Unsafe handling of ACS-supplied parameters can lead to command execution with the agent's privileges. The transfer paths also lack independent content integrity checks and handle transfer arguments unsafely.</td>
+<td>Remove shell interpretation of management inputs, pass arguments separately, and verify the integrity and origin of updates before applying them.</td>
+</tr>
+<tr>
+<td>#2 · Connection Request authentication</td>
+<td>With the local Connection Request credentials unset, the listener accepts a request without authenticating the caller. This can trigger a management session. Example passwords are a separate configuration issue.</td>
+<td>Reject connection requests until credentials are configured. Restrict management ingress and verify the rejection behavior on a representative device.</td>
+</tr>
+<tr>
+<td>#3, #6 · ACS identity and credentials</td>
+<td>The default settings allow an unauthenticated peer to be treated as the operator's ACS. Basic authentication can expose reusable credentials to that peer.</td>
+<td>Require TLS chain and hostname validation. Verify rejection of an untrusted CA and a mismatched hostname. Restrict the authentication schemes allowed by the client.</td>
+</tr>
+<tr>
+<td>#4 · Local privilege escalation</td>
+<td>A local process can interfere with temporary files later consumed by a privileged operation. This path requires local access and works independently of ACS access.</td>
+<td>Create temporary files exclusively inside a private directory with restrictive ownership and permissions.</td>
+</tr>
+<tr>
+<td>#5 · Decoder bounds</td>
+<td>The review identified an out-of-bounds read. Testing established the read only. Information disclosure, privilege escalation and code execution remain unproven for this finding.</td>
+<td>Add bounds checks and cover the decoder with regression tests.</td>
+</tr>
+<tr>
+<td>#9, #10 · Reliability</td>
+<td>Startup can hang when a local dependency is unavailable. Some valid parameter strings fail to apply. The demonstrated consequences concern availability and correctness.</td>
+<td>Bound startup waits and test round-trip handling of valid parameter strings.</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Coordination</h2>
+<ul>
+<li><strong>8 October 2026.</strong> The reporter sent the findings to Piva Software and proposed a 45-day coordination window. The general contact mailbox returned SMTP 550 (mailbox unavailable).</li>
+<li><strong>10 October.</strong> The reporter forwarded the report to the vendor's sales contact.</li>
+<li><strong>21 October.</strong> CERT/CC declined to assign CVEs or coordinate the case (VU#937703).</li>
+<li><strong>22 November.</strong> The reporter published this advisory and sent the maintainer a final notice giving <strong>1 December 2026</strong> as the publication date for the technical details. As of 22 November, the reporter had received no vendor response or confirmation of a fix.</li>
+</ul>
+<p>This is an independent project advisory. The reviewed source revision is the
+scope of the report. Operators can use the checks above to assess their own
+firmware and backports.</p>
+<footer><a href="https://github.com/scadastrangelove/TRON-069/blob/main/EASY-CWMP-ADVISORY.md">Source on GitHub</a></footer></main></body></html>

@@ -1,0 +1,609 @@
+{
+ "dork": "port:7547 opaque \"dirname\"",
+ "total": 3990,
+ "taken": "2026-11-30T22:54:47+00:00",
+ "run_id": "fb070c46-3656-443c-b038-76dd72addfe6",
+ "collection_status": "ok",
+ "requested_facets": "country:250,asn:100,port:100",
+ "facet_meta": {
+  "country": {
+   "values_returned": 43,
+   "covered": 3990,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 100,
+   "covered": 3968,
+   "remainder": 22
+  },
+  "port": {
+   "values_returned": 1,
+   "covered": 3990,
+   "remainder": 0
+  }
+ },
+ "countries": [
+  {
+   "count": 1966,
+   "value": "TH"
+  },
+  {
+   "count": 611,
+   "value": "MA"
+  },
+  {
+   "count": 554,
+   "value": "IR"
+  },
+  {
+   "count": 136,
+   "value": "IT"
+  },
+  {
+   "count": 131,
+   "value": "TN"
+  },
+  {
+   "count": 118,
+   "value": "AR"
+  },
+  {
+   "count": 108,
+   "value": "ES"
+  },
+  {
+   "count": 53,
+   "value": "SY"
+  },
+  {
+   "count": 51,
+   "value": "SZ"
+  },
+  {
+   "count": 44,
+   "value": "BR"
+  },
+  {
+   "count": 36,
+   "value": "OM"
+  },
+  {
+   "count": 31,
+   "value": "LK"
+  },
+  {
+   "count": 23,
+   "value": "TW"
+  },
+  {
+   "count": 21,
+   "value": "IN"
+  },
+  {
+   "count": 12,
+   "value": "KW"
+  },
+  {
+   "count": 12,
+   "value": "LY"
+  },
+  {
+   "count": 11,
+   "value": "DZ"
+  },
+  {
+   "count": 11,
+   "value": "SE"
+  },
+  {
+   "count": 9,
+   "value": "LA"
+  },
+  {
+   "count": 5,
+   "value": "BO"
+  },
+  {
+   "count": 5,
+   "value": "CN"
+  },
+  {
+   "count": 4,
+   "value": "PS"
+  },
+  {
+   "count": 3,
+   "value": "AE"
+  },
+  {
+   "count": 3,
+   "value": "AM"
+  },
+  {
+   "count": 3,
+   "value": "AU"
+  },
+  {
+   "count": 3,
+   "value": "CO"
+  },
+  {
+   "count": 3,
+   "value": "CZ"
+  },
+  {
+   "count": 2,
+   "value": "BD"
+  },
+  {
+   "count": 2,
+   "value": "BG"
+  },
+  {
+   "count": 2,
+   "value": "DE"
+  },
+  {
+   "count": 2,
+   "value": "MR"
+  },
+  {
+   "count": 2,
+   "value": "PA"
+  },
+  {
+   "count": 2,
+   "value": "VN"
+  },
+  {
+   "count": 2,
+   "value": "ZA"
+  },
+  {
+   "count": 1,
+   "value": "BE"
+  },
+  {
+   "count": 1,
+   "value": "BT"
+  },
+  {
+   "count": 1,
+   "value": "FI"
+  },
+  {
+   "count": 1,
+   "value": "HK"
+  },
+  {
+   "count": 1,
+   "value": "NC"
+  },
+  {
+   "count": 1,
+   "value": "NO"
+  },
+  {
+   "count": 1,
+   "value": "NZ"
+  },
+  {
+   "count": 1,
+   "value": "PL"
+  },
+  {
+   "count": 1,
+   "value": "US"
+  }
+ ],
+ "asn": [
+  {
+   "count": 1942,
+   "value": "as23969"
+  },
+  {
+   "count": 608,
+   "value": "as36903"
+  },
+  {
+   "count": 453,
+   "value": "as58224"
+  },
+  {
+   "count": 135,
+   "value": "as3269"
+  },
+  {
+   "count": 105,
+   "value": "as12946"
+  },
+  {
+   "count": 99,
+   "value": "as2609"
+  },
+  {
+   "count": 53,
+   "value": "as29256"
+  },
+  {
+   "count": 51,
+   "value": "as19711"
+  },
+  {
+   "count": 46,
+   "value": "as17069"
+  },
+  {
+   "count": 36,
+   "value": "as28885"
+  },
+  {
+   "count": 32,
+   "value": "as43754"
+  },
+  {
+   "count": 31,
+   "value": "as9329"
+  },
+  {
+   "count": 28,
+   "value": "as327934"
+  },
+  {
+   "count": 23,
+   "value": "as22927"
+  },
+  {
+   "count": 23,
+   "value": "as3462"
+  },
+  {
+   "count": 22,
+   "value": "as16322"
+  },
+  {
+   "count": 21,
+   "value": "as42337"
+  },
+  {
+   "count": 17,
+   "value": "as11815"
+  },
+  {
+   "count": 16,
+   "value": "as138524"
+  },
+  {
+   "count": 12,
+   "value": "as21003"
+  },
+  {
+   "count": 12,
+   "value": "as3225"
+  },
+  {
+   "count": 11,
+   "value": "as36947"
+  },
+  {
+   "count": 10,
+   "value": "as52481"
+  },
+  {
+   "count": 9,
+   "value": "as131267"
+  },
+  {
+   "count": 9,
+   "value": "as266813"
+  },
+  {
+   "count": 8,
+   "value": "as197343"
+  },
+  {
+   "count": 8,
+   "value": "as269630"
+  },
+  {
+   "count": 7,
+   "value": "as267508"
+  },
+  {
+   "count": 7,
+   "value": "as45758"
+  },
+  {
+   "count": 5,
+   "value": "as25124"
+  },
+  {
+   "count": 5,
+   "value": "as262161"
+  },
+  {
+   "count": 5,
+   "value": "as62196"
+  },
+  {
+   "count": 4,
+   "value": "as12975"
+  },
+  {
+   "count": 4,
+   "value": "as17488"
+  },
+  {
+   "count": 4,
+   "value": "as262189"
+  },
+  {
+   "count": 4,
+   "value": "as31245"
+  },
+  {
+   "count": 4,
+   "value": "as39466"
+  },
+  {
+   "count": 3,
+   "value": "as24033"
+  },
+  {
+   "count": 3,
+   "value": "as25306"
+  },
+  {
+   "count": 3,
+   "value": "as262865"
+  },
+  {
+   "count": 3,
+   "value": "as27845"
+  },
+  {
+   "count": 3,
+   "value": "as4808"
+  },
+  {
+   "count": 3,
+   "value": "as5384"
+  },
+  {
+   "count": 3,
+   "value": "as6713"
+  },
+  {
+   "count": 2,
+   "value": "as1257"
+  },
+  {
+   "count": 2,
+   "value": "as16117"
+  },
+  {
+   "count": 2,
+   "value": "as18809"
+  },
+  {
+   "count": 2,
+   "value": "as264701"
+  },
+  {
+   "count": 2,
+   "value": "as267124"
+  },
+  {
+   "count": 2,
+   "value": "as268669"
+  },
+  {
+   "count": 2,
+   "value": "as269328"
+  },
+  {
+   "count": 2,
+   "value": "as270579"
+  },
+  {
+   "count": 2,
+   "value": "as28665"
+  },
+  {
+   "count": 2,
+   "value": "as29544"
+  },
+  {
+   "count": 2,
+   "value": "as31246"
+  },
+  {
+   "count": 2,
+   "value": "as3301"
+  },
+  {
+   "count": 2,
+   "value": "as33885"
+  },
+  {
+   "count": 2,
+   "value": "as35699"
+  },
+  {
+   "count": 2,
+   "value": "as37457"
+  },
+  {
+   "count": 2,
+   "value": "as4134"
+  },
+  {
+   "count": 2,
+   "value": "as41881"
+  },
+  {
+   "count": 2,
+   "value": "as50821"
+  },
+  {
+   "count": 2,
+   "value": "as52474"
+  },
+  {
+   "count": 2,
+   "value": "as7303"
+  },
+  {
+   "count": 2,
+   "value": "as7552"
+  },
+  {
+   "count": 2,
+   "value": "as9498"
+  },
+  {
+   "count": 1,
+   "value": "as10029"
+  },
+  {
+   "count": 1,
+   "value": "as12552"
+  },
+  {
+   "count": 1,
+   "value": "as12912"
+  },
+  {
+   "count": 1,
+   "value": "as131090"
+  },
+  {
+   "count": 1,
+   "value": "as13113"
+  },
+  {
+   "count": 1,
+   "value": "as132923"
+  },
+  {
+   "count": 1,
+   "value": "as13306"
+  },
+  {
+   "count": 1,
+   "value": "as133304"
+  },
+  {
+   "count": 1,
+   "value": "as133633"
+  },
+  {
+   "count": 1,
+   "value": "as134325"
+  },
+  {
+   "count": 1,
+   "value": "as134540"
+  },
+  {
+   "count": 1,
+   "value": "as135792"
+  },
+  {
+   "count": 1,
+   "value": "as137872"
+  },
+  {
+   "count": 1,
+   "value": "as151690"
+  },
+  {
+   "count": 1,
+   "value": "as153252"
+  },
+  {
+   "count": 1,
+   "value": "as174"
+  },
+  {
+   "count": 1,
+   "value": "as1759"
+  },
+  {
+   "count": 1,
+   "value": "as17665"
+  },
+  {
+   "count": 1,
+   "value": "as18024"
+  },
+  {
+   "count": 1,
+   "value": "as204834"
+  },
+  {
+   "count": 1,
+   "value": "as21473"
+  },
+  {
+   "count": 1,
+   "value": "as24309"
+  },
+  {
+   "count": 1,
+   "value": "as24560"
+  },
+  {
+   "count": 1,
+   "value": "as262427"
+  },
+  {
+   "count": 1,
+   "value": "as262600"
+  },
+  {
+   "count": 1,
+   "value": "as263151"
+  },
+  {
+   "count": 1,
+   "value": "as264295"
+  },
+  {
+   "count": 1,
+   "value": "as264692"
+  },
+  {
+   "count": 1,
+   "value": "as265097"
+  },
+  {
+   "count": 1,
+   "value": "as265274"
+  },
+  {
+   "count": 1,
+   "value": "as265275"
+  },
+  {
+   "count": 1,
+   "value": "as266874"
+  },
+  {
+   "count": 1,
+   "value": "as267382"
+  },
+  {
+   "count": 1,
+   "value": "as267404"
+  }
+ ],
+ "ports": [
+  {
+   "count": 3990,
+   "value": 7547
+  }
+ ],
+ "orgs": [],
+ "name": "junk realms"
+}

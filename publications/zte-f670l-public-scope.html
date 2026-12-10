@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ZTE F670L — public research and CVE scope, reviewed 22 November 2026 | TRON-069</title><link rel="canonical" href="https://scadastrangelove.github.io/TRON-069/publications/zte-f670l-public-scope.html">
+<meta name="description" content="We examined the stock firmware offline and tested factory-mode access in isolated emulation. We reported our findings to ZTE PSIRT on 12 October 2026 and received a technical response on 14 October."><link rel="stylesheet" href="reader.css"></head>
+<body><header><nav><a href="../index.html">TRON-069</a><a href="news-en.html">News</a><a href="index.html">Public disclosures</a></nav></header>
+<main><h1>ZTE F670L — public research and CVE scope, reviewed 22 November 2026</h1><a id="zte-f670l-v11-findings"></a>
+<h3>SCADA StrangeLove findings on F670L V1.1.20P3N4D</h3>
+<p>We examined the stock firmware offline and tested factory-mode access in
+isolated emulation. We reported our findings to ZTE PSIRT on <strong>12 October
+2026</strong> and received a technical response on <strong>14 October</strong>.</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Finding in the vendor report</th>
+<th>What we verified on this build</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>#1 · Factory-mode access</td>
+<td>We reproduced access to a privileged shell through the factory-mode login in isolated emulation.</td>
+</tr>
+<tr>
+<td>#3 · Stored secrets</td>
+<td>Offline inspection identified secrets embedded in the firmware's factory data store.</td>
+</tr>
+<tr>
+<td>#7 · TLS keys</td>
+<td>The image contained static TLS private key material. Use of this material for ACS client authentication remains unverified.</td>
+</tr>
+<tr>
+<td>#8 · Configuration backups</td>
+<td>The firmware contained the key used to encrypt configuration backups.</td>
+</tr>
+</tbody>
+</table></div>
+<h3>Independent review and CVE scope</h3>
+<p>On <strong>27 October</strong>, varun935 published an independent teardown of <strong>F670L
+V9.0.10P1N12A</strong> describing the same four areas. The two investigations provide
+evidence from different firmware generations.
+<a href="https://github.com/varun935/Zte-f670l-firmware-teardown/commits/5c76a7cf4859915bf7b454f0fa3cbcad608bef38/">Publication history</a>.</p>
+<p>The three ZTE CVE records published on 7 August list <strong>F689</strong> in the product
+field and seven <strong>ZXHN F680V9</strong> builds in the affected-version field.
+Coverage of F670L V1.1, F670L V9.0 and F6600P under those identifiers remains
+unconfirmed. Operators checking an inventory should match both the product and
+the firmware build against the vendor record.
+<a href="https://www.cve.org/CVERecord?id=CVE-2026-49006">CVE-2026-49006</a>,
+<a href="https://www.cve.org/CVERecord?id=CVE-2026-49007">CVE-2026-49007</a>,
+<a href="https://www.cve.org/CVERecord?id=CVE-2026-49008">CVE-2026-49008</a>.</p>
+<footer><a href="https://github.com/scadastrangelove/TRON-069/blob/main/PUBLIC-DISCLOSURES.md#zte-f670l-public-scope">Source on GitHub</a></footer></main></body></html>

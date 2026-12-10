@@ -112,6 +112,13 @@ Read [METHOD.md](METHOD.md) for the evidence model and limitations.
 
 ## Rebuild and test
 
+The [HTML disclosure library](publications/index.html) and the [news archive](publications/news-en.html)
+can be read without JavaScript. After editing a disclosure in
+`PUBLIC-DISCLOSURES.md`, `EASY-CWMP-ADVISORY.md` or `ACS-LANDSCAPE.md`,
+regenerate its reading edition and sitemap with `python3 tools/publications.py`
+(using `markdown-it-py==4.0.0` in your environment). Then run the normal atlas
+build below to refresh the news archives and links in both atlas entry points.
+
 Use Python 3.10+ and a current Node.js runtime. The builder and Count collector
 use the Python standard library. No Shodan credentials are needed to rebuild or
 test a saved dataset.

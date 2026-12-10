@@ -1,0 +1,57 @@
+{
+ "dork": "port:7170 realm=\"Gateway\"",
+ "total": 55499,
+ "taken": "2026-11-30T22:55:05+00:00",
+ "run_id": "fb070c46-3656-443c-b038-76dd72addfe6",
+ "collection_status": "ok",
+ "requested_facets": "country:250,asn:100,port:100",
+ "facet_meta": {
+  "country": {
+   "values_returned": 2,
+   "covered": 55499,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 3,
+   "covered": 55499,
+   "remainder": 0
+  },
+  "port": {
+   "values_returned": 1,
+   "covered": 55499,
+   "remainder": 0
+  }
+ },
+ "countries": [
+  {
+   "count": 55498,
+   "value": "IT"
+  },
+  {
+   "count": 1,
+   "value": "CN"
+  }
+ ],
+ "asn": [
+  {
+   "count": 55491,
+   "value": "as3269"
+  },
+  {
+   "count": 7,
+   "value": "as20580"
+  },
+  {
+   "count": 1,
+   "value": "as45090"
+  }
+ ],
+ "ports": [
+  {
+   "count": 55499,
+   "value": 7170
+  }
+ ],
+ "orgs": [],
+ "name": "Gateway realm"
+}

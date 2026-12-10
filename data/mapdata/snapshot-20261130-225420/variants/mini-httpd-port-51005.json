@@ -1,0 +1,244 @@
+{
+ "dork": "\"mini_httpd\" port:51005",
+ "total": 31,
+ "taken": "2026-11-30T23:49:32+00:00",
+ "run_id": "fb070c46-3656-443c-b038-76dd72addfe6",
+ "collection_status": "ok",
+ "requested_facets": "country:250,org:100,asn:100,port:100",
+ "facet_meta": {
+  "country": {
+   "values_returned": 16,
+   "covered": 31,
+   "remainder": 0
+  },
+  "org": {
+   "values_returned": 21,
+   "covered": 31,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 10,
+   "covered": 31,
+   "remainder": 0
+  },
+  "port": {
+   "values_returned": 1,
+   "covered": 31,
+   "remainder": 0
+  }
+ },
+ "countries": [
+  {
+   "count": 8,
+   "value": "US"
+  },
+  {
+   "count": 4,
+   "value": "SG"
+  },
+  {
+   "count": 3,
+   "value": "CN"
+  },
+  {
+   "count": 3,
+   "value": "DE"
+  },
+  {
+   "count": 2,
+   "value": "GB"
+  },
+  {
+   "count": 1,
+   "value": "AT"
+  },
+  {
+   "count": 1,
+   "value": "AU"
+  },
+  {
+   "count": 1,
+   "value": "CA"
+  },
+  {
+   "count": 1,
+   "value": "DK"
+  },
+  {
+   "count": 1,
+   "value": "FR"
+  },
+  {
+   "count": 1,
+   "value": "ID"
+  },
+  {
+   "count": 1,
+   "value": "IE"
+  },
+  {
+   "count": 1,
+   "value": "IL"
+  },
+  {
+   "count": 1,
+   "value": "IN"
+  },
+  {
+   "count": 1,
+   "value": "JP"
+  },
+  {
+   "count": 1,
+   "value": "ZA"
+  }
+ ],
+ "asn": [
+  {
+   "count": 9,
+   "value": "as16509"
+  },
+  {
+   "count": 7,
+   "value": "as63949"
+  },
+  {
+   "count": 3,
+   "value": "as22773"
+  },
+  {
+   "count": 3,
+   "value": "as45102"
+  },
+  {
+   "count": 2,
+   "value": "as14061"
+  },
+  {
+   "count": 2,
+   "value": "as20473"
+  },
+  {
+   "count": 2,
+   "value": "as55990"
+  },
+  {
+   "count": 1,
+   "value": "as37963"
+  },
+  {
+   "count": 1,
+   "value": "as57169"
+  },
+  {
+   "count": 1,
+   "value": "as9009"
+  }
+ ],
+ "ports": [
+  {
+   "count": 31,
+   "value": 51005
+  }
+ ],
+ "orgs": [
+  {
+   "count": 4,
+   "value": "Linode"
+  },
+  {
+   "count": 3,
+   "value": "Amazon Technologies Inc."
+  },
+  {
+   "count": 2,
+   "value": "Alibaba Cloud LLC"
+  },
+  {
+   "count": 2,
+   "value": "Cox Communications Inc."
+  },
+  {
+   "count": 2,
+   "value": "DigitalOcean, LLC"
+  },
+  {
+   "count": 2,
+   "value": "Huawei Public Cloud Service (Huawei Software Technologies Ltd.Co)"
+  },
+  {
+   "count": 2,
+   "value": "Linode, LLC"
+  },
+  {
+   "count": 1,
+   "value": "A100 ROW Inc"
+  },
+  {
+   "count": 1,
+   "value": "Akamai Technologies, Inc."
+  },
+  {
+   "count": 1,
+   "value": "Alibaba Cloud (Singapore) Private Limited"
+  },
+  {
+   "count": 1,
+   "value": "Aliyun Computing Co., LTD"
+  },
+  {
+   "count": 1,
+   "value": "Amazon Data Services Australia"
+  },
+  {
+   "count": 1,
+   "value": "Amazon Data Services Canada"
+  },
+  {
+   "count": 1,
+   "value": "Amazon Data Services France"
+  },
+  {
+   "count": 1,
+   "value": "Amazon Data Services India"
+  },
+  {
+   "count": 1,
+   "value": "Amazon Data Services South Africa"
+  },
+  {
+   "count": 1,
+   "value": "Cox Communications, LLC"
+  },
+  {
+   "count": 1,
+   "value": "EDIS GmbH"
+  },
+  {
+   "count": 1,
+   "value": "EDIS Infrastructure in Austria"
+  },
+  {
+   "count": 1,
+   "value": "TYO_VULTR_CUST"
+  },
+  {
+   "count": 1,
+   "value": "Vultr Holdings, LLC"
+  }
+ ],
+ "id": "mini-httpd-port-51005",
+ "parent": "mini-httpd",
+ "group": "legacy-http",
+ "label": {
+  "en": "All versions · port 51005",
+  "ru": "Все версии · порт 51005",
+  "es": "Todas las versiones · puerto 51005",
+  "zh": "所有版本 · 端口 51005"
+ },
+ "source": {
+  "file": "LEGACY-HTTP.md",
+  "anchor": "mini-httpd"
+ },
+ "denominator": null
+}

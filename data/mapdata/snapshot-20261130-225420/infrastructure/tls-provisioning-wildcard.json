@@ -1,0 +1,1525 @@
+{
+ "dork": "ssl.cert.subject.CN:*provisioning*",
+ "total": 3182,
+ "taken": "2026-11-30T23:50:05+00:00",
+ "run_id": "fb070c46-3656-443c-b038-76dd72addfe6",
+ "collection_status": "ok",
+ "requested_facets": "country:250,org:100,asn:100,port:100,ssl.cert.fingerprint:100",
+ "facet_meta": {
+  "country": {
+   "values_returned": 41,
+   "covered": 3182,
+   "remainder": 0
+  },
+  "org": {
+   "values_returned": 100,
+   "covered": 3122,
+   "remainder": 60
+  },
+  "asn": {
+   "values_returned": 100,
+   "covered": 3174,
+   "remainder": 8
+  },
+  "port": {
+   "values_returned": 26,
+   "covered": 3182,
+   "remainder": 0
+  },
+  "ssl.cert.fingerprint": {
+   "values_returned": 100,
+   "covered": 605,
+   "remainder": 2577
+  }
+ },
+ "countries": [
+  {
+   "count": 1167,
+   "value": "US"
+  },
+  {
+   "count": 209,
+   "value": "DE"
+  },
+  {
+   "count": 182,
+   "value": "IE"
+  },
+  {
+   "count": 151,
+   "value": "AU"
+  },
+  {
+   "count": 124,
+   "value": "JP"
+  },
+  {
+   "count": 105,
+   "value": "CA"
+  },
+  {
+   "count": 95,
+   "value": "CN"
+  },
+  {
+   "count": 91,
+   "value": "IN"
+  },
+  {
+   "count": 86,
+   "value": "GB"
+  },
+  {
+   "count": 68,
+   "value": "IT"
+  },
+  {
+   "count": 61,
+   "value": "KR"
+  },
+  {
+   "count": 57,
+   "value": "HK"
+  },
+  {
+   "count": 56,
+   "value": "NL"
+  },
+  {
+   "count": 56,
+   "value": "SG"
+  },
+  {
+   "count": 53,
+   "value": "FR"
+  },
+  {
+   "count": 52,
+   "value": "ES"
+  },
+  {
+   "count": 52,
+   "value": "ZA"
+  },
+  {
+   "count": 49,
+   "value": "MY"
+  },
+  {
+   "count": 47,
+   "value": "ID"
+  },
+  {
+   "count": 45,
+   "value": "BR"
+  },
+  {
+   "count": 45,
+   "value": "TH"
+  },
+  {
+   "count": 44,
+   "value": "CH"
+  },
+  {
+   "count": 44,
+   "value": "SE"
+  },
+  {
+   "count": 43,
+   "value": "IL"
+  },
+  {
+   "count": 41,
+   "value": "MX"
+  },
+  {
+   "count": 37,
+   "value": "TW"
+  },
+  {
+   "count": 35,
+   "value": "AE"
+  },
+  {
+   "count": 34,
+   "value": "NZ"
+  },
+  {
+   "count": 19,
+   "value": "SA"
+  },
+  {
+   "count": 9,
+   "value": "PL"
+  },
+  {
+   "count": 7,
+   "value": "RO"
+  },
+  {
+   "count": 4,
+   "value": "CZ"
+  },
+  {
+   "count": 3,
+   "value": "SK"
+  },
+  {
+   "count": 2,
+   "value": "AT"
+  },
+  {
+   "count": 2,
+   "value": "FI"
+  },
+  {
+   "count": 2,
+   "value": "HU"
+  },
+  {
+   "count": 1,
+   "value": "BD"
+  },
+  {
+   "count": 1,
+   "value": "IR"
+  },
+  {
+   "count": 1,
+   "value": "LV"
+  },
+  {
+   "count": 1,
+   "value": "NO"
+  },
+  {
+   "count": 1,
+   "value": "TR"
+  }
+ ],
+ "asn": [
+  {
+   "count": 2107,
+   "value": "as16509"
+  },
+  {
+   "count": 368,
+   "value": "as14618"
+  },
+  {
+   "count": 171,
+   "value": "as8075"
+  },
+  {
+   "count": 123,
+   "value": "as8987"
+  },
+  {
+   "count": 64,
+   "value": "as396982"
+  },
+  {
+   "count": 53,
+   "value": "as55960"
+  },
+  {
+   "count": 33,
+   "value": "as135629"
+  },
+  {
+   "count": 32,
+   "value": "as214101"
+  },
+  {
+   "count": 14,
+   "value": "as14061"
+  },
+  {
+   "count": 12,
+   "value": "as16276"
+  },
+  {
+   "count": 9,
+   "value": "as31472"
+  },
+  {
+   "count": 9,
+   "value": "as58593"
+  },
+  {
+   "count": 9,
+   "value": "as8070"
+  },
+  {
+   "count": 9,
+   "value": "as9605"
+  },
+  {
+   "count": 8,
+   "value": "as13335"
+  },
+  {
+   "count": 7,
+   "value": "as198091"
+  },
+  {
+   "count": 6,
+   "value": "as10879"
+  },
+  {
+   "count": 6,
+   "value": "as11374"
+  },
+  {
+   "count": 6,
+   "value": "as203427"
+  },
+  {
+   "count": 6,
+   "value": "as30848"
+  },
+  {
+   "count": 6,
+   "value": "as5384"
+  },
+  {
+   "count": 5,
+   "value": "as36351"
+  },
+  {
+   "count": 5,
+   "value": "as9009"
+  },
+  {
+   "count": 4,
+   "value": "as12570"
+  },
+  {
+   "count": 4,
+   "value": "as41495"
+  },
+  {
+   "count": 3,
+   "value": "as12025"
+  },
+  {
+   "count": 3,
+   "value": "as13524"
+  },
+  {
+   "count": 3,
+   "value": "as199332"
+  },
+  {
+   "count": 3,
+   "value": "as208681"
+  },
+  {
+   "count": 3,
+   "value": "as24940"
+  },
+  {
+   "count": 3,
+   "value": "as63949"
+  },
+  {
+   "count": 3,
+   "value": "as8069"
+  },
+  {
+   "count": 2,
+   "value": "as12874"
+  },
+  {
+   "count": 2,
+   "value": "as133950"
+  },
+  {
+   "count": 2,
+   "value": "as15451"
+  },
+  {
+   "count": 2,
+   "value": "as197540"
+  },
+  {
+   "count": 2,
+   "value": "as212221"
+  },
+  {
+   "count": 2,
+   "value": "as29468"
+  },
+  {
+   "count": 2,
+   "value": "as31898"
+  },
+  {
+   "count": 2,
+   "value": "as36329"
+  },
+  {
+   "count": 2,
+   "value": "as49635"
+  },
+  {
+   "count": 1,
+   "value": "as12312"
+  },
+  {
+   "count": 1,
+   "value": "as12508"
+  },
+  {
+   "count": 1,
+   "value": "as12876"
+  },
+  {
+   "count": 1,
+   "value": "as12902"
+  },
+  {
+   "count": 1,
+   "value": "as133159"
+  },
+  {
+   "count": 1,
+   "value": "as133966"
+  },
+  {
+   "count": 1,
+   "value": "as13536"
+  },
+  {
+   "count": 1,
+   "value": "as136557"
+  },
+  {
+   "count": 1,
+   "value": "as136907"
+  },
+  {
+   "count": 1,
+   "value": "as140417"
+  },
+  {
+   "count": 1,
+   "value": "as16006"
+  },
+  {
+   "count": 1,
+   "value": "as18637"
+  },
+  {
+   "count": 1,
+   "value": "as196928"
+  },
+  {
+   "count": 1,
+   "value": "as198319"
+  },
+  {
+   "count": 1,
+   "value": "as200940"
+  },
+  {
+   "count": 1,
+   "value": "as202675"
+  },
+  {
+   "count": 1,
+   "value": "as205727"
+  },
+  {
+   "count": 1,
+   "value": "as206362"
+  },
+  {
+   "count": 1,
+   "value": "as22952"
+  },
+  {
+   "count": 1,
+   "value": "as24539"
+  },
+  {
+   "count": 1,
+   "value": "as26327"
+  },
+  {
+   "count": 1,
+   "value": "as26650"
+  },
+  {
+   "count": 1,
+   "value": "as268976"
+  },
+  {
+   "count": 1,
+   "value": "as27495"
+  },
+  {
+   "count": 1,
+   "value": "as28669"
+  },
+  {
+   "count": 1,
+   "value": "as29695"
+  },
+  {
+   "count": 1,
+   "value": "as31034"
+  },
+  {
+   "count": 1,
+   "value": "as3209"
+  },
+  {
+   "count": 1,
+   "value": "as3356"
+  },
+  {
+   "count": 1,
+   "value": "as33846"
+  },
+  {
+   "count": 1,
+   "value": "as34177"
+  },
+  {
+   "count": 1,
+   "value": "as34568"
+  },
+  {
+   "count": 1,
+   "value": "as36100"
+  },
+  {
+   "count": 1,
+   "value": "as37239"
+  },
+  {
+   "count": 1,
+   "value": "as39394"
+  },
+  {
+   "count": 1,
+   "value": "as39458"
+  },
+  {
+   "count": 1,
+   "value": "as397635"
+  },
+  {
+   "count": 1,
+   "value": "as398216"
+  },
+  {
+   "count": 1,
+   "value": "as400910"
+  },
+  {
+   "count": 1,
+   "value": "as40858"
+  },
+  {
+   "count": 1,
+   "value": "as42473"
+  },
+  {
+   "count": 1,
+   "value": "as43388"
+  },
+  {
+   "count": 1,
+   "value": "as43515"
+  },
+  {
+   "count": 1,
+   "value": "as44486"
+  },
+  {
+   "count": 1,
+   "value": "as45588"
+  },
+  {
+   "count": 1,
+   "value": "as46601"
+  },
+  {
+   "count": 1,
+   "value": "as4766"
+  },
+  {
+   "count": 1,
+   "value": "as49544"
+  },
+  {
+   "count": 1,
+   "value": "as49795"
+  },
+  {
+   "count": 1,
+   "value": "as50673"
+  },
+  {
+   "count": 1,
+   "value": "as51088"
+  },
+  {
+   "count": 1,
+   "value": "as51167"
+  },
+  {
+   "count": 1,
+   "value": "as51561"
+  },
+  {
+   "count": 1,
+   "value": "as55701"
+  },
+  {
+   "count": 1,
+   "value": "as5578"
+  },
+  {
+   "count": 1,
+   "value": "as58927"
+  },
+  {
+   "count": 1,
+   "value": "as60631"
+  },
+  {
+   "count": 1,
+   "value": "as63290"
+  },
+  {
+   "count": 1,
+   "value": "as64006"
+  }
+ ],
+ "ports": [
+  {
+   "count": 3113,
+   "value": 443
+  },
+  {
+   "count": 18,
+   "value": 8883
+  },
+  {
+   "count": 11,
+   "value": 8443
+  },
+  {
+   "count": 6,
+   "value": 8081
+  },
+  {
+   "count": 3,
+   "value": 25
+  },
+  {
+   "count": 3,
+   "value": 444
+  },
+  {
+   "count": 3,
+   "value": 4443
+  },
+  {
+   "count": 2,
+   "value": 143
+  },
+  {
+   "count": 2,
+   "value": 447
+  },
+  {
+   "count": 2,
+   "value": 587
+  },
+  {
+   "count": 2,
+   "value": 993
+  },
+  {
+   "count": 2,
+   "value": 995
+  },
+  {
+   "count": 2,
+   "value": 9443
+  },
+  {
+   "count": 1,
+   "value": 21
+  },
+  {
+   "count": 1,
+   "value": 110
+  },
+  {
+   "count": 1,
+   "value": 442
+  },
+  {
+   "count": 1,
+   "value": 465
+  },
+  {
+   "count": 1,
+   "value": 636
+  },
+  {
+   "count": 1,
+   "value": 5432
+  },
+  {
+   "count": 1,
+   "value": 8000
+  },
+  {
+   "count": 1,
+   "value": 8089
+  },
+  {
+   "count": 1,
+   "value": 8140
+  },
+  {
+   "count": 1,
+   "value": 8448
+  },
+  {
+   "count": 1,
+   "value": 9091
+  },
+  {
+   "count": 1,
+   "value": 10000
+  },
+  {
+   "count": 1,
+   "value": 20202
+  }
+ ],
+ "orgs": [
+  {
+   "count": 839,
+   "value": "Amazon.com, Inc."
+  },
+  {
+   "count": 796,
+   "value": "Amazon Technologies Inc."
+  },
+  {
+   "count": 187,
+   "value": "Amazon Data Services Northern Virginia"
+  },
+  {
+   "count": 180,
+   "value": "Microsoft Corporation"
+  },
+  {
+   "count": 79,
+   "value": "A100 ROW GmbH"
+  },
+  {
+   "count": 65,
+   "value": "Google LLC"
+  },
+  {
+   "count": 47,
+   "value": "A100 ROW Inc"
+  },
+  {
+   "count": 45,
+   "value": "Amazon Data Services South Africa"
+  },
+  {
+   "count": 43,
+   "value": "Amazon Corporate Services Pty Ltd"
+  },
+  {
+   "count": 43,
+   "value": "Beijing Sinnet Technology Co., Ltd."
+  },
+  {
+   "count": 40,
+   "value": "Amazon Data Services India"
+  },
+  {
+   "count": 40,
+   "value": "Amazon Data Services Mexico"
+  },
+  {
+   "count": 40,
+   "value": "Infrastructure"
+  },
+  {
+   "count": 36,
+   "value": "Amazon Data Services Japan"
+  },
+  {
+   "count": 35,
+   "value": "Amazon Data Services Canada"
+  },
+  {
+   "count": 35,
+   "value": "Amazon Data Services UK"
+  },
+  {
+   "count": 34,
+   "value": "Amazon Data Services Ireland Limited"
+  },
+  {
+   "count": 33,
+   "value": "Ningxia West Cloud Data Technology Co.Ltd."
+  },
+  {
+   "count": 32,
+   "value": "Amazon Data Services European Sovereign Cloud GmbH"
+  },
+  {
+   "count": 32,
+   "value": "Amazon Data Services Malaysia"
+  },
+  {
+   "count": 30,
+   "value": "Amazon Data Services Osaka"
+  },
+  {
+   "count": 28,
+   "value": "Amazon Data Services Singapore"
+  },
+  {
+   "count": 26,
+   "value": "Amazon Data Services Sweden"
+  },
+  {
+   "count": 25,
+   "value": "Amazon Data Services Brazil"
+  },
+  {
+   "count": 24,
+   "value": "Amazon Data Services Chile"
+  },
+  {
+   "count": 22,
+   "value": "Amazon Data Services France"
+  },
+  {
+   "count": 14,
+   "value": "Amazon Data Services Australia"
+  },
+  {
+   "count": 14,
+   "value": "Amazon Data Services Jakarta"
+  },
+  {
+   "count": 14,
+   "value": "Amazon Data Services Spain"
+  },
+  {
+   "count": 13,
+   "value": "AWS Asia Pacific (Seoul) Region"
+  },
+  {
+   "count": 13,
+   "value": "Amazon Data Services Italy"
+  },
+  {
+   "count": 13,
+   "value": "DigitalOcean, LLC"
+  },
+  {
+   "count": 10,
+   "value": "Beijing Guanghuan Xinwang Digital Technology co.Ltd"
+  },
+  {
+   "count": 9,
+   "value": "Shanghai Blue Cloud Technology Co.,Ltd"
+  },
+  {
+   "count": 9,
+   "value": "VoiceHost Ltd"
+  },
+  {
+   "count": 8,
+   "value": "Amazon Data Services New Zealand"
+  },
+  {
+   "count": 8,
+   "value": "Cloudflare, Inc."
+  },
+  {
+   "count": 7,
+   "value": "Amazon Data Services Switzerland"
+  },
+  {
+   "count": 7,
+   "value": "NTT DoCoMo, Inc."
+  },
+  {
+   "count": 7,
+   "value": "e-Call Polska Sp. z o.o."
+  },
+  {
+   "count": 6,
+   "value": "Amazon Data Services Hong Kong"
+  },
+  {
+   "count": 6,
+   "value": "Amazon Data Services Israel"
+  },
+  {
+   "count": 6,
+   "value": "Amazon Data Services Taiwan"
+  },
+  {
+   "count": 6,
+   "value": "Comdesk GmbH"
+  },
+  {
+   "count": 6,
+   "value": "Panterra Networks, Inc."
+  },
+  {
+   "count": 6,
+   "value": "UnitedHealth Group Incorporated"
+  },
+  {
+   "count": 5,
+   "value": "Emirates Telecommunications Corporation"
+  },
+  {
+   "count": 5,
+   "value": "M247 Europe SRL"
+  },
+  {
+   "count": 5,
+   "value": "OVH SAS"
+  },
+  {
+   "count": 4,
+   "value": "Amazon Data Services Thailand"
+  },
+  {
+   "count": 4,
+   "value": "FTM S r l"
+  },
+  {
+   "count": 4,
+   "value": "Faelix Limited"
+  },
+  {
+   "count": 4,
+   "value": "IBM Cloud"
+  },
+  {
+   "count": 4,
+   "value": "Self Servis Ltd."
+  },
+  {
+   "count": 3,
+   "value": "Amazon Data Services UAE"
+  },
+  {
+   "count": 3,
+   "value": "Arrow Electronics"
+  },
+  {
+   "count": 3,
+   "value": "Idealo Internet GmbH"
+  },
+  {
+   "count": 3,
+   "value": "Iron Mountain Data Center"
+  },
+  {
+   "count": 2,
+   "value": "Ace Innovative Networks, Inc."
+  },
+  {
+   "count": 2,
+   "value": "Amazon Web Services, Elastic Compute Cloud, EC2, EU"
+  },
+  {
+   "count": 2,
+   "value": "CLOUDING CLOUDI NEXTGEN SL"
+  },
+  {
+   "count": 2,
+   "value": "ConneXon Telecom"
+  },
+  {
+   "count": 2,
+   "value": "DATEV eG"
+  },
+  {
+   "count": 2,
+   "value": "Hetzner Online GmbH"
+  },
+  {
+   "count": 2,
+   "value": "Hoopla Hosting Limited"
+  },
+  {
+   "count": 2,
+   "value": "Kwebbl B.V."
+  },
+  {
+   "count": 2,
+   "value": "Linode"
+  },
+  {
+   "count": 2,
+   "value": "Microsoft 272945 Brasil LTDA"
+  },
+  {
+   "count": 2,
+   "value": "OVH Ltd"
+  },
+  {
+   "count": 2,
+   "value": "PAT/NAT IP addresses POP 0101 for"
+  },
+  {
+   "count": 2,
+   "value": "Synopsys Inc."
+  },
+  {
+   "count": 2,
+   "value": "netcup GmbH"
+  },
+  {
+   "count": 2,
+   "value": "xdsl connectivity"
+  },
+  {
+   "count": 1,
+   "value": "A100 ROW SERVICOS DE DADOS BRASIL LTDA"
+  },
+  {
+   "count": 1,
+   "value": "A2B IP B.V."
+  },
+  {
+   "count": 1,
+   "value": "ADERTIS Kft."
+  },
+  {
+   "count": 1,
+   "value": "AT&T Enterprises, LLC"
+  },
+  {
+   "count": 1,
+   "value": "Akamai Technologies, Inc."
+  },
+  {
+   "count": 1,
+   "value": "Alpha Technologies Inc"
+  },
+  {
+   "count": 1,
+   "value": "Amazon Data Services Ireland Ltd"
+  },
+  {
+   "count": 1,
+   "value": "Anexia Cloud Solutions GmbH"
+  },
+  {
+   "count": 1,
+   "value": "Apple Inc."
+  },
+  {
+   "count": 1,
+   "value": "Arcor AG & Co KG Network Operation Center"
+  },
+  {
+   "count": 1,
+   "value": "Aruba S.p.A. - Cloud Services Farm2"
+  },
+  {
+   "count": 1,
+   "value": "Aruba S.p.A. - Cloud Services PL1"
+  },
+  {
+   "count": 1,
+   "value": "Avancem amb Voste S.L."
+  },
+  {
+   "count": 1,
+   "value": "BTCL corporate customer"
+  },
+  {
+   "count": 1,
+   "value": "CCI Communications LLC"
+  },
+  {
+   "count": 1,
+   "value": "Chaparral CableVision"
+  },
+  {
+   "count": 1,
+   "value": "Cloudli Communications Corp."
+  },
+  {
+   "count": 1,
+   "value": "Cnergee Cloud Technology Solutions LLP"
+  },
+  {
+   "count": 1,
+   "value": "ConnectingBytes GmbH"
+  },
+  {
+   "count": 1,
+   "value": "Contabo GmbH"
+  },
+  {
+   "count": 1,
+   "value": "Crosstel Inc"
+  },
+  {
+   "count": 1,
+   "value": "DUB7 EC2"
+  },
+  {
+   "count": 1,
+   "value": "Datalock Rainside Network"
+  },
+  {
+   "count": 1,
+   "value": "Dataport AoR"
+  },
+  {
+   "count": 1,
+   "value": "Digifoon Group B.V."
+  },
+  {
+   "count": 1,
+   "value": "DigitalOcean London"
+  },
+  {
+   "count": 1,
+   "value": "EMIRATES TELECOMMUNICATIONS GROUP COMPANY (ETISALAT GROUP) PJSC"
+  }
+ ],
+ "id": "tls-provisioning-wildcard",
+ "group": "management-infrastructure",
+ "label": {
+  "en": "Provisioning · wildcard baseline",
+  "ru": "Provisioning · все совпадения по маске",
+  "es": "Provisioning · total por patrón",
+  "zh": "Provisioning · 通配符基线"
+ },
+ "source": {
+  "file": "MANAGEMENT-INFRASTRUCTURE.md"
+ },
+ "classification": "broad-discovery",
+ "fingerprints": [
+  {
+   "count": 58,
+   "value": "46fddedb49a0137ed4722de7e93f7a3f8c47bb2b"
+  },
+  {
+   "count": 24,
+   "value": "ecb02717045f58b74595f9d5906006c9ac39fd7b"
+  },
+  {
+   "count": 17,
+   "value": "1ad738ec9ab2b300ea8f997624285d055e2042d2"
+  },
+  {
+   "count": 9,
+   "value": "36e2fac8050ce53a03fb118f0bf07ffaff8ffa2a"
+  },
+  {
+   "count": 9,
+   "value": "46a2ef50091b9219dda34745bb2ebb489b2b0b83"
+  },
+  {
+   "count": 9,
+   "value": "59d699f97e3334e53929ac10878139863eaec640"
+  },
+  {
+   "count": 8,
+   "value": "3bf7a9d446978a9efa357ce91f847ff689cfaa7f"
+  },
+  {
+   "count": 8,
+   "value": "d627bafbe31beabe8b85a7dfe4b51c20b6f87ba8"
+  },
+  {
+   "count": 7,
+   "value": "0858f52a236662a0a06240e6264ceac70dfd4181"
+  },
+  {
+   "count": 7,
+   "value": "13380d9c00e28c524ef28736cd8f2f2cfd7343a3"
+  },
+  {
+   "count": 7,
+   "value": "1ec214fb34c7fa999ad3d7ba3a01fcf36088fe17"
+  },
+  {
+   "count": 7,
+   "value": "2fff82b637739a1fc12103ffcfbe5988cab6b50b"
+  },
+  {
+   "count": 7,
+   "value": "6ffcdbafe238269a7c9ad1526123a0ec901f378b"
+  },
+  {
+   "count": 7,
+   "value": "e6b3fec7d9707ed5cd6223705f0e9ee865112cbc"
+  },
+  {
+   "count": 7,
+   "value": "f5373cededc4425c9692cd07a495dbe3115bd0b8"
+  },
+  {
+   "count": 6,
+   "value": "02a9d0de9b743496ad98b4002df5b964859e6a42"
+  },
+  {
+   "count": 6,
+   "value": "0548491786eaaaa919c993100c44bec7da43de38"
+  },
+  {
+   "count": 6,
+   "value": "0662859757a780b13e98238534503250fbf078e0"
+  },
+  {
+   "count": 6,
+   "value": "08e681f443deb05fcddb419bf6cf9dd1ebcb58bf"
+  },
+  {
+   "count": 6,
+   "value": "0baef499fc0905cc770fe6ae595ba98490f0f725"
+  },
+  {
+   "count": 6,
+   "value": "1343e93f9e8d94c24fb013141583a11b8ab1cf4b"
+  },
+  {
+   "count": 6,
+   "value": "265fbff2238679f54e9567e927a611f9bf1b18af"
+  },
+  {
+   "count": 6,
+   "value": "2a73b68e2131b3adfdd244e76ddffe6ca82a0737"
+  },
+  {
+   "count": 6,
+   "value": "37d00ab28becbbc6d3e702ebfe13abbf89dfad88"
+  },
+  {
+   "count": 6,
+   "value": "395cc9f84f1242a53e8f22283c2019e278f6d2af"
+  },
+  {
+   "count": 6,
+   "value": "3a11b99776a22be7bb5684bf3832213a4a54d5d3"
+  },
+  {
+   "count": 6,
+   "value": "4a4f5d34327576e5b762ce9bf21a7c6fec820c6f"
+  },
+  {
+   "count": 6,
+   "value": "51f375213ce96680eaf4946769e9532e1f00b76d"
+  },
+  {
+   "count": 6,
+   "value": "54bee82ec617b259402a7c43c19c1b8fca413892"
+  },
+  {
+   "count": 6,
+   "value": "5dbcdb533a4da99898658f6532dc09d87af1412c"
+  },
+  {
+   "count": 6,
+   "value": "69806328d7a3c91496826ae7de1441da1098d2af"
+  },
+  {
+   "count": 6,
+   "value": "6d8ff8cedc2736898134931e29bc30bbb352fed7"
+  },
+  {
+   "count": 6,
+   "value": "724401daf49f4178ab59ce837091d1af279fb6c2"
+  },
+  {
+   "count": 6,
+   "value": "75ed3dde7ed2dc2d67e3b3d5999837056df4f6d6"
+  },
+  {
+   "count": 6,
+   "value": "76c843b72b94aff56aeb4061ae5b9e8ac8346f75"
+  },
+  {
+   "count": 6,
+   "value": "8657d94a9a88c2bf828196fe855fa86a03fd10a5"
+  },
+  {
+   "count": 6,
+   "value": "86763c4f9cadddba6322374515fbe7d3d3b525ce"
+  },
+  {
+   "count": 6,
+   "value": "e187fe4b7d56a9e84ee6e889adef14a7a4781411"
+  },
+  {
+   "count": 5,
+   "value": "07059c02ea532fc6cdd8e5b8de6b5f430567a2a2"
+  },
+  {
+   "count": 5,
+   "value": "0770cfc3a5772ca8e9c68877cd156265df034f3d"
+  },
+  {
+   "count": 5,
+   "value": "099c2881c7f82ea0912c1cff8f01f96b66f7c08d"
+  },
+  {
+   "count": 5,
+   "value": "09c3eb229343c25474e777b5e58f89943a465232"
+  },
+  {
+   "count": 5,
+   "value": "0d3a5e6990e7556b6ee2b0e33df5779f65194709"
+  },
+  {
+   "count": 5,
+   "value": "0d657c897fb6fb9ad53fd28aad9f7cbc889fc26a"
+  },
+  {
+   "count": 5,
+   "value": "18f54f654e6212e8ffae5096590d403456692825"
+  },
+  {
+   "count": 5,
+   "value": "190a90e35513984e00aad5b5e96700eb53c52537"
+  },
+  {
+   "count": 5,
+   "value": "1d1ccb8d26f5f7c706dfb5281b795d1293cbf968"
+  },
+  {
+   "count": 5,
+   "value": "2789464022a99dc5685b4a606462c3ad36d4db79"
+  },
+  {
+   "count": 5,
+   "value": "281074641f7e9dc664807ba9af75bf44611e4023"
+  },
+  {
+   "count": 5,
+   "value": "28617d76d2fb56ecab91d0c67c278dd8721703b0"
+  },
+  {
+   "count": 5,
+   "value": "34b74e7bd898abc3ea0e13a2f19fd73034bf40c0"
+  },
+  {
+   "count": 5,
+   "value": "39c8016f51065fa1571d20a80d0472cf25c9aaa2"
+  },
+  {
+   "count": 5,
+   "value": "3ffbf29a0a4615bdf1a732a1dd1298c7e929fa0c"
+  },
+  {
+   "count": 5,
+   "value": "410447f31cf069570fa4d07c4cbccb6aae751b51"
+  },
+  {
+   "count": 5,
+   "value": "5603e79bf65de6d8e57bff267dcafbd1973b10dd"
+  },
+  {
+   "count": 5,
+   "value": "621555450d58359320336ed6781690877ca15e8f"
+  },
+  {
+   "count": 5,
+   "value": "642539026c5b517446c58018df713987e2bdd0ac"
+  },
+  {
+   "count": 5,
+   "value": "6c30207f71c1674da34dfbe5bc4bd859fa10b67a"
+  },
+  {
+   "count": 5,
+   "value": "702798f74584cc19086d4a267c49de81f29ce372"
+  },
+  {
+   "count": 5,
+   "value": "742522fee04fc4b33c5caed8fce627050a3637c4"
+  },
+  {
+   "count": 5,
+   "value": "7718a20ffaad8853dae3db9f88e1e5ed0f9eef36"
+  },
+  {
+   "count": 5,
+   "value": "7a9ef66e6414793d6b21bff48da4f6e8abf582a8"
+  },
+  {
+   "count": 5,
+   "value": "7da7bbac66911a685bccecec63c57a3a5abdacd9"
+  },
+  {
+   "count": 5,
+   "value": "81bbcb9d7821b4f3a831c2b4ef6e8147e2ad550a"
+  },
+  {
+   "count": 5,
+   "value": "8220d0f6a1455a69b4c1ae3cc946e7b3aa39611d"
+  },
+  {
+   "count": 5,
+   "value": "846bc1552e3688cddb15ba9e539bf231b3a562c4"
+  },
+  {
+   "count": 4,
+   "value": "087e7a428a40a89e26deeddcedc3ac51fb606089"
+  },
+  {
+   "count": 4,
+   "value": "0955949c0a656d2c9d9cad3a3d4f3825ed48a4b2"
+  },
+  {
+   "count": 4,
+   "value": "0bfb42936ff473ade0978c1f98b2938117b900db"
+  },
+  {
+   "count": 4,
+   "value": "0c0f32d2bbd88245eba8611d2dbaeb1b36df5edb"
+  },
+  {
+   "count": 4,
+   "value": "0c1dacb92029dda45a976ba8e436a4572e99165a"
+  },
+  {
+   "count": 4,
+   "value": "0e627957e3f5ac8af3b33a757ce07ed5c87a30b3"
+  },
+  {
+   "count": 4,
+   "value": "1118043644a39c6ad196d001671933341d6a18f2"
+  },
+  {
+   "count": 4,
+   "value": "205b979b56357f68d7e3721d0efcf5a847c2a964"
+  },
+  {
+   "count": 4,
+   "value": "246078518ac83ecfd9329041904b1b4075d1a6a9"
+  },
+  {
+   "count": 4,
+   "value": "275654a1c946fb767cd58f0f8440ae8df4c522b3"
+  },
+  {
+   "count": 4,
+   "value": "2c2cde76c6a3713f07af7e0ab238482911c65fd6"
+  },
+  {
+   "count": 4,
+   "value": "3a36bbb8ae0e34b05404ca15d57e73eea18dbd7c"
+  },
+  {
+   "count": 4,
+   "value": "3b088cc3b2901d819ddd68a6f2bf2c30aea6f89c"
+  },
+  {
+   "count": 4,
+   "value": "3b9f8b5e1fab3878162ed9061b596b28087b953a"
+  },
+  {
+   "count": 4,
+   "value": "3d5959ca62038979e63fa7ed22f71ef54667b03d"
+  },
+  {
+   "count": 4,
+   "value": "415d350c03b52db4a862abe4dfe068ca7d409908"
+  },
+  {
+   "count": 4,
+   "value": "4612431a55519c844b21697eba9654e3d7c61a3c"
+  },
+  {
+   "count": 4,
+   "value": "48c3516ff37f353f8bc76d4fdb8c4a89dda764b0"
+  },
+  {
+   "count": 4,
+   "value": "4ad7665c96907ca89ceac19d1a6b2d8f0adb43bc"
+  },
+  {
+   "count": 4,
+   "value": "4d983291294f20657586444e900ed4734346cdb2"
+  },
+  {
+   "count": 4,
+   "value": "508b3d39093b446a6b3b1760ba13306a740c0a27"
+  },
+  {
+   "count": 4,
+   "value": "5205f77fac0a2f85d81c85c4f8f25b98b0e79455"
+  },
+  {
+   "count": 4,
+   "value": "535960feee7963b34f85b7ff35457190ae163633"
+  },
+  {
+   "count": 4,
+   "value": "56dde8cf800adf28a0deb38afe5216145bb2d98b"
+  },
+  {
+   "count": 4,
+   "value": "572c8ac3f1b44d76e92845cd7724320375658ede"
+  },
+  {
+   "count": 4,
+   "value": "58c523c9e02d7459f32b5759c259ce1f8233b148"
+  },
+  {
+   "count": 4,
+   "value": "5e8b4a4cce560817acd9a3381f5a9d54deeb7ad3"
+  },
+  {
+   "count": 4,
+   "value": "5f405c0ca7f02d7cae0f77ee9839d3fe4c96e2cd"
+  },
+  {
+   "count": 4,
+   "value": "615b0516673d4550a1f6518a4506ed1809c4d78d"
+  },
+  {
+   "count": 4,
+   "value": "6b9239f6848112094df71e862ac3412e7eea9d16"
+  },
+  {
+   "count": 4,
+   "value": "6e4ab8f0f55fd87605a12f7b052ef00a05e74285"
+  },
+  {
+   "count": 4,
+   "value": "6f2098e5177b21af1ebeeabe9e6ad4ec1f6053f3"
+  },
+  {
+   "count": 4,
+   "value": "786681b2e749e8df11dca40c241cd0c5a0d830c9"
+  },
+  {
+   "count": 4,
+   "value": "8043095cd0b7a8ee60eda780dcb1f6c75c5a9670"
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "dork": "\"TI CPE Authentication\"",
+ "total": 30142,
+ "taken": "2026-11-30T22:55:04+00:00",
+ "run_id": "fb070c46-3656-443c-b038-76dd72addfe6",
+ "collection_status": "ok",
+ "requested_facets": "country:250,asn:100,port:100",
+ "facet_meta": {
+  "country": {
+   "values_returned": 4,
+   "covered": 30142,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 8,
+   "covered": 30142,
+   "remainder": 0
+  },
+  "port": {
+   "values_returned": 1,
+   "covered": 30142,
+   "remainder": 0
+  }
+ },
+ "countries": [
+  {
+   "count": 30139,
+   "value": "IT"
+  },
+  {
+   "count": 1,
+   "value": "TR"
+  },
+  {
+   "count": 1,
+   "value": "UA"
+  },
+  {
+   "count": 1,
+   "value": "ZA"
+  }
+ ],
+ "asn": [
+  {
+   "count": 30095,
+   "value": "as3269"
+  },
+  {
+   "count": 33,
+   "value": "as1267"
+  },
+  {
+   "count": 8,
+   "value": "as20580"
+  },
+  {
+   "count": 2,
+   "value": "as24608"
+  },
+  {
+   "count": 1,
+   "value": "as327782"
+  },
+  {
+   "count": 1,
+   "value": "as47331"
+  },
+  {
+   "count": 1,
+   "value": "as49824"
+  },
+  {
+   "count": 1,
+   "value": "as5602"
+  }
+ ],
+ "ports": [
+  {
+   "count": 30142,
+   "value": 7170
+  }
+ ],
+ "orgs": [],
+ "name": "TI CPE Authentication"
+}

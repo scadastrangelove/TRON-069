@@ -1,0 +1,83 @@
+{
+ "dork": "\"CWMP-Agent\" country:TN",
+ "total": 21163,
+ "taken": "2026-11-30T23:48:25+00:00",
+ "run_id": "fb070c46-3656-443c-b038-76dd72addfe6",
+ "collection_status": "ok",
+ "requested_facets": "country:250,org:100,asn:100,port:100",
+ "facet_meta": {
+  "country": {
+   "values_returned": 1,
+   "covered": 21163,
+   "remainder": 0
+  },
+  "org": {
+   "values_returned": 3,
+   "covered": 21163,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 2,
+   "covered": 21163,
+   "remainder": 0
+  },
+  "port": {
+   "values_returned": 2,
+   "covered": 21163,
+   "remainder": 0
+  }
+ },
+ "countries": [
+  {
+   "count": 21163,
+   "value": "TN"
+  }
+ ],
+ "asn": [
+  {
+   "count": 19888,
+   "value": "as37492"
+  },
+  {
+   "count": 1275,
+   "value": "as37693"
+  }
+ ],
+ "ports": [
+  {
+   "count": 19888,
+   "value": 7547
+  },
+  {
+   "count": 1275,
+   "value": 51005
+  }
+ ],
+ "orgs": [
+  {
+   "count": 18568,
+   "value": "Orange Tunisie - Orange Tunisie"
+  },
+  {
+   "count": 1478,
+   "value": "ATI - Agence Tunisienne Internet"
+  },
+  {
+   "count": 1117,
+   "value": "OOREDOO TUNISIE SA - OOREDOO TUNISIE SA"
+  }
+ ],
+ "id": "fact-cwmp-agent-orange-tunisie-55b1ab5cd8",
+ "parent": "cwmp-agent-orange-tunisie",
+ "group": "facts",
+ "label": {
+  "ru": "карман Orange Tunisie",
+  "en": "Orange Tunisie subset",
+  "es": "Subconjunto Orange Tunisie",
+  "zh": "Orange Tunisie 子集"
+ },
+ "source": {
+  "file": "NOTES.md"
+ },
+ "denominator": null
+}

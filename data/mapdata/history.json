@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "timezone": "UTC",
- "latest_complete": "snapshot-20261121-205315",
+ "latest_complete": "snapshot-20261130-225420",
  "snapshots": [
   {
    "snapshot": "snapshot-20261008-1451",
@@ -464,6 +464,30 @@
     "scope": "all",
     "expected": 2806,
     "completed": 2806,
+    "pending": 0,
+    "org_limit": 100,
+    "asn_limit": 100
+   },
+   "research_queries": {
+    "expected": 142,
+    "completed": 142,
+    "pending": 0
+   }
+  },
+  {
+   "snapshot": "snapshot-20261130-225420",
+   "status": "complete",
+   "started_at": "2026-11-30T22:54:20+00:00",
+   "completed_at": "2026-11-30T23:50:09+00:00",
+   "updated_at": "2026-11-30T23:50:09+00:00",
+   "source_snapshot": null,
+   "mode": "full",
+   "errors": 0,
+   "lines": 55,
+   "operator_pairs": {
+    "scope": "all",
+    "expected": 2788,
+    "completed": 2788,
     "pending": 0,
     "org_limit": 100,
     "asn_limit": 100

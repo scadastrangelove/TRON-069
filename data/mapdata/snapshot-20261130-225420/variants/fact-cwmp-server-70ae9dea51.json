@@ -1,0 +1,1259 @@
+{
+ "dork": "\"cwmp server\"",
+ "total": 89199,
+ "taken": "2026-11-30T23:48:32+00:00",
+ "run_id": "fb070c46-3656-443c-b038-76dd72addfe6",
+ "collection_status": "ok",
+ "requested_facets": "country:250,org:100,asn:100,port:100",
+ "facet_meta": {
+  "country": {
+   "values_returned": 90,
+   "covered": 89199,
+   "remainder": 0
+  },
+  "org": {
+   "values_returned": 100,
+   "covered": 63781,
+   "remainder": 25418
+  },
+  "asn": {
+   "values_returned": 100,
+   "covered": 66949,
+   "remainder": 22250
+  },
+  "port": {
+   "values_returned": 12,
+   "covered": 89199,
+   "remainder": 0
+  }
+ },
+ "countries": [
+  {
+   "count": 25750,
+   "value": "BR"
+  },
+  {
+   "count": 19192,
+   "value": "UA"
+  },
+  {
+   "count": 10344,
+   "value": "ZA"
+  },
+  {
+   "count": 9952,
+   "value": "TW"
+  },
+  {
+   "count": 6667,
+   "value": "BY"
+  },
+  {
+   "count": 2537,
+   "value": "AR"
+  },
+  {
+   "count": 1913,
+   "value": "PL"
+  },
+  {
+   "count": 1450,
+   "value": "CZ"
+  },
+  {
+   "count": 1426,
+   "value": "IN"
+  },
+  {
+   "count": 1287,
+   "value": "IT"
+  },
+  {
+   "count": 998,
+   "value": "BG"
+  },
+  {
+   "count": 871,
+   "value": "RU"
+  },
+  {
+   "count": 747,
+   "value": "PS"
+  },
+  {
+   "count": 721,
+   "value": "HU"
+  },
+  {
+   "count": 590,
+   "value": "AL"
+  },
+  {
+   "count": 568,
+   "value": "LT"
+  },
+  {
+   "count": 530,
+   "value": "SK"
+  },
+  {
+   "count": 376,
+   "value": "ES"
+  },
+  {
+   "count": 309,
+   "value": "KH"
+  },
+  {
+   "count": 257,
+   "value": "BD"
+  },
+  {
+   "count": 242,
+   "value": "UZ"
+  },
+  {
+   "count": 227,
+   "value": "AT"
+  },
+  {
+   "count": 197,
+   "value": "KZ"
+  },
+  {
+   "count": 196,
+   "value": "TH"
+  },
+  {
+   "count": 189,
+   "value": "SE"
+  },
+  {
+   "count": 159,
+   "value": "PY"
+  },
+  {
+   "count": 156,
+   "value": "HK"
+  },
+  {
+   "count": 145,
+   "value": "CY"
+  },
+  {
+   "count": 111,
+   "value": "RO"
+  },
+  {
+   "count": 102,
+   "value": "VE"
+  },
+  {
+   "count": 100,
+   "value": "EC"
+  },
+  {
+   "count": 94,
+   "value": "GB"
+  },
+  {
+   "count": 91,
+   "value": "US"
+  },
+  {
+   "count": 57,
+   "value": "FR"
+  },
+  {
+   "count": 54,
+   "value": "VN"
+  },
+  {
+   "count": 53,
+   "value": "FI"
+  },
+  {
+   "count": 41,
+   "value": "MX"
+  },
+  {
+   "count": 40,
+   "value": "MY"
+  },
+  {
+   "count": 34,
+   "value": "KW"
+  },
+  {
+   "count": 34,
+   "value": "NA"
+  },
+  {
+   "count": 33,
+   "value": "KG"
+  },
+  {
+   "count": 29,
+   "value": "IE"
+  },
+  {
+   "count": 27,
+   "value": "CA"
+  },
+  {
+   "count": 26,
+   "value": "AU"
+  },
+  {
+   "count": 26,
+   "value": "DE"
+  },
+  {
+   "count": 25,
+   "value": "CO"
+  },
+  {
+   "count": 25,
+   "value": "LV"
+  },
+  {
+   "count": 23,
+   "value": "TR"
+  },
+  {
+   "count": 19,
+   "value": "PR"
+  },
+  {
+   "count": 15,
+   "value": "EE"
+  },
+  {
+   "count": 14,
+   "value": "BE"
+  },
+  {
+   "count": 10,
+   "value": "BT"
+  },
+  {
+   "count": 10,
+   "value": "DK"
+  },
+  {
+   "count": 10,
+   "value": "NZ"
+  },
+  {
+   "count": 9,
+   "value": "IR"
+  },
+  {
+   "count": 8,
+   "value": "LA"
+  },
+  {
+   "count": 7,
+   "value": "GR"
+  },
+  {
+   "count": 7,
+   "value": "IL"
+  },
+  {
+   "count": 6,
+   "value": "AE"
+  },
+  {
+   "count": 6,
+   "value": "NL"
+  },
+  {
+   "count": 6,
+   "value": "SG"
+  },
+  {
+   "count": 5,
+   "value": "AO"
+  },
+  {
+   "count": 4,
+   "value": "MU"
+  },
+  {
+   "count": 4,
+   "value": "PT"
+  },
+  {
+   "count": 4,
+   "value": "TJ"
+  },
+  {
+   "count": 3,
+   "value": "HR"
+  },
+  {
+   "count": 3,
+   "value": "NO"
+  },
+  {
+   "count": 2,
+   "value": "AM"
+  },
+  {
+   "count": 2,
+   "value": "AX"
+  },
+  {
+   "count": 2,
+   "value": "KR"
+  },
+  {
+   "count": 2,
+   "value": "PE"
+  },
+  {
+   "count": 2,
+   "value": "SV"
+  },
+  {
+   "count": 1,
+   "value": "AZ"
+  },
+  {
+   "count": 1,
+   "value": "CR"
+  },
+  {
+   "count": 1,
+   "value": "DO"
+  },
+  {
+   "count": 1,
+   "value": "HN"
+  },
+  {
+   "count": 1,
+   "value": "ID"
+  },
+  {
+   "count": 1,
+   "value": "IM"
+  },
+  {
+   "count": 1,
+   "value": "JP"
+  },
+  {
+   "count": 1,
+   "value": "LU"
+  },
+  {
+   "count": 1,
+   "value": "MA"
+  },
+  {
+   "count": 1,
+   "value": "MD"
+  },
+  {
+   "count": 1,
+   "value": "MN"
+  },
+  {
+   "count": 1,
+   "value": "MZ"
+  },
+  {
+   "count": 1,
+   "value": "NC"
+  },
+  {
+   "count": 1,
+   "value": "PA"
+  },
+  {
+   "count": 1,
+   "value": "SI"
+  },
+  {
+   "count": 1,
+   "value": "TT"
+  },
+  {
+   "count": 1,
+   "value": "UY"
+  },
+  {
+   "count": 1,
+   "value": "ZW"
+  }
+ ],
+ "asn": [
+  {
+   "count": 6437,
+   "value": "as37053"
+  },
+  {
+   "count": 5852,
+   "value": "as131602"
+  },
+  {
+   "count": 5147,
+   "value": "as39608"
+  },
+  {
+   "count": 4325,
+   "value": "as25106"
+  },
+  {
+   "count": 3228,
+   "value": "as18049"
+  },
+  {
+   "count": 2840,
+   "value": "as202103"
+  },
+  {
+   "count": 2731,
+   "value": "as49332"
+  },
+  {
+   "count": 2288,
+   "value": "as42772"
+  },
+  {
+   "count": 1576,
+   "value": "as262689"
+  },
+  {
+   "count": 1469,
+   "value": "as28300"
+  },
+  {
+   "count": 1346,
+   "value": "as262196"
+  },
+  {
+   "count": 1072,
+   "value": "as263333"
+  },
+  {
+   "count": 1014,
+   "value": "as34661"
+  },
+  {
+   "count": 894,
+   "value": "as262799"
+  },
+  {
+   "count": 838,
+   "value": "as52901"
+  },
+  {
+   "count": 750,
+   "value": "as47253"
+  },
+  {
+   "count": 743,
+   "value": "as262769"
+  },
+  {
+   "count": 707,
+   "value": "as327808"
+  },
+  {
+   "count": 684,
+   "value": "as262744"
+  },
+  {
+   "count": 683,
+   "value": "as52944"
+  },
+  {
+   "count": 665,
+   "value": "as31272"
+  },
+  {
+   "count": 650,
+   "value": "as16232"
+  },
+  {
+   "count": 639,
+   "value": "as37542"
+  },
+  {
+   "count": 612,
+   "value": "as41911"
+  },
+  {
+   "count": 611,
+   "value": "as197227"
+  },
+  {
+   "count": 601,
+   "value": "as9416"
+  },
+  {
+   "count": 591,
+   "value": "as35047"
+  },
+  {
+   "count": 519,
+   "value": "as263664"
+  },
+  {
+   "count": 476,
+   "value": "as52653"
+  },
+  {
+   "count": 474,
+   "value": "as262601"
+  },
+  {
+   "count": 449,
+   "value": "as263585"
+  },
+  {
+   "count": 435,
+   "value": "as29030"
+  },
+  {
+   "count": 431,
+   "value": "as43764"
+  },
+  {
+   "count": 413,
+   "value": "as31520"
+  },
+  {
+   "count": 409,
+   "value": "as6849"
+  },
+  {
+   "count": 407,
+   "value": "as37680"
+  },
+  {
+   "count": 394,
+   "value": "as53140"
+  },
+  {
+   "count": 387,
+   "value": "as205673"
+  },
+  {
+   "count": 370,
+   "value": "as29084"
+  },
+  {
+   "count": 343,
+   "value": "as262625"
+  },
+  {
+   "count": 333,
+   "value": "as5578"
+  },
+  {
+   "count": 326,
+   "value": "as262194"
+  },
+  {
+   "count": 322,
+   "value": "as262296"
+  },
+  {
+   "count": 307,
+   "value": "as6876"
+  },
+  {
+   "count": 304,
+   "value": "as328732"
+  },
+  {
+   "count": 303,
+   "value": "as24822"
+  },
+  {
+   "count": 303,
+   "value": "as38623"
+  },
+  {
+   "count": 290,
+   "value": "as270383"
+  },
+  {
+   "count": 273,
+   "value": "as328270"
+  },
+  {
+   "count": 267,
+   "value": "as34857"
+  },
+  {
+   "count": 266,
+   "value": "as49102"
+  },
+  {
+   "count": 261,
+   "value": "as42908"
+  },
+  {
+   "count": 245,
+   "value": "as267208"
+  },
+  {
+   "count": 245,
+   "value": "as28649"
+  },
+  {
+   "count": 243,
+   "value": "as61949"
+  },
+  {
+   "count": 242,
+   "value": "as266210"
+  },
+  {
+   "count": 237,
+   "value": "as202085"
+  },
+  {
+   "count": 235,
+   "value": "as53238"
+  },
+  {
+   "count": 234,
+   "value": "as327901"
+  },
+  {
+   "count": 234,
+   "value": "as53075"
+  },
+  {
+   "count": 233,
+   "value": "as3352"
+  },
+  {
+   "count": 226,
+   "value": "as17488"
+  },
+  {
+   "count": 220,
+   "value": "as20011"
+  },
+  {
+   "count": 219,
+   "value": "as7482"
+  },
+  {
+   "count": 216,
+   "value": "as263570"
+  },
+  {
+   "count": 209,
+   "value": "as3255"
+  },
+  {
+   "count": 208,
+   "value": "as34867"
+  },
+  {
+   "count": 207,
+   "value": "as49223"
+  },
+  {
+   "count": 206,
+   "value": "as25255"
+  },
+  {
+   "count": 205,
+   "value": "as27879"
+  },
+  {
+   "count": 204,
+   "value": "as264008"
+  },
+  {
+   "count": 201,
+   "value": "as28126"
+  },
+  {
+   "count": 199,
+   "value": "as262782"
+  },
+  {
+   "count": 198,
+   "value": "as327761"
+  },
+  {
+   "count": 195,
+   "value": "as30764"
+  },
+  {
+   "count": 190,
+   "value": "as23969"
+  },
+  {
+   "count": 187,
+   "value": "as61509"
+  },
+  {
+   "count": 185,
+   "value": "as262830"
+  },
+  {
+   "count": 184,
+   "value": "as266211"
+  },
+  {
+   "count": 182,
+   "value": "as6712"
+  },
+  {
+   "count": 177,
+   "value": "as28580"
+  },
+  {
+   "count": 176,
+   "value": "as12389"
+  },
+  {
+   "count": 173,
+   "value": "as49183"
+  },
+  {
+   "count": 163,
+   "value": "as263880"
+  },
+  {
+   "count": 158,
+   "value": "as52762"
+  },
+  {
+   "count": 155,
+   "value": "as271951"
+  },
+  {
+   "count": 152,
+   "value": "as13188"
+  },
+  {
+   "count": 152,
+   "value": "as28573"
+  },
+  {
+   "count": 143,
+   "value": "as57701"
+  },
+  {
+   "count": 141,
+   "value": "as199666"
+  },
+  {
+   "count": 140,
+   "value": "as44034"
+  },
+  {
+   "count": 138,
+   "value": "as262668"
+  },
+  {
+   "count": 137,
+   "value": "as6866"
+  },
+  {
+   "count": 135,
+   "value": "as31725"
+  },
+  {
+   "count": 131,
+   "value": "as28366"
+  },
+  {
+   "count": 130,
+   "value": "as262369"
+  },
+  {
+   "count": 128,
+   "value": "as270254"
+  },
+  {
+   "count": 126,
+   "value": "as270540"
+  },
+  {
+   "count": 125,
+   "value": "as201502"
+  },
+  {
+   "count": 125,
+   "value": "as268451"
+  }
+ ],
+ "ports": [
+  {
+   "count": 84141,
+   "value": 7547
+  },
+  {
+   "count": 2741,
+   "value": 7548
+  },
+  {
+   "count": 2299,
+   "value": 8069
+  },
+  {
+   "count": 7,
+   "value": 1024
+  },
+  {
+   "count": 4,
+   "value": 8999
+  },
+  {
+   "count": 1,
+   "value": 5800
+  },
+  {
+   "count": 1,
+   "value": 7000
+  },
+  {
+   "count": 1,
+   "value": 7500
+  },
+  {
+   "count": 1,
+   "value": 9292
+  },
+  {
+   "count": 1,
+   "value": 9696
+  },
+  {
+   "count": 1,
+   "value": 37547
+  },
+  {
+   "count": 1,
+   "value": 57547
+  }
+ ],
+ "orgs": [
+  {
+   "count": 11864,
+   "value": "Lanet Network Ltd"
+  },
+  {
+   "count": 4325,
+   "value": "Mobile TeleSystems JLLC"
+  },
+  {
+   "count": 3071,
+   "value": "RSAWEB (PTY) LTD - RSAWEB (PTY) LTD"
+  },
+  {
+   "count": 2768,
+   "value": "RSAWEB - Network resources for DSL and FTTH"
+  },
+  {
+   "count": 2575,
+   "value": "Hsin Yeong An Cable TV.,Ltd."
+  },
+  {
+   "count": 2288,
+   "value": "Unitary enterprise A1"
+  },
+  {
+   "count": 1576,
+   "value": "UNOUN INTERNET LTDA"
+  },
+  {
+   "count": 1469,
+   "value": "Speed Serviços de Internet Ltda"
+  },
+  {
+   "count": 1346,
+   "value": "Interface"
+  },
+  {
+   "count": 1298,
+   "value": "Far EasTone Telecommunication Co., Ltd."
+  },
+  {
+   "count": 1226,
+   "value": "TINP"
+  },
+  {
+   "count": 1089,
+   "value": "Hsin Yeong An Cable TV Co; Ltd."
+  },
+  {
+   "count": 1072,
+   "value": "VIPTURBO COMÉRCIO & SERVIÇOS DE INFORMÁTICA LTDA"
+  },
+  {
+   "count": 969,
+   "value": "TOV TRK \"Briz\""
+  },
+  {
+   "count": 894,
+   "value": "ICTUS INFORMATICA LTDA"
+  },
+  {
+   "count": 838,
+   "value": "MINAS TELECOM"
+  },
+  {
+   "count": 743,
+   "value": "AVANZA TELECOM LTDA"
+  },
+  {
+   "count": 707,
+   "value": "TESUCO TELECOMMUNICATIONS (PTY) LTD - TESUCO TELECOMMUNICATIONS (PTY) LTD"
+  },
+  {
+   "count": 684,
+   "value": "ICENET TELECOMUNICACOES LTDA - ME"
+  },
+  {
+   "count": 683,
+   "value": "MEGALINK TELECOMUNICACOES LTDA ME"
+  },
+  {
+   "count": 652,
+   "value": "BNET-NETWORK"
+  },
+  {
+   "count": 650,
+   "value": "Telecom Italia Mobile"
+  },
+  {
+   "count": 647,
+   "value": "WildPark Co"
+  },
+  {
+   "count": 639,
+   "value": "Iclix (PTY) Ltd - Iclix (PTY) Ltd"
+  },
+  {
+   "count": 601,
+   "value": "KBT Co., LTD"
+  },
+  {
+   "count": 569,
+   "value": "Poznanska Spoldzielnia Mieszkaniowa \"Winogrady\" w Poznaniu"
+  },
+  {
+   "count": 542,
+   "value": "Cogent Communications, LLC"
+  },
+  {
+   "count": 519,
+   "value": "PORTAL NET TELECOM LTDA - EPP"
+  },
+  {
+   "count": 515,
+   "value": "HSIN YEONG AN CABLE TV CO.,LTD."
+  },
+  {
+   "count": 495,
+   "value": "RSAWEB"
+  },
+  {
+   "count": 476,
+   "value": "Marlon L. Larger & Cia Ltda"
+  },
+  {
+   "count": 474,
+   "value": "GtNet Telecomunicaçoes Ltda"
+  },
+  {
+   "count": 431,
+   "value": "LLC \"Electron-sevlush\""
+  },
+  {
+   "count": 428,
+   "value": "NA"
+  },
+  {
+   "count": 426,
+   "value": "Abissnet PPPoE Pool"
+  },
+  {
+   "count": 424,
+   "value": "DIGITAL NET RJ TELECOM EIRELI"
+  },
+  {
+   "count": 401,
+   "value": "Taiwan Infrastructure Network Technologies"
+  },
+  {
+   "count": 394,
+   "value": "MPC INTERNET LTDA"
+  },
+  {
+   "count": 358,
+   "value": "Cool Ideas Service Provider (Pty) Ltd - Cool Ideas Service Provider (Pty) Ltd"
+  },
+  {
+   "count": 346,
+   "value": "E-mail for SPAM and abuse postmaster@ukrtelecom.ua"
+  },
+  {
+   "count": 343,
+   "value": "Aita Provedor de Acesso as Redes de Comunic. E Com"
+  },
+  {
+   "count": 326,
+   "value": "Dese Technologies Argentina S.A."
+  },
+  {
+   "count": 322,
+   "value": "Windx Telecomunicações"
+  },
+  {
+   "count": 304,
+   "value": "Krypton Web (Pty) Ltd - Krypton Web (Pty) Ltd"
+  },
+  {
+   "count": 303,
+   "value": "OPC Networks Kft."
+  },
+  {
+   "count": 295,
+   "value": "KGEx.com"
+  },
+  {
+   "count": 290,
+   "value": "MULTI TELECOMUNICACAO LTDA"
+  },
+  {
+   "count": 274,
+   "value": "SWAN, a.s."
+  },
+  {
+   "count": 269,
+   "value": "Desktop Sigmanet Comunicação Multimídia SA"
+  },
+  {
+   "count": 267,
+   "value": "UAB Telekomunikaciju vartai"
+  },
+  {
+   "count": 263,
+   "value": "O2 Czech Republic, a.s."
+  },
+  {
+   "count": 261,
+   "value": "CONNECTED sp. z o.o."
+  },
+  {
+   "count": 256,
+   "value": "VIETTEL (CAMBODIA) PTE., LTD."
+  },
+  {
+   "count": 245,
+   "value": "VALMIR DE AVILA - ME"
+  },
+  {
+   "count": 243,
+   "value": "FACILITI TELECOM"
+  },
+  {
+   "count": 242,
+   "value": "ROBERTA ROSSATTO FRANCISCO - ME"
+  },
+  {
+   "count": 237,
+   "value": "UAB Kvartalo Tinklas"
+  },
+  {
+   "count": 235,
+   "value": "Chapeco Tecnologia em Telecomunicações Ltda."
+  },
+  {
+   "count": 234,
+   "value": "Holistica Provedor Internet Ltda"
+  },
+  {
+   "count": 233,
+   "value": "TeNeT Networking Centre"
+  },
+  {
+   "count": 226,
+   "value": "HATHWAY CABLE AND DATACOM LIMITED"
+  },
+  {
+   "count": 218,
+   "value": "Telekabel"
+  },
+  {
+   "count": 216,
+   "value": "JF PROVEDOR DE INTERNET LTDA"
+  },
+  {
+   "count": 214,
+   "value": "Communications (PTY) LTD - WTTX Communications (PTY) LTD"
+  },
+  {
+   "count": 213,
+   "value": "Dimension Data"
+  },
+  {
+   "count": 211,
+   "value": "Comnet Bulgaria Holding Ltd."
+  },
+  {
+   "count": 205,
+   "value": "Informática y Telecomunicaciones S.A."
+  },
+  {
+   "count": 204,
+   "value": "LANCA SERVICOS DE INFORMATICA LTDA - ME"
+  },
+  {
+   "count": 199,
+   "value": "Cubo Networks Ltda."
+  },
+  {
+   "count": 198,
+   "value": "Oxygn ISP (PTY) LTD"
+  },
+  {
+   "count": 195,
+   "value": "Red de Servicios IP"
+  },
+  {
+   "count": 195,
+   "value": "Static IPv4 customers aggregated"
+  },
+  {
+   "count": 190,
+   "value": "Level 7 Wireless (Pty) Ltd - Level 7 Wireless (Pty) Ltd"
+  },
+  {
+   "count": 188,
+   "value": "NETWAVECABLESYSTEMINC."
+  },
+  {
+   "count": 187,
+   "value": "CORREA RADIO VISION S.R.L."
+  },
+  {
+   "count": 185,
+   "value": "Plug Provedor Internet LTDA"
+  },
+  {
+   "count": 184,
+   "value": "GERACAO NET"
+  },
+  {
+   "count": 182,
+   "value": "VELTON ISP LLC"
+  },
+  {
+   "count": 177,
+   "value": "Cilnet Comunicação e Informática S.A."
+  },
+  {
+   "count": 173,
+   "value": "\"Galichina Telekommunication\" LTD"
+  },
+  {
+   "count": 173,
+   "value": "Network of Hutchison Drei Austria GmbH"
+  },
+  {
+   "count": 165,
+   "value": "PRIVATE JOINT STOCK COMPANY \"DATAGROUP\""
+  },
+  {
+   "count": 163,
+   "value": "PJSC DATAGROUP"
+  },
+  {
+   "count": 163,
+   "value": "WANTEL TECNOLOGIA LTDA. ­ EPP"
+  },
+  {
+   "count": 162,
+   "value": "KOLO.TV Broadband Residential Internet Services"
+  },
+  {
+   "count": 155,
+   "value": "4NET"
+  },
+  {
+   "count": 152,
+   "value": "Claro NXT Telecomunicacoes Ltda"
+  },
+  {
+   "count": 152,
+   "value": "TRIOLAN CONTENT DELIVERY NETWORK LTD"
+  },
+  {
+   "count": 148,
+   "value": "TELECABEL PLC"
+  },
+  {
+   "count": 143,
+   "value": "Myszkowska Telewizja Kablowa Sp. z o.o."
+  },
+  {
+   "count": 140,
+   "value": "3 Customer dynamic address pool"
+  },
+  {
+   "count": 138,
+   "value": "Mar Provedor de Internet Ltda"
+  },
+  {
+   "count": 137,
+   "value": "Firemicro Informática"
+  },
+  {
+   "count": 135,
+   "value": "ISP Shtorm LTD"
+  },
+  {
+   "count": 135,
+   "value": "New Century InfoComm Tech. Co., Ltd."
+  },
+  {
+   "count": 131,
+   "value": "Marinter Telecom Ltda."
+  },
+  {
+   "count": 130,
+   "value": "Business Static Pool"
+  },
+  {
+   "count": 129,
+   "value": "TELEFÔNICA BRASIL S.A"
+  },
+  {
+   "count": 128,
+   "value": "REDE I9 INTERNET LTDA"
+  },
+  {
+   "count": 128,
+   "value": "Reach & Range Inc."
+  }
+ ],
+ "id": "fact-cwmp-server-70ae9dea51",
+ "parent": "cwmp-server",
+ "group": "facts",
+ "label": {
+  "ru": "Операторский профиль; вендор не установлен",
+  "en": "Operator profile; vendor remains unknown",
+  "es": "Perfil de operadores; fabricante sin identificar",
+  "zh": "运营商分布；厂商仍未确定"
+ },
+ "source": {
+  "file": "ACS-HUNT.md"
+ },
+ "denominator": null
+}

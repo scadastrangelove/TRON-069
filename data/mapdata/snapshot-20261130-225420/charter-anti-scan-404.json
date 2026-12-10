@@ -1,0 +1,105 @@
+{
+ "dork": "port:7547 \"HTTP/1.1 404\" org:\"Charter Communications\"",
+ "total": 118250,
+ "taken": "2026-11-30T22:55:11+00:00",
+ "run_id": "fb070c46-3656-443c-b038-76dd72addfe6",
+ "collection_status": "ok",
+ "requested_facets": "country:250,asn:100,port:100",
+ "facet_meta": {
+  "country": {
+   "values_returned": 3,
+   "covered": 118250,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 14,
+   "covered": 118250,
+   "remainder": 0
+  },
+  "port": {
+   "values_returned": 1,
+   "covered": 118250,
+   "remainder": 0
+  }
+ },
+ "countries": [
+  {
+   "count": 118247,
+   "value": "US"
+  },
+  {
+   "count": 2,
+   "value": "BD"
+  },
+  {
+   "count": 1,
+   "value": "VE"
+  }
+ ],
+ "asn": [
+  {
+   "count": 21460,
+   "value": "as20001"
+  },
+  {
+   "count": 17912,
+   "value": "as11426"
+  },
+  {
+   "count": 17840,
+   "value": "as10796"
+  },
+  {
+   "count": 17688,
+   "value": "as11427"
+  },
+  {
+   "count": 13069,
+   "value": "as11351"
+  },
+  {
+   "count": 12854,
+   "value": "as12271"
+  },
+  {
+   "count": 8452,
+   "value": "as20115"
+  },
+  {
+   "count": 6884,
+   "value": "as33363"
+  },
+  {
+   "count": 1243,
+   "value": "as22516"
+  },
+  {
+   "count": 403,
+   "value": "as33588"
+  },
+  {
+   "count": 271,
+   "value": "as10838"
+  },
+  {
+   "count": 109,
+   "value": "as20231"
+  },
+  {
+   "count": 64,
+   "value": "as11955"
+  },
+  {
+   "count": 1,
+   "value": "as271904"
+  }
+ ],
+ "ports": [
+  {
+   "count": 118250,
+   "value": 7547
+  }
+ ],
+ "orgs": [],
+ "name": "Charter anti-scan 404"
+}

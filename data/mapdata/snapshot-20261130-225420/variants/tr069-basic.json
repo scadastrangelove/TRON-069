@@ -1,0 +1,715 @@
+{
+ "dork": "\"TR069 client TCP connection request Server\" \"WWW-Authenticate: Basic\"",
+ "total": 1694,
+ "taken": "2026-11-30T23:47:13+00:00",
+ "run_id": "fb070c46-3656-443c-b038-76dd72addfe6",
+ "collection_status": "ok",
+ "requested_facets": "country:250,org:100,asn:100,port:100",
+ "facet_meta": {
+  "country": {
+   "values_returned": 30,
+   "covered": 1694,
+   "remainder": 0
+  },
+  "org": {
+   "values_returned": 61,
+   "covered": 1694,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 48,
+   "covered": 1694,
+   "remainder": 0
+  },
+  "port": {
+   "values_returned": 27,
+   "covered": 1694,
+   "remainder": 0
+  }
+ },
+ "countries": [
+  {
+   "count": 1362,
+   "value": "CA"
+  },
+  {
+   "count": 177,
+   "value": "IT"
+  },
+  {
+   "count": 59,
+   "value": "MA"
+  },
+  {
+   "count": 22,
+   "value": "US"
+  },
+  {
+   "count": 13,
+   "value": "IR"
+  },
+  {
+   "count": 13,
+   "value": "TW"
+  },
+  {
+   "count": 6,
+   "value": "CN"
+  },
+  {
+   "count": 6,
+   "value": "KR"
+  },
+  {
+   "count": 5,
+   "value": "FR"
+  },
+  {
+   "count": 4,
+   "value": "MY"
+  },
+  {
+   "count": 2,
+   "value": "AU"
+  },
+  {
+   "count": 2,
+   "value": "HK"
+  },
+  {
+   "count": 2,
+   "value": "ID"
+  },
+  {
+   "count": 2,
+   "value": "NZ"
+  },
+  {
+   "count": 2,
+   "value": "SE"
+  },
+  {
+   "count": 2,
+   "value": "TH"
+  },
+  {
+   "count": 2,
+   "value": "TR"
+  },
+  {
+   "count": 1,
+   "value": "AE"
+  },
+  {
+   "count": 1,
+   "value": "AT"
+  },
+  {
+   "count": 1,
+   "value": "BE"
+  },
+  {
+   "count": 1,
+   "value": "CH"
+  },
+  {
+   "count": 1,
+   "value": "DE"
+  },
+  {
+   "count": 1,
+   "value": "DK"
+  },
+  {
+   "count": 1,
+   "value": "ES"
+  },
+  {
+   "count": 1,
+   "value": "GB"
+  },
+  {
+   "count": 1,
+   "value": "LT"
+  },
+  {
+   "count": 1,
+   "value": "RU"
+  },
+  {
+   "count": 1,
+   "value": "SG"
+  },
+  {
+   "count": 1,
+   "value": "UA"
+  },
+  {
+   "count": 1,
+   "value": "ZA"
+  }
+ ],
+ "asn": [
+  {
+   "count": 1342,
+   "value": "as5769"
+  },
+  {
+   "count": 175,
+   "value": "as16232"
+  },
+  {
+   "count": 59,
+   "value": "as36903"
+  },
+  {
+   "count": 10,
+   "value": "as45102"
+  },
+  {
+   "count": 8,
+   "value": "as13911"
+  },
+  {
+   "count": 8,
+   "value": "as62969"
+  },
+  {
+   "count": 7,
+   "value": "as20213"
+  },
+  {
+   "count": 7,
+   "value": "as9674"
+  },
+  {
+   "count": 6,
+   "value": "as44244"
+  },
+  {
+   "count": 6,
+   "value": "as62948"
+  },
+  {
+   "count": 5,
+   "value": "as136907"
+  },
+  {
+   "count": 5,
+   "value": "as17421"
+  },
+  {
+   "count": 5,
+   "value": "as3215"
+  },
+  {
+   "count": 5,
+   "value": "as4766"
+  },
+  {
+   "count": 4,
+   "value": "as43754"
+  },
+  {
+   "count": 3,
+   "value": "as6167"
+  },
+  {
+   "count": 2,
+   "value": "as1267"
+  },
+  {
+   "count": 2,
+   "value": "as12735"
+  },
+  {
+   "count": 2,
+   "value": "as132268"
+  },
+  {
+   "count": 2,
+   "value": "as22423"
+  },
+  {
+   "count": 2,
+   "value": "as49100"
+  },
+  {
+   "count": 2,
+   "value": "as55990"
+  },
+  {
+   "count": 2,
+   "value": "as58519"
+  },
+  {
+   "count": 1,
+   "value": "as12271"
+  },
+  {
+   "count": 1,
+   "value": "as15600"
+  },
+  {
+   "count": 1,
+   "value": "as15640"
+  },
+  {
+   "count": 1,
+   "value": "as1633"
+  },
+  {
+   "count": 1,
+   "value": "as17621"
+  },
+  {
+   "count": 1,
+   "value": "as29518"
+  },
+  {
+   "count": 1,
+   "value": "as32444"
+  },
+  {
+   "count": 1,
+   "value": "as3352"
+  },
+  {
+   "count": 1,
+   "value": "as33922"
+  },
+  {
+   "count": 1,
+   "value": "as3462"
+  },
+  {
+   "count": 1,
+   "value": "as37963"
+  },
+  {
+   "count": 1,
+   "value": "as38835"
+  },
+  {
+   "count": 1,
+   "value": "as398721"
+  },
+  {
+   "count": 1,
+   "value": "as40091"
+  },
+  {
+   "count": 1,
+   "value": "as41881"
+  },
+  {
+   "count": 1,
+   "value": "as49824"
+  },
+  {
+   "count": 1,
+   "value": "as53324"
+  },
+  {
+   "count": 1,
+   "value": "as5432"
+  },
+  {
+   "count": 1,
+   "value": "as5645"
+  },
+  {
+   "count": 1,
+   "value": "as6128"
+  },
+  {
+   "count": 1,
+   "value": "as7545"
+  },
+  {
+   "count": 1,
+   "value": "as8434"
+  },
+  {
+   "count": 1,
+   "value": "as8447"
+  },
+  {
+   "count": 1,
+   "value": "as9158"
+  },
+  {
+   "count": 1,
+   "value": "as9318"
+  }
+ ],
+ "ports": [
+  {
+   "count": 1344,
+   "value": 8159
+  },
+  {
+   "count": 177,
+   "value": 7080
+  },
+  {
+   "count": 95,
+   "value": 7547
+  },
+  {
+   "count": 49,
+   "value": 8082
+  },
+  {
+   "count": 7,
+   "value": 9090
+  },
+  {
+   "count": 1,
+   "value": 83
+  },
+  {
+   "count": 1,
+   "value": 314
+  },
+  {
+   "count": 1,
+   "value": 1022
+  },
+  {
+   "count": 1,
+   "value": 1050
+  },
+  {
+   "count": 1,
+   "value": 1456
+  },
+  {
+   "count": 1,
+   "value": 3006
+  },
+  {
+   "count": 1,
+   "value": 3018
+  },
+  {
+   "count": 1,
+   "value": 5671
+  },
+  {
+   "count": 1,
+   "value": 8099
+  },
+  {
+   "count": 1,
+   "value": 8129
+  },
+  {
+   "count": 1,
+   "value": 9071
+  },
+  {
+   "count": 1,
+   "value": 9532
+  },
+  {
+   "count": 1,
+   "value": 11110
+  },
+  {
+   "count": 1,
+   "value": 12201
+  },
+  {
+   "count": 1,
+   "value": 12323
+  },
+  {
+   "count": 1,
+   "value": 12337
+  },
+  {
+   "count": 1,
+   "value": 14402
+  },
+  {
+   "count": 1,
+   "value": 18108
+  },
+  {
+   "count": 1,
+   "value": 33389
+  },
+  {
+   "count": 1,
+   "value": 42617
+  },
+  {
+   "count": 1,
+   "value": 49800
+  },
+  {
+   "count": 1,
+   "value": 51995
+  }
+ ],
+ "orgs": [
+  {
+   "count": 1342,
+   "value": "Videotron Ltee"
+  },
+  {
+   "count": 175,
+   "value": "Telecom Italia Mobile"
+  },
+  {
+   "count": 36,
+   "value": "Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM - Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM"
+  },
+  {
+   "count": 17,
+   "value": "Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM"
+  },
+  {
+   "count": 8,
+   "value": "ABC Allen Business Communications Ltd"
+  },
+  {
+   "count": 8,
+   "value": "Alibaba Cloud LLC"
+  },
+  {
+   "count": 8,
+   "value": "Missing Link Internet inc."
+  },
+  {
+   "count": 7,
+   "value": "Far EasTone Telecommunication Co., Ltd."
+  },
+  {
+   "count": 7,
+   "value": "Gifford Wireless Inc"
+  },
+  {
+   "count": 6,
+   "value": "Air Link Rural Broadband, LLC"
+  },
+  {
+   "count": 6,
+   "value": "Iran Cell Service and Communication Company"
+  },
+  {
+   "count": 6,
+   "value": "MarocTelecomASDL"
+  },
+  {
+   "count": 5,
+   "value": "Korea Telecom"
+  },
+  {
+   "count": 4,
+   "value": "CHT-Mobile business Group,Chunghwa"
+  },
+  {
+   "count": 4,
+   "value": "Huawei Public Cloud Service (Huawei Software Technologies Ltd.Co)"
+  },
+  {
+   "count": 3,
+   "value": "Asiatech Data Transmission Co."
+  },
+  {
+   "count": 3,
+   "value": "Verizon Business"
+  },
+  {
+   "count": 2,
+   "value": "Huawei Cloud Thailand POP"
+  },
+  {
+   "count": 2,
+   "value": "POP REN"
+  },
+  {
+   "count": 2,
+   "value": "Pishgaman Toseeh Ertebatat Company (Private Joint Stock)"
+  },
+  {
+   "count": 2,
+   "value": "Velocity Net Limited"
+  },
+  {
+   "count": 2,
+   "value": "WIND TRE S.P.A."
+  },
+  {
+   "count": 1,
+   "value": "353233 Alberta LTD"
+  },
+  {
+   "count": 1,
+   "value": "Aliyun Computing Co., LTD"
+  },
+  {
+   "count": 1,
+   "value": "Aliyun Computing Co.LTD"
+  },
+  {
+   "count": 1,
+   "value": "Altima Telecom"
+  },
+  {
+   "count": 1,
+   "value": "Asiatech Data Transmission company"
+  },
+  {
+   "count": 1,
+   "value": "BSANN653 Annecy Bloc 1"
+  },
+  {
+   "count": 1,
+   "value": "Bredband2 Customer"
+  },
+  {
+   "count": 1,
+   "value": "Buroserv Australia Pty Ltd"
+  },
+  {
+   "count": 1,
+   "value": "CHINA UNICOM Shanghai network"
+  },
+  {
+   "count": 1,
+   "value": "CHT-Mobile Business Group,Chunghwa"
+  },
+  {
+   "count": 1,
+   "value": "Charter Communications Inc"
+  },
+  {
+   "count": 1,
+   "value": "City Wide Communications Inc."
+  },
+  {
+   "count": 1,
+   "value": "Cogent Communications, LLC"
+  },
+  {
+   "count": 1,
+   "value": "Cybercity A/S xDSL users"
+  },
+  {
+   "count": 1,
+   "value": "Data Communication Business Group,"
+  },
+  {
+   "count": 1,
+   "value": "FTTH Network"
+  },
+  {
+   "count": 1,
+   "value": "Fanava Group"
+  },
+  {
+   "count": 1,
+   "value": "Huawei Cloud Hongkong Region"
+  },
+  {
+   "count": 1,
+   "value": "Huawei Cloud Singapore Region"
+  },
+  {
+   "count": 1,
+   "value": "Huawei South Africa Clouds"
+  },
+  {
+   "count": 1,
+   "value": "LOCAL TV AND ELECTRONICS, INC."
+  },
+  {
+   "count": 1,
+   "value": "MobilePools"
+  },
+  {
+   "count": 1,
+   "value": "OXIO"
+  },
+  {
+   "count": 1,
+   "value": "Optimum Online"
+  },
+  {
+   "count": 1,
+   "value": "Ownit DHCP Customers"
+  },
+  {
+   "count": 1,
+   "value": "PC \"Astra-net\""
+  },
+  {
+   "count": 1,
+   "value": "POP MAR"
+  },
+  {
+   "count": 1,
+   "value": "POP POI"
+  },
+  {
+   "count": 1,
+   "value": "Proximus NV"
+  },
+  {
+   "count": 1,
+   "value": "Red de servicios IP"
+  },
+  {
+   "count": 1,
+   "value": "SK Broadband Co Ltd"
+  },
+  {
+   "count": 1,
+   "value": "Single users interfaces"
+  },
+  {
+   "count": 1,
+   "value": "TPG Internet Pty Ltd"
+  },
+  {
+   "count": 1,
+   "value": "TekSavvy Solutions Inc."
+  },
+  {
+   "count": 1,
+   "value": "TurkNet Iletisim Hizmetleri A.S."
+  },
+  {
+   "count": 1,
+   "value": "TurkNet-DSL"
+  },
+  {
+   "count": 1,
+   "value": "UAB Nacionalinis Telekomunikaciju Tinklas"
+  },
+  {
+   "count": 1,
+   "value": "WVVA.net Inc."
+  },
+  {
+   "count": 1,
+   "value": "Westendstrabe 28, 60325 Frankfurt am Main"
+  }
+ ],
+ "id": "tr069-basic",
+ "parent": "tr069-client",
+ "group": "tr069-family",
+ "label": {
+  "ru": "Basic-ответы",
+  "en": "Basic responses",
+  "es": "Respuestas Basic",
+  "zh": "Basic 响应"
+ },
+ "source": {
+  "file": "DEANON-TR069CLIENT.md"
+ },
+ "denominator": null
+}

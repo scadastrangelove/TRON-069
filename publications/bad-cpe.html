@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bad CPE: the managed device as an attack source | TRON-069</title><link rel="canonical" href="https://scadastrangelove.github.io/TRON-069/publications/bad-cpe.html">
+<meta name="description" content="Public conceptual model, 11 October 2026."><link rel="stylesheet" href="reader.css"></head>
+<body><header><nav><a href="../index.html">TRON-069</a><a href="news-en.html">News</a><a href="index.html">Public disclosures</a></nav></header>
+<main><h1>Bad CPE: the managed device as an attack source</h1><p>Public conceptual model, 11 October 2026.</p>
+<p>An ACS receives management traffic from CPE. A compromised or deliberately
+hostile CPE can exercise the server-facing protocol through the same channel.
+If that traffic compromises the ACS, the server's management authority can
+extend the impact to other devices it controls. The possible scope depends on
+server isolation, authorization boundaries and provisioning privileges.</p>
+<pre><code class="language-text">Hostile CPE → management session → ACS → managed devices
+</code></pre>
+<p>The CPE knows its management server address from its configuration. Internet
+visibility describes only part of the ACS attack surface. An ACS absent from a
+public search index may still be reachable by devices on an operator network.</p>
+<a id="scenario-tracker"></a>
+<h2>Scenario tracker</h2>
+<p>Reviewed 22 November 2026. An atlas pair is confirmed only when the same device and management server were tested together and the stated outcome was observed. None of the seven scenarios meets that threshold yet.</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Scenario</th>
+<th>Evidence and scope</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>S1</td>
+<td>Fleet identity impersonation</td>
+<td>Partial. Shared key material was found in firmware. Its role in client authentication and acceptance as a different subscriber device remain unverified. <a href="zte-f670l-public-scope.html">Firmware review</a>.</td>
+</tr>
+<tr>
+<td>S2</td>
+<td>ACS denial of service before authentication</td>
+<td>Lab-confirmed and published. Device-side traffic caused worker memory growth and reproducible worker crashes. The measured impact concerns availability. <a href="https://github.com/scadastrangelove/genieacs/security/advisories/GHSA-r976-f8qf-3hrm">Public availability advisory</a>.</td>
+</tr>
+<tr>
+<td>S3</td>
+<td>Firmware substitution during distribution</td>
+<td>Separate components. A published report documents unauthorized changes to a file store. A device-side review documents missing integrity checks. Delivery and installation of the changed file on the same managed device remain unverified. <a href="https://github.com/scadastrangelove/genieacs/security/advisories/GHSA-cjv9-7rj9-fp6m">File-store advisory</a>. <a href="easycwmp-advisory.html">Device-side review</a>.</td>
+</tr>
+<tr>
+<td>S4</td>
+<td>Stored XSS in the operator console</td>
+<td>Lab-confirmed and published. A device-supplied value was stored and rendered as unescaped HTML in the operator interface. The test covered the console rendering path. <a href="https://github.com/scadastrangelove/freeacs/issues/4">Published console finding</a>.</td>
+</tr>
+<tr>
+<td>S5</td>
+<td>Memory corruption in a SOAP component</td>
+<td>Component lab result. Memory corruption was reproduced in an isolated parser test. Reachability through a deployed ACS configuration and code execution there remain unverified. Project lab review; independent verification pending.</td>
+</tr>
+<tr>
+<td>S6</td>
+<td>Code execution on the ACS from a device session</td>
+<td>Unproven. Reviewed device-facing tests establish availability impact. No test demonstrates control of code execution in the ACS process.</td>
+</tr>
+<tr>
+<td>S7</td>
+<td>False device reports influence provisioning</td>
+<td>Partial. The ACS <a href="https://github.com/scadastrangelove/genieacs/security/advisories/GHSA-r976-f8qf-3hrm">stored a device-supplied parameter in the lab</a>. A separate report documents <a href="https://github.com/scadastrangelove/genieacs/security/advisories/GHSA-q8c4-88vj-32ww">how the ACS uses stored Connection Request data</a>. A change to a provisioning decision or to another device remains unverified.</td>
+</tr>
+</tbody>
+</table></div>
+<a id="management-to-device"></a>
+<h2>From management authority to device execution</h2>
+<p>The downstream ACS → CPE leg also has public examples. RDK-B's
+<code>provisioning-and-management</code> 2.10.0 includes a
+<a href="rdkb-remote-syslog-20261012.html">remote syslog command-injection fix</a>.
+The patch closes a path from a writable management parameter to a shell command
+on the device. Where an ACS can write that parameter, compromise of the ACS
+can turn its configuration authority into a route to device execution.
+This supplies a concrete downstream mechanism for the Bad CPE model; the
+initial CPE → ACS compromise is a separate prerequisite.</p>
+<h2>What the atlas measures</h2>
+<p>The map counts dated matches for public fingerprints. The CPE–ACS graph adds
+configuration, integration and deployment evidence. Together they support
+questions such as which client family is present in an operator network and
+which ACS relationships have a documented basis.</p>
+<p>The graph does not estimate managed fleet size from exposed admin interfaces.
+A client family can connect to many ACS products; an ACS can manage multiple
+client families. Organization attribution does not establish a single shared
+management server. Node size and edge width therefore carry no fleet counts.</p>
+<p>Service roles follow the registry. ACSSimTool, NettyServer and the leanoacs
+signature remain CPE-side observations. AVSystem libcwmp identifies a client
+component. ACS signatures include GenieACS admin UI, OpenACS, Axiros and
+Telefónica cwmpWeb. Current totals and collection dates are available in their
+map cards.</p>
+<h2>Research context</h2>
+<p>Hostile-client testing of ACS has prior public research, including Hils and
+Böhme's <a href="https://arxiv.org/abs/2001.02564">Watching the Weak Link into Your Home: An Inspection and Monitoring Toolkit for TR-069</a>.
+“Bad CPE” is the name used here for this direction of the trust boundary.
+New vulnerability findings, affected-version details and reproduction material
+remain subject to coordinated disclosure and are absent from this public page.</p>
+<p>See the <a href="../ACS-INTEGRATION-EVIDENCE.md">integration matrix</a> and
+<a href="../ACS-URL-MINING.md">configuration evidence</a> for the sources behind graph edges.</p>
+<footer><a href="https://github.com/scadastrangelove/TRON-069/blob/main/ACS-LANDSCAPE.md">Source on GitHub</a></footer></main></body></html>

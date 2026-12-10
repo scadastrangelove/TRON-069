@@ -1,0 +1,897 @@
+{
+ "dork": "\"CWMP-Agent\"",
+ "total": 28177,
+ "taken": "2026-11-30T22:55:12+00:00",
+ "run_id": "fb070c46-3656-443c-b038-76dd72addfe6",
+ "collection_status": "ok",
+ "requested_facets": "country:250,asn:100,port:100",
+ "facet_meta": {
+  "country": {
+   "values_returned": 49,
+   "covered": 28177,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 67,
+   "covered": 28177,
+   "remainder": 0
+  },
+  "port": {
+   "values_returned": 100,
+   "covered": 26503,
+   "remainder": 1674
+  }
+ },
+ "countries": [
+  {
+   "count": 21024,
+   "value": "TN"
+  },
+  {
+   "count": 2695,
+   "value": "HK"
+  },
+  {
+   "count": 1072,
+   "value": "PH"
+  },
+  {
+   "count": 870,
+   "value": "CN"
+  },
+  {
+   "count": 616,
+   "value": "US"
+  },
+  {
+   "count": 381,
+   "value": "CI"
+  },
+  {
+   "count": 203,
+   "value": "UG"
+  },
+  {
+   "count": 148,
+   "value": "SG"
+  },
+  {
+   "count": 120,
+   "value": "OM"
+  },
+  {
+   "count": 119,
+   "value": "DE"
+  },
+  {
+   "count": 97,
+   "value": "ZA"
+  },
+  {
+   "count": 94,
+   "value": "GB"
+  },
+  {
+   "count": 75,
+   "value": "ES"
+  },
+  {
+   "count": 68,
+   "value": "LK"
+  },
+  {
+   "count": 58,
+   "value": "TH"
+  },
+  {
+   "count": 57,
+   "value": "NG"
+  },
+  {
+   "count": 55,
+   "value": "JP"
+  },
+  {
+   "count": 50,
+   "value": "IT"
+  },
+  {
+   "count": 46,
+   "value": "HU"
+  },
+  {
+   "count": 38,
+   "value": "SE"
+  },
+  {
+   "count": 33,
+   "value": "IR"
+  },
+  {
+   "count": 32,
+   "value": "HT"
+  },
+  {
+   "count": 32,
+   "value": "ID"
+  },
+  {
+   "count": 32,
+   "value": "MY"
+  },
+  {
+   "count": 30,
+   "value": "RS"
+  },
+  {
+   "count": 17,
+   "value": "UZ"
+  },
+  {
+   "count": 13,
+   "value": "KR"
+  },
+  {
+   "count": 12,
+   "value": "IN"
+  },
+  {
+   "count": 11,
+   "value": "PL"
+  },
+  {
+   "count": 9,
+   "value": "AE"
+  },
+  {
+   "count": 8,
+   "value": "NL"
+  },
+  {
+   "count": 7,
+   "value": "CA"
+  },
+  {
+   "count": 7,
+   "value": "CH"
+  },
+  {
+   "count": 6,
+   "value": "BF"
+  },
+  {
+   "count": 6,
+   "value": "BR"
+  },
+  {
+   "count": 5,
+   "value": "EG"
+  },
+  {
+   "count": 5,
+   "value": "MA"
+  },
+  {
+   "count": 4,
+   "value": "AU"
+  },
+  {
+   "count": 4,
+   "value": "JO"
+  },
+  {
+   "count": 3,
+   "value": "CL"
+  },
+  {
+   "count": 3,
+   "value": "IL"
+  },
+  {
+   "count": 3,
+   "value": "SN"
+  },
+  {
+   "count": 2,
+   "value": "FR"
+  },
+  {
+   "count": 2,
+   "value": "PR"
+  },
+  {
+   "count": 1,
+   "value": "BE"
+  },
+  {
+   "count": 1,
+   "value": "KZ"
+  },
+  {
+   "count": 1,
+   "value": "MZ"
+  },
+  {
+   "count": 1,
+   "value": "TR"
+  },
+  {
+   "count": 1,
+   "value": "UA"
+  }
+ ],
+ "asn": [
+  {
+   "count": 19779,
+   "value": "as37492"
+  },
+  {
+   "count": 2958,
+   "value": "as4760"
+  },
+  {
+   "count": 1275,
+   "value": "as37693"
+  },
+  {
+   "count": 899,
+   "value": "as4775"
+  },
+  {
+   "count": 749,
+   "value": "as63949"
+  },
+  {
+   "count": 628,
+   "value": "as55990"
+  },
+  {
+   "count": 381,
+   "value": "as29571"
+  },
+  {
+   "count": 313,
+   "value": "as45102"
+  },
+  {
+   "count": 233,
+   "value": "as37963"
+  },
+  {
+   "count": 203,
+   "value": "as20294"
+  },
+  {
+   "count": 144,
+   "value": "as132199"
+  },
+  {
+   "count": 115,
+   "value": "as50010"
+  },
+  {
+   "count": 75,
+   "value": "as59706"
+  },
+  {
+   "count": 68,
+   "value": "as18001"
+  },
+  {
+   "count": 63,
+   "value": "as12091"
+  },
+  {
+   "count": 49,
+   "value": "as37340"
+  },
+  {
+   "count": 32,
+   "value": "as27759"
+  },
+  {
+   "count": 25,
+   "value": "as154177"
+  },
+  {
+   "count": 20,
+   "value": "as136907"
+  },
+  {
+   "count": 20,
+   "value": "as44244"
+  },
+  {
+   "count": 16,
+   "value": "as45960"
+  },
+  {
+   "count": 12,
+   "value": "as55490"
+  },
+  {
+   "count": 11,
+   "value": "as58172"
+  },
+  {
+   "count": 8,
+   "value": "as20473"
+  },
+  {
+   "count": 8,
+   "value": "as36873"
+  },
+  {
+   "count": 7,
+   "value": "as36994"
+  },
+  {
+   "count": 7,
+   "value": "as37611"
+  },
+  {
+   "count": 7,
+   "value": "as58519"
+  },
+  {
+   "count": 6,
+   "value": "as37577"
+  },
+  {
+   "count": 5,
+   "value": "as29975"
+  },
+  {
+   "count": 5,
+   "value": "as36925"
+  },
+  {
+   "count": 5,
+   "value": "as36935"
+  },
+  {
+   "count": 4,
+   "value": "as197207"
+  },
+  {
+   "count": 4,
+   "value": "as8697"
+  },
+  {
+   "count": 3,
+   "value": "as37457"
+  },
+  {
+   "count": 3,
+   "value": "as43754"
+  },
+  {
+   "count": 3,
+   "value": "as64516"
+  },
+  {
+   "count": 3,
+   "value": "as8346"
+  },
+  {
+   "count": 2,
+   "value": "as10396"
+  },
+  {
+   "count": 2,
+   "value": "as34369"
+  },
+  {
+   "count": 1,
+   "value": "as11351"
+  },
+  {
+   "count": 1,
+   "value": "as11404"
+  },
+  {
+   "count": 1,
+   "value": "as12322"
+  },
+  {
+   "count": 1,
+   "value": "as17924"
+  },
+  {
+   "count": 1,
+   "value": "as19653"
+  },
+  {
+   "count": 1,
+   "value": "as20001"
+  },
+  {
+   "count": 1,
+   "value": "as20011"
+  },
+  {
+   "count": 1,
+   "value": "as20382"
+  },
+  {
+   "count": 1,
+   "value": "as206388"
+  },
+  {
+   "count": 1,
+   "value": "as26599"
+  },
+  {
+   "count": 1,
+   "value": "as30619"
+  },
+  {
+   "count": 1,
+   "value": "as3352"
+  },
+  {
+   "count": 1,
+   "value": "as33651"
+  },
+  {
+   "count": 1,
+   "value": "as39501"
+  },
+  {
+   "count": 1,
+   "value": "as400194"
+  },
+  {
+   "count": 1,
+   "value": "as4134"
+  },
+  {
+   "count": 1,
+   "value": "as46375"
+  },
+  {
+   "count": 1,
+   "value": "as46392"
+  },
+  {
+   "count": 1,
+   "value": "as48359"
+  },
+  {
+   "count": 1,
+   "value": "as4837"
+  },
+  {
+   "count": 1,
+   "value": "as49100"
+  },
+  {
+   "count": 1,
+   "value": "as5713"
+  },
+  {
+   "count": 1,
+   "value": "as6848"
+  },
+  {
+   "count": 1,
+   "value": "as7018"
+  },
+  {
+   "count": 1,
+   "value": "as7470"
+  },
+  {
+   "count": 1,
+   "value": "as9269"
+  },
+  {
+   "count": 1,
+   "value": "as9304"
+  }
+ ],
+ "ports": [
+  {
+   "count": 20907,
+   "value": 7547
+  },
+  {
+   "count": 3494,
+   "value": 5400
+  },
+  {
+   "count": 1277,
+   "value": 51005
+  },
+  {
+   "count": 395,
+   "value": 50805
+  },
+  {
+   "count": 120,
+   "value": 7676
+  },
+  {
+   "count": 5,
+   "value": 37
+  },
+  {
+   "count": 5,
+   "value": 5603
+  },
+  {
+   "count": 5,
+   "value": 10533
+  },
+  {
+   "count": 4,
+   "value": 92
+  },
+  {
+   "count": 4,
+   "value": 311
+  },
+  {
+   "count": 4,
+   "value": 1444
+  },
+  {
+   "count": 4,
+   "value": 2250
+  },
+  {
+   "count": 4,
+   "value": 3057
+  },
+  {
+   "count": 4,
+   "value": 4300
+  },
+  {
+   "count": 4,
+   "value": 5271
+  },
+  {
+   "count": 4,
+   "value": 7473
+  },
+  {
+   "count": 4,
+   "value": 8018
+  },
+  {
+   "count": 4,
+   "value": 8150
+  },
+  {
+   "count": 4,
+   "value": 8605
+  },
+  {
+   "count": 4,
+   "value": 8935
+  },
+  {
+   "count": 4,
+   "value": 9011
+  },
+  {
+   "count": 4,
+   "value": 9057
+  },
+  {
+   "count": 4,
+   "value": 10049
+  },
+  {
+   "count": 4,
+   "value": 12554
+  },
+  {
+   "count": 4,
+   "value": 14147
+  },
+  {
+   "count": 4,
+   "value": 17775
+  },
+  {
+   "count": 4,
+   "value": 18029
+  },
+  {
+   "count": 3,
+   "value": 19
+  },
+  {
+   "count": 3,
+   "value": 122
+  },
+  {
+   "count": 3,
+   "value": 451
+  },
+  {
+   "count": 3,
+   "value": 631
+  },
+  {
+   "count": 3,
+   "value": 1337
+  },
+  {
+   "count": 3,
+   "value": 1388
+  },
+  {
+   "count": 3,
+   "value": 1605
+  },
+  {
+   "count": 3,
+   "value": 2082
+  },
+  {
+   "count": 3,
+   "value": 2154
+  },
+  {
+   "count": 3,
+   "value": 2210
+  },
+  {
+   "count": 3,
+   "value": 2220
+  },
+  {
+   "count": 3,
+   "value": 2320
+  },
+  {
+   "count": 3,
+   "value": 2550
+  },
+  {
+   "count": 3,
+   "value": 3070
+  },
+  {
+   "count": 3,
+   "value": 3071
+  },
+  {
+   "count": 3,
+   "value": 3107
+  },
+  {
+   "count": 3,
+   "value": 3567
+  },
+  {
+   "count": 3,
+   "value": 3580
+  },
+  {
+   "count": 3,
+   "value": 4022
+  },
+  {
+   "count": 3,
+   "value": 4117
+  },
+  {
+   "count": 3,
+   "value": 4343
+  },
+  {
+   "count": 3,
+   "value": 4567
+  },
+  {
+   "count": 3,
+   "value": 4664
+  },
+  {
+   "count": 3,
+   "value": 5135
+  },
+  {
+   "count": 3,
+   "value": 5251
+  },
+  {
+   "count": 3,
+   "value": 6602
+  },
+  {
+   "count": 3,
+   "value": 6998
+  },
+  {
+   "count": 3,
+   "value": 7443
+  },
+  {
+   "count": 3,
+   "value": 7777
+  },
+  {
+   "count": 3,
+   "value": 7801
+  },
+  {
+   "count": 3,
+   "value": 7861
+  },
+  {
+   "count": 3,
+   "value": 8008
+  },
+  {
+   "count": 3,
+   "value": 8029
+  },
+  {
+   "count": 3,
+   "value": 8151
+  },
+  {
+   "count": 3,
+   "value": 8158
+  },
+  {
+   "count": 3,
+   "value": 8164
+  },
+  {
+   "count": 3,
+   "value": 8171
+  },
+  {
+   "count": 3,
+   "value": 8243
+  },
+  {
+   "count": 3,
+   "value": 8384
+  },
+  {
+   "count": 3,
+   "value": 8412
+  },
+  {
+   "count": 3,
+   "value": 8475
+  },
+  {
+   "count": 3,
+   "value": 8573
+  },
+  {
+   "count": 3,
+   "value": 8640
+  },
+  {
+   "count": 3,
+   "value": 8831
+  },
+  {
+   "count": 3,
+   "value": 8833
+  },
+  {
+   "count": 3,
+   "value": 8888
+  },
+  {
+   "count": 3,
+   "value": 8907
+  },
+  {
+   "count": 3,
+   "value": 9002
+  },
+  {
+   "count": 3,
+   "value": 9019
+  },
+  {
+   "count": 3,
+   "value": 9034
+  },
+  {
+   "count": 3,
+   "value": 9084
+  },
+  {
+   "count": 3,
+   "value": 9183
+  },
+  {
+   "count": 3,
+   "value": 9191
+  },
+  {
+   "count": 3,
+   "value": 9213
+  },
+  {
+   "count": 3,
+   "value": 9244
+  },
+  {
+   "count": 3,
+   "value": 9305
+  },
+  {
+   "count": 3,
+   "value": 9943
+  },
+  {
+   "count": 3,
+   "value": 10205
+  },
+  {
+   "count": 3,
+   "value": 12145
+  },
+  {
+   "count": 3,
+   "value": 12169
+  },
+  {
+   "count": 3,
+   "value": 12191
+  },
+  {
+   "count": 3,
+   "value": 12194
+  },
+  {
+   "count": 3,
+   "value": 12293
+  },
+  {
+   "count": 3,
+   "value": 12358
+  },
+  {
+   "count": 3,
+   "value": 12413
+  },
+  {
+   "count": 3,
+   "value": 12425
+  },
+  {
+   "count": 3,
+   "value": 12482
+  },
+  {
+   "count": 3,
+   "value": 12525
+  },
+  {
+   "count": 3,
+   "value": 12549
+  },
+  {
+   "count": 3,
+   "value": 12581
+  },
+  {
+   "count": 3,
+   "value": 12589
+  },
+  {
+   "count": 3,
+   "value": 13082
+  },
+  {
+   "count": 3,
+   "value": 14897
+  }
+ ],
+ "orgs": [],
+ "name": "CWMP-Agent (Orange Tunisie)"
+}

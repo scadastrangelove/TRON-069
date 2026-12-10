@@ -1,0 +1,67 @@
+{
+ "dork": "\"NettyServer\" country:IT",
+ "total": 33594,
+ "taken": "2026-11-30T23:48:31+00:00",
+ "run_id": "fb070c46-3656-443c-b038-76dd72addfe6",
+ "collection_status": "ok",
+ "requested_facets": "country:250,org:100,asn:100,port:100",
+ "facet_meta": {
+  "country": {
+   "values_returned": 1,
+   "covered": 33594,
+   "remainder": 0
+  },
+  "org": {
+   "values_returned": 1,
+   "covered": 33594,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 1,
+   "covered": 33594,
+   "remainder": 0
+  },
+  "port": {
+   "values_returned": 1,
+   "covered": 33594,
+   "remainder": 0
+  }
+ },
+ "countries": [
+  {
+   "count": 33594,
+   "value": "IT"
+  }
+ ],
+ "asn": [
+  {
+   "count": 33594,
+   "value": "as1267"
+  }
+ ],
+ "ports": [
+  {
+   "count": 33594,
+   "value": 7547
+  }
+ ],
+ "orgs": [
+  {
+   "count": 33594,
+   "value": "WIND TRE S.P.A."
+  }
+ ],
+ "id": "fact-nettyserver-b44e80cd32",
+ "parent": "nettyserver",
+ "group": "facts",
+ "label": {
+  "en": "NettyServer Italy slice",
+  "ru": "Срез NettyServer в Италии",
+  "es": "Corte NettyServer en Italia",
+  "zh": "意大利 NettyServer 切片"
+ },
+ "source": {
+  "file": "ACS-HUNT.md"
+ },
+ "denominator": null
+}

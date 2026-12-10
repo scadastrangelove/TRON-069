@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RDK-B — remote syslog command injection fixed in 2.10.0 | TRON-069</title><link rel="canonical" href="https://scadastrangelove.github.io/TRON-069/publications/rdkb-remote-syslog-20261012.html">
+<meta name="description" content="RDK&#x27;s provisioning-and-management 2.10.0 includes RDKB-66685, a public command-injection fix in remote syslog configuration. Upstream PR #359 was merged on 23 September 2026; the 2.10.0 tag was created on 12 October at 06:27:32 UTC. The fix is listed in the release changelog."><link rel="stylesheet" href="reader.css"></head>
+<body><header><nav><a href="../index.html">TRON-069</a><a href="news-en.html">News</a><a href="index.html">Public disclosures</a></nav></header>
+<main><h1>RDK-B — remote syslog command injection fixed in 2.10.0</h1><p>RDK's <code>provisioning-and-management</code> 2.10.0 includes <strong>RDKB-66685</strong>, a public
+command-injection fix in remote syslog configuration. Upstream
+<a href="https://github.com/rdkcentral/provisioning-and-management/pull/359">PR #359</a>
+was merged on 23 September 2026; the
+<a href="https://github.com/rdkcentral/provisioning-and-management/tree/2.10.0">2.10.0 tag</a>
+was created on 12 October at 06:27:32 UTC. The fix is listed in the
+<a href="https://github.com/rdkcentral/provisioning-and-management/blob/2.10.0/CHANGELOG.md">release changelog</a>.</p>
+<p>The affected management parameter is
+<code>Device.X_CISCO_COM_Diagnostics.Syslog.RemoteLog.Host</code>.
+The patch validates the host, checks its length in the parameter setter, and
+replaces <code>vsystem</code> with <code>v_secure_system</code> when starting syslogd. This is a fix in
+the provisioning component shipped alongside the TR-069 agent; the agent's
+separate 2.5.0 version does not identify the fixed provisioning code.</p>
+<p>This illustrates the <strong>ACS → CPE</strong> leg of the
+<a href="bad-cpe.html#management-to-device">Bad CPE model</a>: control over a writable
+management parameter can reach command execution on a device. An ACS takeover
+would supply that control where the parameter is exposed and writable through
+the ACS. The upstream fix establishes this downstream mechanism; a complete
+CPE → ACS → fleet chain would also require a way to compromise the ACS.</p>
+<p>The atlas links this report to <code>rdk-b-ccsptr069pa</code> as RDK-B platform context.
+Its fingerprint does not reveal the provisioning component version, build
+options or operator patch status. Sources checked on 11 November 2026.</p>
+<footer><a href="https://github.com/scadastrangelove/TRON-069/blob/main/PUBLIC-DISCLOSURES.md#rdkb-remote-syslog-20261012">Source on GitHub</a></footer></main></body></html>

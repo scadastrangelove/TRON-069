@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>icwmp (iopsys) — fixes confirmed 15 October 2026 | TRON-069</title><link rel="canonical" href="https://scadastrangelove.github.io/TRON-069/publications/iopsys-icwmp-20261020.html">
+<meta name="description" content="On 15 October, iopsys confirmed that all six vulnerabilities reported during TRON-069 research, together with additional issues in the report, had been addressed on the devel branch. This atlas notice was published on 20 October."><link rel="stylesheet" href="reader.css"></head>
+<body><header><nav><a href="../index.html">TRON-069</a><a href="news-en.html">News</a><a href="index.html">Public disclosures</a></nav></header>
+<main><h1>icwmp (iopsys) — fixes confirmed 15 October 2026</h1><p>On 15 October, iopsys confirmed that all six vulnerabilities reported during
+TRON-069 research, together with additional issues in the report, had been
+addressed on the <code>devel</code> branch. This atlas notice was published on 20 October.</p>
+<p>The vendor supplied the following public fix references:</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Finding</th>
+<th>Fix commits</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Connection Request authentication bypass</td>
+<td><a href="https://dev.iopsys.eu/bbf/icwmp/-/commit/2a55b867f0880ffc704cb5daaf957faa8d012786">Clear digest parameters before parsing Authorization</a></td>
+</tr>
+<tr>
+<td>TLS certificate verification for HTTPS file transfers</td>
+<td><a href="https://dev.iopsys.eu/bbf/icwmp/-/commit/08fb8d24ef05e718305f456faba6faf91741b05a">Verify the TLS peer</a></td>
+</tr>
+<tr>
+<td>Command injection through Download URL / <code>macro_engine.sh</code></td>
+<td><a href="https://dev.iopsys.eu/bbf/icwmp/-/commit/32231b7278aae6851eb495c49d95b6ce0ba4102e">Use TargetFileName for vendor configuration import</a>; <a href="https://dev.iopsys.eu/bbf/icwmp/-/commit/be0720a239960c799af967b1dea2adc2b6b46e94">store downloaded web content at a fixed path</a></td>
+</tr>
+<tr>
+<td>ScheduleDownload crash</td>
+<td><a href="https://dev.iopsys.eu/bbf/icwmp/-/commit/a1e8961a2232a0702c0b5833bec57796ba947934">Fix TimeWindowList parsing</a></td>
+</tr>
+<tr>
+<td>Connection Request password exposure in logs</td>
+<td><a href="https://dev.iopsys.eu/bbf/icwmp/-/commit/c0cd22f9d193ab942296fa4ef7b728bbd3a7f5cd">Do not log passwords</a></td>
+</tr>
+<tr>
+<td>DHCP option-125 parser buffer overflow</td>
+<td><a href="https://dev.iopsys.eu/bbf/icwmp/-/commit/c60da39366c8cda667b9d34b52e1049ccaa00643">Fix the parser stack overflow</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>Status: vendor-confirmed fixes on <code>devel</code>. Public commit references checked on
+20 October 2026. Thank you to the iopsys team for the fixes and coordination.</p>
+<footer><a href="https://github.com/scadastrangelove/TRON-069/blob/main/PUBLIC-DISCLOSURES.md#iopsys-icwmp-20261020">Source on GitHub</a></footer></main></body></html>

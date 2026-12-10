@@ -1,0 +1,935 @@
+{
+ "dork": "\"HuaweiHomeGateway\" \"WWW-Authenticate: Basic\" -country:DE",
+ "total": 10447,
+ "taken": "2026-11-30T23:48:33+00:00",
+ "run_id": "fb070c46-3656-443c-b038-76dd72addfe6",
+ "collection_status": "ok",
+ "requested_facets": "country:250,org:100,asn:100,port:100",
+ "facet_meta": {
+  "country": {
+   "values_returned": 30,
+   "covered": 10447,
+   "remainder": 0
+  },
+  "org": {
+   "values_returned": 73,
+   "covered": 10447,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 18,
+   "covered": 10447,
+   "remainder": 0
+  },
+  "port": {
+   "values_returned": 100,
+   "covered": 9972,
+   "remainder": 475
+  }
+ },
+ "countries": [
+  {
+   "count": 7322,
+   "value": "SA"
+  },
+  {
+   "count": 2086,
+   "value": "PT"
+  },
+  {
+   "count": 287,
+   "value": "MD"
+  },
+  {
+   "count": 150,
+   "value": "US"
+  },
+  {
+   "count": 78,
+   "value": "GB"
+  },
+  {
+   "count": 58,
+   "value": "IN"
+  },
+  {
+   "count": 55,
+   "value": "ZA"
+  },
+  {
+   "count": 45,
+   "value": "CH"
+  },
+  {
+   "count": 43,
+   "value": "AR"
+  },
+  {
+   "count": 37,
+   "value": "JP"
+  },
+  {
+   "count": 33,
+   "value": "IE"
+  },
+  {
+   "count": 31,
+   "value": "IL"
+  },
+  {
+   "count": 30,
+   "value": "BR"
+  },
+  {
+   "count": 28,
+   "value": "SE"
+  },
+  {
+   "count": 24,
+   "value": "CA"
+  },
+  {
+   "count": 23,
+   "value": "FR"
+  },
+  {
+   "count": 23,
+   "value": "ID"
+  },
+  {
+   "count": 18,
+   "value": "AU"
+  },
+  {
+   "count": 12,
+   "value": "MX"
+  },
+  {
+   "count": 11,
+   "value": "HK"
+  },
+  {
+   "count": 11,
+   "value": "IT"
+  },
+  {
+   "count": 10,
+   "value": "SG"
+  },
+  {
+   "count": 9,
+   "value": "TR"
+  },
+  {
+   "count": 8,
+   "value": "KR"
+  },
+  {
+   "count": 5,
+   "value": "ES"
+  },
+  {
+   "count": 5,
+   "value": "TH"
+  },
+  {
+   "count": 2,
+   "value": "NZ"
+  },
+  {
+   "count": 1,
+   "value": "CZ"
+  },
+  {
+   "count": 1,
+   "value": "EG"
+  },
+  {
+   "count": 1,
+   "value": "TW"
+  }
+ ],
+ "asn": [
+  {
+   "count": 7337,
+   "value": "as25019"
+  },
+  {
+   "count": 2081,
+   "value": "as2860"
+  },
+  {
+   "count": 372,
+   "value": "as16509"
+  },
+  {
+   "count": 288,
+   "value": "as8075"
+  },
+  {
+   "count": 287,
+   "value": "as31252"
+  },
+  {
+   "count": 43,
+   "value": "as22927"
+  },
+  {
+   "count": 9,
+   "value": "as47331"
+  },
+  {
+   "count": 6,
+   "value": "as1897"
+  },
+  {
+   "count": 6,
+   "value": "as8151"
+  },
+  {
+   "count": 5,
+   "value": "as14618"
+  },
+  {
+   "count": 4,
+   "value": "as26599"
+  },
+  {
+   "count": 2,
+   "value": "as3320"
+  },
+  {
+   "count": 2,
+   "value": "as4771"
+  },
+  {
+   "count": 1,
+   "value": "as11427"
+  },
+  {
+   "count": 1,
+   "value": "as196735"
+  },
+  {
+   "count": 1,
+   "value": "as24835"
+  },
+  {
+   "count": 1,
+   "value": "as2514"
+  },
+  {
+   "count": 1,
+   "value": "as265611"
+  }
+ ],
+ "ports": [
+  {
+   "count": 9481,
+   "value": 7547
+  },
+  {
+   "count": 298,
+   "value": 8081
+  },
+  {
+   "count": 4,
+   "value": 51005
+  },
+  {
+   "count": 3,
+   "value": 2762
+  },
+  {
+   "count": 3,
+   "value": 5858
+  },
+  {
+   "count": 3,
+   "value": 6602
+  },
+  {
+   "count": 3,
+   "value": 8069
+  },
+  {
+   "count": 3,
+   "value": 8090
+  },
+  {
+   "count": 3,
+   "value": 10040
+  },
+  {
+   "count": 3,
+   "value": 12000
+  },
+  {
+   "count": 3,
+   "value": 14147
+  },
+  {
+   "count": 3,
+   "value": 14897
+  },
+  {
+   "count": 3,
+   "value": 18002
+  },
+  {
+   "count": 3,
+   "value": 20547
+  },
+  {
+   "count": 3,
+   "value": 21001
+  },
+  {
+   "count": 3,
+   "value": 21247
+  },
+  {
+   "count": 3,
+   "value": 50070
+  },
+  {
+   "count": 3,
+   "value": 59012
+  },
+  {
+   "count": 2,
+   "value": 97
+  },
+  {
+   "count": 2,
+   "value": 179
+  },
+  {
+   "count": 2,
+   "value": 427
+  },
+  {
+   "count": 2,
+   "value": 447
+  },
+  {
+   "count": 2,
+   "value": 1200
+  },
+  {
+   "count": 2,
+   "value": 1414
+  },
+  {
+   "count": 2,
+   "value": 1447
+  },
+  {
+   "count": 2,
+   "value": 2003
+  },
+  {
+   "count": 2,
+   "value": 2200
+  },
+  {
+   "count": 2,
+   "value": 2225
+  },
+  {
+   "count": 2,
+   "value": 2232
+  },
+  {
+   "count": 2,
+   "value": 2233
+  },
+  {
+   "count": 2,
+   "value": 3047
+  },
+  {
+   "count": 2,
+   "value": 3097
+  },
+  {
+   "count": 2,
+   "value": 3131
+  },
+  {
+   "count": 2,
+   "value": 3341
+  },
+  {
+   "count": 2,
+   "value": 3510
+  },
+  {
+   "count": 2,
+   "value": 4040
+  },
+  {
+   "count": 2,
+   "value": 4117
+  },
+  {
+   "count": 2,
+   "value": 4664
+  },
+  {
+   "count": 2,
+   "value": 4949
+  },
+  {
+   "count": 2,
+   "value": 5010
+  },
+  {
+   "count": 2,
+   "value": 5231
+  },
+  {
+   "count": 2,
+   "value": 5997
+  },
+  {
+   "count": 2,
+   "value": 7071
+  },
+  {
+   "count": 2,
+   "value": 7473
+  },
+  {
+   "count": 2,
+   "value": 7474
+  },
+  {
+   "count": 2,
+   "value": 8080
+  },
+  {
+   "count": 2,
+   "value": 8139
+  },
+  {
+   "count": 2,
+   "value": 8140
+  },
+  {
+   "count": 2,
+   "value": 8147
+  },
+  {
+   "count": 2,
+   "value": 8200
+  },
+  {
+   "count": 2,
+   "value": 8590
+  },
+  {
+   "count": 2,
+   "value": 8802
+  },
+  {
+   "count": 2,
+   "value": 8880
+  },
+  {
+   "count": 2,
+   "value": 8883
+  },
+  {
+   "count": 2,
+   "value": 9041
+  },
+  {
+   "count": 2,
+   "value": 9047
+  },
+  {
+   "count": 2,
+   "value": 9097
+  },
+  {
+   "count": 2,
+   "value": 9252
+  },
+  {
+   "count": 2,
+   "value": 9447
+  },
+  {
+   "count": 2,
+   "value": 9797
+  },
+  {
+   "count": 2,
+   "value": 9971
+  },
+  {
+   "count": 2,
+   "value": 10020
+  },
+  {
+   "count": 2,
+   "value": 10023
+  },
+  {
+   "count": 2,
+   "value": 10047
+  },
+  {
+   "count": 2,
+   "value": 11112
+  },
+  {
+   "count": 2,
+   "value": 12249
+  },
+  {
+   "count": 2,
+   "value": 12280
+  },
+  {
+   "count": 2,
+   "value": 12397
+  },
+  {
+   "count": 2,
+   "value": 12462
+  },
+  {
+   "count": 2,
+   "value": 12511
+  },
+  {
+   "count": 2,
+   "value": 14903
+  },
+  {
+   "count": 2,
+   "value": 18028
+  },
+  {
+   "count": 2,
+   "value": 18084
+  },
+  {
+   "count": 2,
+   "value": 19071
+  },
+  {
+   "count": 2,
+   "value": 20512
+  },
+  {
+   "count": 2,
+   "value": 25005
+  },
+  {
+   "count": 2,
+   "value": 35250
+  },
+  {
+   "count": 2,
+   "value": 49684
+  },
+  {
+   "count": 2,
+   "value": 53806
+  },
+  {
+   "count": 2,
+   "value": 57788
+  },
+  {
+   "count": 1,
+   "value": 20
+  },
+  {
+   "count": 1,
+   "value": 37
+  },
+  {
+   "count": 1,
+   "value": 49
+  },
+  {
+   "count": 1,
+   "value": 53
+  },
+  {
+   "count": 1,
+   "value": 70
+  },
+  {
+   "count": 1,
+   "value": 80
+  },
+  {
+   "count": 1,
+   "value": 82
+  },
+  {
+   "count": 1,
+   "value": 83
+  },
+  {
+   "count": 1,
+   "value": 86
+  },
+  {
+   "count": 1,
+   "value": 91
+  },
+  {
+   "count": 1,
+   "value": 96
+  },
+  {
+   "count": 1,
+   "value": 102
+  },
+  {
+   "count": 1,
+   "value": 104
+  },
+  {
+   "count": 1,
+   "value": 195
+  },
+  {
+   "count": 1,
+   "value": 347
+  },
+  {
+   "count": 1,
+   "value": 389
+  },
+  {
+   "count": 1,
+   "value": 440
+  },
+  {
+   "count": 1,
+   "value": 441
+  },
+  {
+   "count": 1,
+   "value": 443
+  },
+  {
+   "count": 1,
+   "value": 444
+  }
+ ],
+ "orgs": [
+  {
+   "count": 1343,
+   "value": "NOS COMUNICACOES S.A."
+  },
+  {
+   "count": 1308,
+   "value": "STC, Dammam Residential Fixed-Broadband"
+  },
+  {
+   "count": 1288,
+   "value": "STC, Jeddah Residential Fixed-Broadband"
+  },
+  {
+   "count": 1274,
+   "value": "STC, Riyadh Residential Fixed-Broadband"
+  },
+  {
+   "count": 744,
+   "value": "NOS COMUNICACOES, S.A."
+  },
+  {
+   "count": 395,
+   "value": "STC, Madinah Residential Fixed-Broadband"
+  },
+  {
+   "count": 378,
+   "value": "STC, Riyadh-Residential-Fixed-Broadband"
+  },
+  {
+   "count": 375,
+   "value": "STC, Al-Qassim Residential Fixed-Broadband"
+  },
+  {
+   "count": 343,
+   "value": "STC, Khobar Residential Fixed-Broadband"
+  },
+  {
+   "count": 312,
+   "value": "STC, Khamis Mushait Residential-Fixed-Broadband"
+  },
+  {
+   "count": 288,
+   "value": "Microsoft Corporation"
+  },
+  {
+   "count": 261,
+   "value": "STC, Jeddah-Residential-Fixed-Broadband"
+  },
+  {
+   "count": 237,
+   "value": "SC STARNET SRL"
+  },
+  {
+   "count": 200,
+   "value": "STC, Khamis Mushait Residential Fixed-Broadband"
+  },
+  {
+   "count": 197,
+   "value": "Saudi Telecom Company JSC"
+  },
+  {
+   "count": 135,
+   "value": "STC, Madinah Residential-Fixed-Broadband"
+  },
+  {
+   "count": 128,
+   "value": "STC, Al Qassim Residential Fixed-Broadband"
+  },
+  {
+   "count": 124,
+   "value": "STC, Riyadh Residential Fixed-broadband"
+  },
+  {
+   "count": 123,
+   "value": "STC, Madinah ResidentialFixed-Broadband"
+  },
+  {
+   "count": 119,
+   "value": "STC, Khamis Mushait-Residential-Fixed-Broadband"
+  },
+  {
+   "count": 117,
+   "value": "STC, Residential Fixed-Broadband"
+  },
+  {
+   "count": 81,
+   "value": "Amazon.com, Inc."
+  },
+  {
+   "count": 80,
+   "value": "Amazon Technologies Inc."
+  },
+  {
+   "count": 73,
+   "value": "STC, Riyadh Residential-Fixed-Broadband"
+  },
+  {
+   "count": 69,
+   "value": "STC, Dammam-Residential-Fixed-Broadband"
+  },
+  {
+   "count": 50,
+   "value": "StarNet Solutii SRL"
+  },
+  {
+   "count": 43,
+   "value": "Telefonica de Argentina"
+  },
+  {
+   "count": 40,
+   "value": "STC, Madinah -Residential-Fixed-Broadband"
+  },
+  {
+   "count": 39,
+   "value": "STC, Makkah Residential Fixed-Broadband"
+  },
+  {
+   "count": 37,
+   "value": "STC, Khobar-Residential-Fixed-Broadband"
+  },
+  {
+   "count": 31,
+   "value": "A100 ROW Inc"
+  },
+  {
+   "count": 28,
+   "value": "Amazon Data Services South Africa"
+  },
+  {
+   "count": 26,
+   "value": "Amazon Data Services Sweden"
+  },
+  {
+   "count": 22,
+   "value": "Amazon Data Services Canada"
+  },
+  {
+   "count": 22,
+   "value": "Amazon Data Services Jakarta"
+  },
+  {
+   "count": 17,
+   "value": "Amazon Data Services India"
+  },
+  {
+   "count": 15,
+   "value": "Amazon Data Services France"
+  },
+  {
+   "count": 8,
+   "value": "Amazon Data Services Hong Kong"
+  },
+  {
+   "count": 6,
+   "value": "Amazon Data Services Singapore"
+  },
+  {
+   "count": 5,
+   "value": "Amazon Corporate Services Pty Ltd"
+  },
+  {
+   "count": 5,
+   "value": "Amazon Data Services Italy"
+  },
+  {
+   "count": 5,
+   "value": "Amazon Data Services Mexico"
+  },
+  {
+   "count": 5,
+   "value": "Uninet S.A. de C.V."
+  },
+  {
+   "count": 4,
+   "value": "Amazon Data Services Japan"
+  },
+  {
+   "count": 4,
+   "value": "Amazon Data Services Osaka"
+  },
+  {
+   "count": 4,
+   "value": "Infrastructure"
+  },
+  {
+   "count": 4,
+   "value": "TELEFÔNICA BRASIL S.A"
+  },
+  {
+   "count": 3,
+   "value": "AWS Asia Pacific (Seoul) Region"
+  },
+  {
+   "count": 3,
+   "value": "Amazon Data Services Northern Virginia"
+  },
+  {
+   "count": 2,
+   "value": "Amazon Data Services Switzerland"
+  },
+  {
+   "count": 2,
+   "value": "Amazon Data Services UK"
+  },
+  {
+   "count": 2,
+   "value": "Deutsche Telekom AG"
+  },
+  {
+   "count": 2,
+   "value": "Spark New Zealand Trading Ltd"
+  },
+  {
+   "count": 2,
+   "value": "TT ADSL-TTnet_dynamic_ulus"
+  },
+  {
+   "count": 1,
+   "value": "Amazon Data Services Australia"
+  },
+  {
+   "count": 1,
+   "value": "Amazon Data Services Brazil"
+  },
+  {
+   "count": 1,
+   "value": "Amazon Data Services Ireland Limited"
+  },
+  {
+   "count": 1,
+   "value": "Amazon Data Services Spain"
+  },
+  {
+   "count": 1,
+   "value": "Charter Communications Inc"
+  },
+  {
+   "count": 1,
+   "value": "Cogent Communications, LLC"
+  },
+  {
+   "count": 1,
+   "value": "JON.CZ - BLANSKO - Customers - Dynamic - SEBROV2"
+  },
+  {
+   "count": 1,
+   "value": "STC - Riyadh Residential Fixed-Broadband"
+  },
+  {
+   "count": 1,
+   "value": "STC, Madinah-Residential-Fixed-Broadband"
+  },
+  {
+   "count": 1,
+   "value": "Server Hosting Service (NTTPCCommunications,Inc.)"
+  },
+  {
+   "count": 1,
+   "value": "TT ADSL-TT net_ulu"
+  },
+  {
+   "count": 1,
+   "value": "TT ADSL-TTnet _dynamic_aci"
+  },
+  {
+   "count": 1,
+   "value": "TT ADSL-TTnet_ dynamic_ulus"
+  },
+  {
+   "count": 1,
+   "value": "TT ADSL-TTnet_dynamic_aci"
+  },
+  {
+   "count": 1,
+   "value": "TT ADSL-TTnet_dynamic_gay"
+  },
+  {
+   "count": 1,
+   "value": "TT ADSL-dynamic-TTNet"
+  },
+  {
+   "count": 1,
+   "value": "TT ADSL-statik_ulus"
+  },
+  {
+   "count": 1,
+   "value": "Telefonos del Noroeste, S.A. de C.V."
+  },
+  {
+   "count": 1,
+   "value": "Vodafone Data - Vodafone Data"
+  }
+ ],
+ "id": "huawei-basic-outside-de",
+ "parent": "huaweihomegateway",
+ "group": "writeup-followups",
+ "label": {
+  "ru": "Huawei Basic вне Германии",
+  "en": "Huawei Basic outside Germany",
+  "es": "Huawei Basic fuera de Alemania",
+  "zh": "德国以外的 Huawei Basic"
+ },
+ "source": {
+  "file": "DEANON-HUAWEI-CR.md"
+ },
+ "denominator": null
+}

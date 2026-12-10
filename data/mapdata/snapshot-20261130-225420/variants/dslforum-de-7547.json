@@ -1,0 +1,100 @@
+{
+ "dork": "\"DSLForum CPE Management\" country:DE port:7547",
+ "total": 12092,
+ "taken": "2026-11-30T23:48:55+00:00",
+ "run_id": "fb070c46-3656-443c-b038-76dd72addfe6",
+ "collection_status": "ok",
+ "requested_facets": "country:250,org:100,asn:100,port:100",
+ "facet_meta": {
+  "country": {
+   "values_returned": 1,
+   "covered": 12092,
+   "remainder": 0
+  },
+  "org": {
+   "values_returned": 6,
+   "covered": 12092,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 4,
+   "covered": 12092,
+   "remainder": 0
+  },
+  "port": {
+   "values_returned": 1,
+   "covered": 12092,
+   "remainder": 0
+  }
+ },
+ "countries": [
+  {
+   "count": 12092,
+   "value": "DE"
+  }
+ ],
+ "asn": [
+  {
+   "count": 12079,
+   "value": "as3320"
+  },
+  {
+   "count": 6,
+   "value": "as6805"
+  },
+  {
+   "count": 6,
+   "value": "as8881"
+  },
+  {
+   "count": 1,
+   "value": "as12312"
+  }
+ ],
+ "ports": [
+  {
+   "count": 12092,
+   "value": 7547
+  }
+ ],
+ "orgs": [
+  {
+   "count": 12079,
+   "value": "Deutsche Telekom AG"
+  },
+  {
+   "count": 4,
+   "value": "1&1 Telecom GmbH"
+  },
+  {
+   "count": 4,
+   "value": "NCC"
+  },
+  {
+   "count": 2,
+   "value": "1&1 Versatel GmbH"
+  },
+  {
+   "count": 2,
+   "value": "Telefonica Germany GmbH & Co. OHG"
+  },
+  {
+   "count": 1,
+   "value": "ecotel communication ag"
+  }
+ ],
+ "id": "dslforum-de-7547",
+ "parent": "dt-speedport-sdk",
+ "group": "fingerprint-followup",
+ "label": {
+  "en": "DSLForum · DE:7547",
+  "ru": "DSLForum · DE:7547",
+  "es": "DSLForum · DE:7547",
+  "zh": "DSLForum · DE:7547"
+ },
+ "source": {
+  "file": "FINGERPRINTS.md",
+  "anchor": "dslforum-cpe-management"
+ },
+ "denominator": null
+}

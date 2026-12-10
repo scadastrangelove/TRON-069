@@ -1,0 +1,1076 @@
+{
+ "dork": "\"DSLForum CPE Management\" \"Server: Apache\" http.status:401",
+ "total": 76169,
+ "taken": "2026-11-30T23:48:54+00:00",
+ "run_id": "fb070c46-3656-443c-b038-76dd72addfe6",
+ "collection_status": "ok",
+ "requested_facets": "country:250,org:100,asn:100,port:100",
+ "facet_meta": {
+  "country": {
+   "values_returned": 13,
+   "covered": 76169,
+   "remainder": 0
+  },
+  "org": {
+   "values_returned": 100,
+   "covered": 76164,
+   "remainder": 5
+  },
+  "asn": {
+   "values_returned": 43,
+   "covered": 76169,
+   "remainder": 0
+  },
+  "port": {
+   "values_returned": 100,
+   "covered": 66115,
+   "remainder": 10054
+  }
+ },
+ "countries": [
+  {
+   "count": 63020,
+   "value": "DE"
+  },
+  {
+   "count": 10776,
+   "value": "GB"
+  },
+  {
+   "count": 2037,
+   "value": "NL"
+  },
+  {
+   "count": 203,
+   "value": "ES"
+  },
+  {
+   "count": 63,
+   "value": "CA"
+  },
+  {
+   "count": 26,
+   "value": "MX"
+  },
+  {
+   "count": 20,
+   "value": "AU"
+  },
+  {
+   "count": 13,
+   "value": "US"
+  },
+  {
+   "count": 4,
+   "value": "AE"
+  },
+  {
+   "count": 3,
+   "value": "TW"
+  },
+  {
+   "count": 2,
+   "value": "RU"
+  },
+  {
+   "count": 1,
+   "value": "BR"
+  },
+  {
+   "count": 1,
+   "value": "IT"
+  }
+ ],
+ "asn": [
+  {
+   "count": 50932,
+   "value": "as6805"
+  },
+  {
+   "count": 12082,
+   "value": "as3320"
+  },
+  {
+   "count": 9700,
+   "value": "as2856"
+  },
+  {
+   "count": 2031,
+   "value": "as1136"
+  },
+  {
+   "count": 656,
+   "value": "as5089"
+  },
+  {
+   "count": 204,
+   "value": "as56478"
+  },
+  {
+   "count": 177,
+   "value": "as12479"
+  },
+  {
+   "count": 97,
+   "value": "as13285"
+  },
+  {
+   "count": 48,
+   "value": "as25310"
+  },
+  {
+   "count": 30,
+   "value": "as13037"
+  },
+  {
+   "count": 27,
+   "value": "as7992"
+  },
+  {
+   "count": 26,
+   "value": "as15704"
+  },
+  {
+   "count": 26,
+   "value": "as8151"
+  },
+  {
+   "count": 19,
+   "value": "as11260"
+  },
+  {
+   "count": 17,
+   "value": "as6871"
+  },
+  {
+   "count": 16,
+   "value": "as1221"
+  },
+  {
+   "count": 15,
+   "value": "as398721"
+  },
+  {
+   "count": 11,
+   "value": "as56329"
+  },
+  {
+   "count": 7,
+   "value": "as5607"
+  },
+  {
+   "count": 6,
+   "value": "as8881"
+  },
+  {
+   "count": 5,
+   "value": "as207995"
+  },
+  {
+   "count": 5,
+   "value": "as21804"
+  },
+  {
+   "count": 5,
+   "value": "as57112"
+  },
+  {
+   "count": 4,
+   "value": "as11290"
+  },
+  {
+   "count": 4,
+   "value": "as5384"
+  },
+  {
+   "count": 2,
+   "value": "as577"
+  },
+  {
+   "count": 1,
+   "value": "as12312"
+  },
+  {
+   "count": 1,
+   "value": "as135887"
+  },
+  {
+   "count": 1,
+   "value": "as17809"
+  },
+  {
+   "count": 1,
+   "value": "as18049"
+  },
+  {
+   "count": 1,
+   "value": "as18390"
+  },
+  {
+   "count": 1,
+   "value": "as18988"
+  },
+  {
+   "count": 1,
+   "value": "as22423"
+  },
+  {
+   "count": 1,
+   "value": "as29319"
+  },
+  {
+   "count": 1,
+   "value": "as3216"
+  },
+  {
+   "count": 1,
+   "value": "as3462"
+  },
+  {
+   "count": 1,
+   "value": "as35224"
+  },
+  {
+   "count": 1,
+   "value": "as395965"
+  },
+  {
+   "count": 1,
+   "value": "as396338"
+  },
+  {
+   "count": 1,
+   "value": "as4804"
+  },
+  {
+   "count": 1,
+   "value": "as5645"
+  },
+  {
+   "count": 1,
+   "value": "as5769"
+  },
+  {
+   "count": 1,
+   "value": "as7545"
+  }
+ ],
+ "ports": [
+  {
+   "count": 50929,
+   "value": 7170
+  },
+  {
+   "count": 12192,
+   "value": 7547
+  },
+  {
+   "count": 757,
+   "value": 9000
+  },
+  {
+   "count": 214,
+   "value": 9004
+  },
+  {
+   "count": 212,
+   "value": 9003
+  },
+  {
+   "count": 203,
+   "value": 50805
+  },
+  {
+   "count": 146,
+   "value": 9005
+  },
+  {
+   "count": 122,
+   "value": 9009
+  },
+  {
+   "count": 114,
+   "value": 9006
+  },
+  {
+   "count": 87,
+   "value": 9007
+  },
+  {
+   "count": 79,
+   "value": 9008
+  },
+  {
+   "count": 45,
+   "value": 9011
+  },
+  {
+   "count": 35,
+   "value": 9010
+  },
+  {
+   "count": 29,
+   "value": 9012
+  },
+  {
+   "count": 21,
+   "value": 9013
+  },
+  {
+   "count": 20,
+   "value": 4282
+  },
+  {
+   "count": 20,
+   "value": 9014
+  },
+  {
+   "count": 18,
+   "value": 3005
+  },
+  {
+   "count": 17,
+   "value": 18081
+  },
+  {
+   "count": 16,
+   "value": 1224
+  },
+  {
+   "count": 15,
+   "value": 1024
+  },
+  {
+   "count": 15,
+   "value": 1311
+  },
+  {
+   "count": 15,
+   "value": 3333
+  },
+  {
+   "count": 15,
+   "value": 9191
+  },
+  {
+   "count": 14,
+   "value": 7989
+  },
+  {
+   "count": 14,
+   "value": 8010
+  },
+  {
+   "count": 14,
+   "value": 9869
+  },
+  {
+   "count": 14,
+   "value": 10909
+  },
+  {
+   "count": 13,
+   "value": 3260
+  },
+  {
+   "count": 13,
+   "value": 5900
+  },
+  {
+   "count": 13,
+   "value": 8112
+  },
+  {
+   "count": 13,
+   "value": 8666
+  },
+  {
+   "count": 13,
+   "value": 11288
+  },
+  {
+   "count": 13,
+   "value": 20880
+  },
+  {
+   "count": 12,
+   "value": 3689
+  },
+  {
+   "count": 12,
+   "value": 5222
+  },
+  {
+   "count": 12,
+   "value": 5801
+  },
+  {
+   "count": 12,
+   "value": 5985
+  },
+  {
+   "count": 12,
+   "value": 8001
+  },
+  {
+   "count": 12,
+   "value": 28017
+  },
+  {
+   "count": 11,
+   "value": 1414
+  },
+  {
+   "count": 11,
+   "value": 1741
+  },
+  {
+   "count": 11,
+   "value": 2628
+  },
+  {
+   "count": 11,
+   "value": 3310
+  },
+  {
+   "count": 11,
+   "value": 4840
+  },
+  {
+   "count": 11,
+   "value": 5010
+  },
+  {
+   "count": 11,
+   "value": 6633
+  },
+  {
+   "count": 11,
+   "value": 8008
+  },
+  {
+   "count": 11,
+   "value": 8069
+  },
+  {
+   "count": 11,
+   "value": 8728
+  },
+  {
+   "count": 11,
+   "value": 8790
+  },
+  {
+   "count": 11,
+   "value": 9051
+  },
+  {
+   "count": 11,
+   "value": 9595
+  },
+  {
+   "count": 11,
+   "value": 9600
+  },
+  {
+   "count": 11,
+   "value": 9944
+  },
+  {
+   "count": 11,
+   "value": 14147
+  },
+  {
+   "count": 10,
+   "value": 1249
+  },
+  {
+   "count": 10,
+   "value": 1720
+  },
+  {
+   "count": 10,
+   "value": 1801
+  },
+  {
+   "count": 10,
+   "value": 2480
+  },
+  {
+   "count": 10,
+   "value": 3128
+  },
+  {
+   "count": 10,
+   "value": 3388
+  },
+  {
+   "count": 10,
+   "value": 3551
+  },
+  {
+   "count": 10,
+   "value": 4500
+  },
+  {
+   "count": 10,
+   "value": 5005
+  },
+  {
+   "count": 10,
+   "value": 8333
+  },
+  {
+   "count": 10,
+   "value": 23424
+  },
+  {
+   "count": 10,
+   "value": 25565
+  },
+  {
+   "count": 10,
+   "value": 61613
+  },
+  {
+   "count": 9,
+   "value": 1883
+  },
+  {
+   "count": 9,
+   "value": 1962
+  },
+  {
+   "count": 9,
+   "value": 2081
+  },
+  {
+   "count": 9,
+   "value": 2082
+  },
+  {
+   "count": 9,
+   "value": 4040
+  },
+  {
+   "count": 9,
+   "value": 4063
+  },
+  {
+   "count": 9,
+   "value": 4664
+  },
+  {
+   "count": 9,
+   "value": 5009
+  },
+  {
+   "count": 9,
+   "value": 6432
+  },
+  {
+   "count": 9,
+   "value": 6653
+  },
+  {
+   "count": 9,
+   "value": 9080
+  },
+  {
+   "count": 9,
+   "value": 9090
+  },
+  {
+   "count": 9,
+   "value": 9092
+  },
+  {
+   "count": 9,
+   "value": 9151
+  },
+  {
+   "count": 9,
+   "value": 9333
+  },
+  {
+   "count": 9,
+   "value": 21379
+  },
+  {
+   "count": 9,
+   "value": 52311
+  },
+  {
+   "count": 9,
+   "value": 55442
+  },
+  {
+   "count": 9,
+   "value": 55554
+  },
+  {
+   "count": 8,
+   "value": 1153
+  },
+  {
+   "count": 8,
+   "value": 1200
+  },
+  {
+   "count": 8,
+   "value": 1443
+  },
+  {
+   "count": 8,
+   "value": 2000
+  },
+  {
+   "count": 8,
+   "value": 2003
+  },
+  {
+   "count": 8,
+   "value": 2222
+  },
+  {
+   "count": 8,
+   "value": 2375
+  },
+  {
+   "count": 8,
+   "value": 2379
+  },
+  {
+   "count": 8,
+   "value": 3269
+  },
+  {
+   "count": 8,
+   "value": 3389
+  },
+  {
+   "count": 8,
+   "value": 4321
+  },
+  {
+   "count": 8,
+   "value": 4899
+  }
+ ],
+ "orgs": [
+  {
+   "count": 22400,
+   "value": "NCC"
+  },
+  {
+   "count": 12689,
+   "value": "Telefonica O2 Germany GmbH & Co. OHG"
+  },
+  {
+   "count": 12082,
+   "value": "Deutsche Telekom AG"
+  },
+  {
+   "count": 7984,
+   "value": "Telefonica Germany GmbH & Co.OHG"
+  },
+  {
+   "count": 7857,
+   "value": "Telefonica Germany GmbH & Co. OHG"
+  },
+  {
+   "count": 3797,
+   "value": "IP pools"
+  },
+  {
+   "count": 1887,
+   "value": "Customers"
+  },
+  {
+   "count": 1349,
+   "value": "BT-Central-Plus"
+  },
+  {
+   "count": 1038,
+   "value": "IP Pools"
+  },
+  {
+   "count": 740,
+   "value": "Single Static IP Addresses"
+  },
+  {
+   "count": 638,
+   "value": "Central + migration to 21CN"
+  },
+  {
+   "count": 582,
+   "value": "Single Static IP addresses"
+  },
+  {
+   "count": 410,
+   "value": "BT Infrastructure Layer"
+  },
+  {
+   "count": 358,
+   "value": "Virgin Media Limited"
+  },
+  {
+   "count": 296,
+   "value": "BT Group Broadband"
+  },
+  {
+   "count": 296,
+   "value": "British Telecommunications Limited"
+  },
+  {
+   "count": 204,
+   "value": "Hyperoptic Ltd"
+  },
+  {
+   "count": 137,
+   "value": "BT-ADSL"
+  },
+  {
+   "count": 132,
+   "value": "Orange PCS GPRS Services"
+  },
+  {
+   "count": 97,
+   "value": "Customer Dynamic IPs"
+  },
+  {
+   "count": 96,
+   "value": "INFONET Services Corporation"
+  },
+  {
+   "count": 72,
+   "value": "Customer"
+  },
+  {
+   "count": 72,
+   "value": "Orange GPRS Service"
+  },
+  {
+   "count": 69,
+   "value": "PERRY BARR"
+  },
+  {
+   "count": 62,
+   "value": "EE Limited"
+  },
+  {
+   "count": 59,
+   "value": "KPN B.V."
+  },
+  {
+   "count": 49,
+   "value": "BT-CENTRAL-PLUS"
+  },
+  {
+   "count": 49,
+   "value": "TELFORD"
+  },
+  {
+   "count": 48,
+   "value": "Vodafone Limited"
+  },
+  {
+   "count": 41,
+   "value": "Addresses IP for Home clients"
+  },
+  {
+   "count": 41,
+   "value": "MIDDLESBROUGH"
+  },
+  {
+   "count": 36,
+   "value": "Ya.com Internet Factory"
+  },
+  {
+   "count": 30,
+   "value": "Zen Internet Ltd"
+  },
+  {
+   "count": 29,
+   "value": "HAYES"
+  },
+  {
+   "count": 26,
+   "value": "BELFAST"
+  },
+  {
+   "count": 26,
+   "value": "Cogeco Connexion Inc."
+  },
+  {
+   "count": 25,
+   "value": "DONCASTER"
+  },
+  {
+   "count": 23,
+   "value": "FINCHLEY"
+  },
+  {
+   "count": 22,
+   "value": "BT-ADSL-LNS"
+  },
+  {
+   "count": 22,
+   "value": "ORange ADSL User"
+  },
+  {
+   "count": 19,
+   "value": "STAPLEFORD"
+  },
+  {
+   "count": 17,
+   "value": "SEACROFT"
+  },
+  {
+   "count": 17,
+   "value": "Telstra Limited"
+  },
+  {
+   "count": 16,
+   "value": "Orange S.A."
+  },
+  {
+   "count": 15,
+   "value": "OXIO"
+  },
+  {
+   "count": 15,
+   "value": "XTRA TELECOM S.A."
+  },
+  {
+   "count": 14,
+   "value": "Orange Espagne SA"
+  },
+  {
+   "count": 14,
+   "value": "Uninet S.A. de C.V."
+  },
+  {
+   "count": 13,
+   "value": "Customer Network"
+  },
+  {
+   "count": 12,
+   "value": "Gestión de direccionamiento UniNet"
+  },
+  {
+   "count": 12,
+   "value": "Orange Spain Network"
+  },
+  {
+   "count": 11,
+   "value": "Gigaclear Customers"
+  },
+  {
+   "count": 7,
+   "value": "EastLink"
+  },
+  {
+   "count": 7,
+   "value": "Persona Communications Inc."
+  },
+  {
+   "count": 7,
+   "value": "Sky UK Limited"
+  },
+  {
+   "count": 6,
+   "value": "Addresses IP for ADSL customers"
+  },
+  {
+   "count": 6,
+   "value": "Jazztel triple play services"
+  },
+  {
+   "count": 5,
+   "value": "Access Communications  Co-operative Limited"
+  },
+  {
+   "count": 5,
+   "value": "LF Holdco 2 Limited"
+  },
+  {
+   "count": 5,
+   "value": "Orange FTTH User"
+  },
+  {
+   "count": 5,
+   "value": "Uni2 IP Data Network"
+  },
+  {
+   "count": 4,
+   "value": "1&1 Telecom GmbH"
+  },
+  {
+   "count": 4,
+   "value": "Cogeco Connexion inc"
+  },
+  {
+   "count": 4,
+   "value": "Fiber Services B.V."
+  },
+  {
+   "count": 4,
+   "value": "ORange FTTH User"
+  },
+  {
+   "count": 3,
+   "value": "WWW Ibercom SL"
+  },
+  {
+   "count": 2,
+   "value": "1&1 Versatel GmbH"
+  },
+  {
+   "count": 2,
+   "value": "Addresses IP for corporate ABI clients"
+  },
+  {
+   "count": 2,
+   "value": "Altima Telecom"
+  },
+  {
+   "count": 2,
+   "value": "Bell Canada"
+  },
+  {
+   "count": 2,
+   "value": "Bluewater TV Cable, Limited"
+  },
+  {
+   "count": 2,
+   "value": "Delta Cable Communications Ltd."
+  },
+  {
+   "count": 2,
+   "value": "Direcciones IP clientes ABI"
+  },
+  {
+   "count": 2,
+   "value": "EMIRATES TELECOMMUNICATIONS GROUP COMPANY (ETISALAT GROUP) PJSC"
+  },
+  {
+   "count": 2,
+   "value": "Emirates Telecommunications Corporation"
+  },
+  {
+   "count": 2,
+   "value": "Jazztel Triple Play Services"
+  },
+  {
+   "count": 2,
+   "value": "This space is statically assigned"
+  },
+  {
+   "count": 2,
+   "value": "WWW Ibercom Net"
+  },
+  {
+   "count": 2,
+   "value": "XFERA Moviles S.A."
+  },
+  {
+   "count": 1,
+   "value": "111250 Russia Moskow"
+  },
+  {
+   "count": 1,
+   "value": "Addresses IP for Mobile clients GGSN MAdrid/MAD80J04"
+  },
+  {
+   "count": 1,
+   "value": "Addresses IP for Mobile clients GGSN MAdrid/Meneses"
+  },
+  {
+   "count": 1,
+   "value": "CHTD, Chunghwa Telecom Co.,Ltd."
+  },
+  {
+   "count": 1,
+   "value": "COGECO COMMUNICATIONS INC."
+  },
+  {
+   "count": 1,
+   "value": "Carrytel"
+  },
+  {
+   "count": 1,
+   "value": "City West Cable & Telephone Corp."
+  },
+  {
+   "count": 1,
+   "value": "Far EasTone Telecommunication Co., Ltd."
+  },
+  {
+   "count": 1,
+   "value": "Fiber Groep B.V. IPoE Pool"
+  },
+  {
+   "count": 1,
+   "value": "Global Telecommunication Service Provider"
+  },
+  {
+   "count": 1,
+   "value": "Informational-measuring systems Ltd."
+  },
+  {
+   "count": 1,
+   "value": "Optus Internet Pty Ltd"
+  },
+  {
+   "count": 1,
+   "value": "OrangeCorporate ABI User"
+  },
+  {
+   "count": 1,
+   "value": "PLINQ BV"
+  },
+  {
+   "count": 1,
+   "value": "Parbin Limited"
+  },
+  {
+   "count": 1,
+   "value": "People's Tel Limited Partnership"
+  },
+  {
+   "count": 1,
+   "value": "R Cable y Telecomunicaciones Galicia S.A."
+  },
+  {
+   "count": 1,
+   "value": "Spintel Pty Ltd"
+  },
+  {
+   "count": 1,
+   "value": "TekSavvy Solutions, Inc."
+  },
+  {
+   "count": 1,
+   "value": "Usuarios UMTS y GPRS Ulises"
+  },
+  {
+   "count": 1,
+   "value": "Vee TIME Corp."
+  }
+ ],
+ "id": "dslforum-apache-401",
+ "parent": "dt-speedport-sdk",
+ "group": "http-response-profiles",
+ "label": {
+  "en": "DSLForum · Apache banner · HTTP 401 · all ports",
+  "ru": "DSLForum · баннер Apache · HTTP 401 · все порты",
+  "es": "DSLForum · banner Apache · HTTP 401 · todos los puertos",
+  "zh": "DSLForum · Apache 横幅 · HTTP 401 · 所有端口"
+ },
+ "source": {
+  "file": "FINGERPRINTS.md",
+  "anchor": "apache-response-profiles"
+ },
+ "denominator": null
+}

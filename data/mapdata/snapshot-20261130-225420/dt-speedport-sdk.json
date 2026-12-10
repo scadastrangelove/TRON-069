@@ -1,0 +1,741 @@
+{
+ "dork": "\"DSLForum CPE Management\"",
+ "total": 128690,
+ "taken": "2026-11-30T22:54:38+00:00",
+ "run_id": "fb070c46-3656-443c-b038-76dd72addfe6",
+ "collection_status": "ok",
+ "requested_facets": "country:250,asn:100,port:100",
+ "facet_meta": {
+  "country": {
+   "values_returned": 20,
+   "covered": 128690,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 57,
+   "covered": 128690,
+   "remainder": 0
+  },
+  "port": {
+   "values_returned": 100,
+   "covered": 118093,
+   "remainder": 10597
+  }
+ },
+ "countries": [
+  {
+   "count": 62972,
+   "value": "DE"
+  },
+  {
+   "count": 48715,
+   "value": "SG"
+  },
+  {
+   "count": 11737,
+   "value": "GB"
+  },
+  {
+   "count": 4850,
+   "value": "NL"
+  },
+  {
+   "count": 221,
+   "value": "ES"
+  },
+  {
+   "count": 63,
+   "value": "CA"
+  },
+  {
+   "count": 29,
+   "value": "GR"
+  },
+  {
+   "count": 27,
+   "value": "MX"
+  },
+  {
+   "count": 24,
+   "value": "US"
+  },
+  {
+   "count": 20,
+   "value": "AU"
+  },
+  {
+   "count": 11,
+   "value": "HK"
+  },
+  {
+   "count": 5,
+   "value": "TW"
+  },
+  {
+   "count": 4,
+   "value": "AE"
+  },
+  {
+   "count": 4,
+   "value": "ME"
+  },
+  {
+   "count": 2,
+   "value": "BA"
+  },
+  {
+   "count": 2,
+   "value": "RU"
+  },
+  {
+   "count": 1,
+   "value": "BR"
+  },
+  {
+   "count": 1,
+   "value": "IT"
+  },
+  {
+   "count": 1,
+   "value": "JM"
+  },
+  {
+   "count": 1,
+   "value": "MK"
+  }
+ ],
+ "asn": [
+  {
+   "count": 50909,
+   "value": "as6805"
+  },
+  {
+   "count": 45107,
+   "value": "as9506"
+  },
+  {
+   "count": 12057,
+   "value": "as3320"
+  },
+  {
+   "count": 10608,
+   "value": "as2856"
+  },
+  {
+   "count": 4844,
+   "value": "as1136"
+  },
+  {
+   "count": 2768,
+   "value": "as3758"
+  },
+  {
+   "count": 840,
+   "value": "as135600"
+  },
+  {
+   "count": 680,
+   "value": "as5089"
+  },
+  {
+   "count": 210,
+   "value": "as56478"
+  },
+  {
+   "count": 195,
+   "value": "as12479"
+  },
+  {
+   "count": 112,
+   "value": "as13285"
+  },
+  {
+   "count": 49,
+   "value": "as25310"
+  },
+  {
+   "count": 30,
+   "value": "as13037"
+  },
+  {
+   "count": 27,
+   "value": "as7992"
+  },
+  {
+   "count": 27,
+   "value": "as8151"
+  },
+  {
+   "count": 26,
+   "value": "as15704"
+  },
+  {
+   "count": 20,
+   "value": "as6871"
+  },
+  {
+   "count": 19,
+   "value": "as11260"
+  },
+  {
+   "count": 16,
+   "value": "as1221"
+  },
+  {
+   "count": 15,
+   "value": "as25472"
+  },
+  {
+   "count": 15,
+   "value": "as398721"
+  },
+  {
+   "count": 14,
+   "value": "as1241"
+  },
+  {
+   "count": 13,
+   "value": "as56329"
+  },
+  {
+   "count": 7,
+   "value": "as17547"
+  },
+  {
+   "count": 7,
+   "value": "as207995"
+  },
+  {
+   "count": 7,
+   "value": "as55430"
+  },
+  {
+   "count": 7,
+   "value": "as5607"
+  },
+  {
+   "count": 6,
+   "value": "as8881"
+  },
+  {
+   "count": 5,
+   "value": "as21804"
+  },
+  {
+   "count": 5,
+   "value": "as57112"
+  },
+  {
+   "count": 4,
+   "value": "as11290"
+  },
+  {
+   "count": 4,
+   "value": "as5384"
+  },
+  {
+   "count": 4,
+   "value": "as8585"
+  },
+  {
+   "count": 3,
+   "value": "as3462"
+  },
+  {
+   "count": 3,
+   "value": "as4773"
+  },
+  {
+   "count": 3,
+   "value": "as9255"
+  },
+  {
+   "count": 2,
+   "value": "as25144"
+  },
+  {
+   "count": 2,
+   "value": "as56300"
+  },
+  {
+   "count": 2,
+   "value": "as577"
+  },
+  {
+   "count": 1,
+   "value": "as12312"
+  },
+  {
+   "count": 1,
+   "value": "as135887"
+  },
+  {
+   "count": 1,
+   "value": "as17809"
+  },
+  {
+   "count": 1,
+   "value": "as18049"
+  },
+  {
+   "count": 1,
+   "value": "as18390"
+  },
+  {
+   "count": 1,
+   "value": "as18988"
+  },
+  {
+   "count": 1,
+   "value": "as22423"
+  },
+  {
+   "count": 1,
+   "value": "as29319"
+  },
+  {
+   "count": 1,
+   "value": "as3216"
+  },
+  {
+   "count": 1,
+   "value": "as35224"
+  },
+  {
+   "count": 1,
+   "value": "as395965"
+  },
+  {
+   "count": 1,
+   "value": "as396338"
+  },
+  {
+   "count": 1,
+   "value": "as39766"
+  },
+  {
+   "count": 1,
+   "value": "as4804"
+  },
+  {
+   "count": 1,
+   "value": "as55415"
+  },
+  {
+   "count": 1,
+   "value": "as5645"
+  },
+  {
+   "count": 1,
+   "value": "as5769"
+  },
+  {
+   "count": 1,
+   "value": "as7545"
+  }
+ ],
+ "ports": [
+  {
+   "count": 50906,
+   "value": 7170
+  },
+  {
+   "count": 25955,
+   "value": 1024
+  },
+  {
+   "count": 12168,
+   "value": 7547
+  },
+  {
+   "count": 11813,
+   "value": 30005
+  },
+  {
+   "count": 7006,
+   "value": 1025
+  },
+  {
+   "count": 2254,
+   "value": 8085
+  },
+  {
+   "count": 1394,
+   "value": 1026
+  },
+  {
+   "count": 1354,
+   "value": 9000
+  },
+  {
+   "count": 1266,
+   "value": 9001
+  },
+  {
+   "count": 985,
+   "value": 9002
+  },
+  {
+   "count": 513,
+   "value": 1027
+  },
+  {
+   "count": 221,
+   "value": 50805
+  },
+  {
+   "count": 214,
+   "value": 9004
+  },
+  {
+   "count": 213,
+   "value": 9003
+  },
+  {
+   "count": 198,
+   "value": 1028
+  },
+  {
+   "count": 146,
+   "value": 9005
+  },
+  {
+   "count": 122,
+   "value": 9009
+  },
+  {
+   "count": 114,
+   "value": 9006
+  },
+  {
+   "count": 97,
+   "value": 1029
+  },
+  {
+   "count": 87,
+   "value": 9007
+  },
+  {
+   "count": 79,
+   "value": 9008
+  },
+  {
+   "count": 45,
+   "value": 9011
+  },
+  {
+   "count": 35,
+   "value": 9010
+  },
+  {
+   "count": 29,
+   "value": 9012
+  },
+  {
+   "count": 21,
+   "value": 9013
+  },
+  {
+   "count": 20,
+   "value": 4282
+  },
+  {
+   "count": 20,
+   "value": 8001
+  },
+  {
+   "count": 20,
+   "value": 9014
+  },
+  {
+   "count": 18,
+   "value": 3005
+  },
+  {
+   "count": 16,
+   "value": 1224
+  },
+  {
+   "count": 15,
+   "value": 1311
+  },
+  {
+   "count": 15,
+   "value": 3333
+  },
+  {
+   "count": 15,
+   "value": 9191
+  },
+  {
+   "count": 14,
+   "value": 7989
+  },
+  {
+   "count": 14,
+   "value": 8010
+  },
+  {
+   "count": 14,
+   "value": 9869
+  },
+  {
+   "count": 14,
+   "value": 10909
+  },
+  {
+   "count": 13,
+   "value": 3260
+  },
+  {
+   "count": 13,
+   "value": 5900
+  },
+  {
+   "count": 13,
+   "value": 7434
+  },
+  {
+   "count": 13,
+   "value": 8009
+  },
+  {
+   "count": 13,
+   "value": 8112
+  },
+  {
+   "count": 13,
+   "value": 8139
+  },
+  {
+   "count": 13,
+   "value": 8666
+  },
+  {
+   "count": 13,
+   "value": 20880
+  },
+  {
+   "count": 12,
+   "value": 1926
+  },
+  {
+   "count": 12,
+   "value": 3689
+  },
+  {
+   "count": 12,
+   "value": 5222
+  },
+  {
+   "count": 12,
+   "value": 5801
+  },
+  {
+   "count": 12,
+   "value": 5985
+  },
+  {
+   "count": 12,
+   "value": 11288
+  },
+  {
+   "count": 11,
+   "value": 1414
+  },
+  {
+   "count": 11,
+   "value": 1741
+  },
+  {
+   "count": 11,
+   "value": 2628
+  },
+  {
+   "count": 11,
+   "value": 3310
+  },
+  {
+   "count": 11,
+   "value": 4434
+  },
+  {
+   "count": 11,
+   "value": 4840
+  },
+  {
+   "count": 11,
+   "value": 5010
+  },
+  {
+   "count": 11,
+   "value": 6633
+  },
+  {
+   "count": 11,
+   "value": 8008
+  },
+  {
+   "count": 11,
+   "value": 8069
+  },
+  {
+   "count": 11,
+   "value": 8728
+  },
+  {
+   "count": 11,
+   "value": 8790
+  },
+  {
+   "count": 11,
+   "value": 9051
+  },
+  {
+   "count": 11,
+   "value": 9595
+  },
+  {
+   "count": 11,
+   "value": 9600
+  },
+  {
+   "count": 11,
+   "value": 9944
+  },
+  {
+   "count": 11,
+   "value": 18081
+  },
+  {
+   "count": 10,
+   "value": 1249
+  },
+  {
+   "count": 10,
+   "value": 1337
+  },
+  {
+   "count": 10,
+   "value": 1720
+  },
+  {
+   "count": 10,
+   "value": 1801
+  },
+  {
+   "count": 10,
+   "value": 2480
+  },
+  {
+   "count": 10,
+   "value": 3128
+  },
+  {
+   "count": 10,
+   "value": 3388
+  },
+  {
+   "count": 10,
+   "value": 3551
+  },
+  {
+   "count": 10,
+   "value": 4500
+  },
+  {
+   "count": 10,
+   "value": 5005
+  },
+  {
+   "count": 10,
+   "value": 5172
+  },
+  {
+   "count": 10,
+   "value": 7001
+  },
+  {
+   "count": 10,
+   "value": 8333
+  },
+  {
+   "count": 10,
+   "value": 9398
+  },
+  {
+   "count": 9,
+   "value": 1883
+  },
+  {
+   "count": 9,
+   "value": 1962
+  },
+  {
+   "count": 9,
+   "value": 2081
+  },
+  {
+   "count": 9,
+   "value": 2082
+  },
+  {
+   "count": 9,
+   "value": 4040
+  },
+  {
+   "count": 9,
+   "value": 4063
+  },
+  {
+   "count": 9,
+   "value": 4664
+  },
+  {
+   "count": 9,
+   "value": 5009
+  },
+  {
+   "count": 9,
+   "value": 6432
+  },
+  {
+   "count": 9,
+   "value": 6653
+  },
+  {
+   "count": 9,
+   "value": 9080
+  },
+  {
+   "count": 9,
+   "value": 9090
+  },
+  {
+   "count": 9,
+   "value": 9092
+  },
+  {
+   "count": 9,
+   "value": 9151
+  },
+  {
+   "count": 9,
+   "value": 9333
+  },
+  {
+   "count": 9,
+   "value": 55442
+  },
+  {
+   "count": 8,
+   "value": 1200
+  },
+  {
+   "count": 8,
+   "value": 1443
+  }
+ ],
+ "orgs": [],
+ "name": "DSLForum CPE Management"
+}

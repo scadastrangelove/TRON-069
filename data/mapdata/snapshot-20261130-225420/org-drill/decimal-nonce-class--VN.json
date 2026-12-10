@@ -1,0 +1,69 @@
+{
+ "dork": "port:7547 \"algorithm=\\\"MD5\\\",qop=\\\"auth\\\"\" \"nonce=\\\"17\" country:VN",
+ "total": 133,
+ "taken": "2026-11-30T23:36:47+00:00",
+ "run_id": "fb070c46-3656-443c-b038-76dd72addfe6",
+ "collection_status": "ok",
+ "requested_facets": "org:100,asn:100",
+ "facet_meta": {
+  "org": {
+   "values_returned": 7,
+   "covered": 133,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 3,
+   "covered": 133,
+   "remainder": 0
+  }
+ },
+ "countries": [],
+ "asn": [
+  {
+   "count": 121,
+   "value": "as7552"
+  },
+  {
+   "count": 11,
+   "value": "as24086"
+  },
+  {
+   "count": 1,
+   "value": "as45543"
+  }
+ ],
+ "ports": [],
+ "orgs": [
+  {
+   "count": 108,
+   "value": "Viettel Group"
+  },
+  {
+   "count": 10,
+   "value": "Dai IP su dung cho mang khach hang FTTH o HaNoi"
+  },
+  {
+   "count": 6,
+   "value": "Dai IP cho dich vu ADSL DGN+NAN"
+  },
+  {
+   "count": 4,
+   "value": "ADSL HNI"
+  },
+  {
+   "count": 3,
+   "value": "Dai IP cho dich vu ADSL tai HCM"
+  },
+  {
+   "count": 1,
+   "value": "Dai IP cho dich vu ADSL HNI"
+  },
+  {
+   "count": 1,
+   "value": "SaiGon Tourist Cable Television"
+  }
+ ],
+ "line": "decimal-nonce class",
+ "line_id": "decimal-nonce-class",
+ "cc": "VN"
+}
