@@ -4,6 +4,47 @@ This page links published reports relevant to TRON-069. The
 [Rust-in-Peace disclosure tracker](https://github.com/scadastrangelove/rust-in-peace/blob/main/DISCLOSURES-PUBLIC.md)
 tracks the wider research programme, including reports that remain private.
 
+<a id="ghidra-research-tools-20261211"></a>
+## Ghidra — looking after the tools we use
+
+Published 11 December 2026.
+
+We used Ghidra extensively to examine firmware during TRON-069. That gave us
+a reason to examine Ghidra itself. Our review of the official **12.1.4**
+distribution produced **16 reported findings**, using Reproof to assist the
+research and verification. We hope that addressing them will help researchers
+do security research more safely.
+[Ghidra](https://github.com/NationalSecurityAgency/ghidra) ·
+[Reproof](https://github.com/scadastrangelove/reproof).
+
+### Findings reported
+
+| Area | Finding | Verification in the October report |
+| --- | --- | --- |
+| GhidraServer authentication | Incomplete server-identity binding in signed-token login permits authentication relay under the reported preconditions. | Reproduced in an isolated PKI-mode server setup. The SSH variant was reviewed in source. |
+| Native decompiler | A missing bounds check when handling stored symbol data can cause an out-of-bounds read. | Reproduced with AddressSanitizer in the decompilation path. |
+| Import and analysis | Resource-exhaustion and termination defects across seven parser families — PEF, ext4, ELF, Go runtime metadata, squashfs, dyld shared cache and PDB/MSF. These can interrupt an analysis batch or stall the analysis interface. | Reproduced against the official release. The demonstrated impact concerns availability. |
+| File extraction | The report identified a path-containment defect in the GUI extraction workflow. | Source review. The GUI path was not exercised in the lab. |
+| External tools | The report identified weaknesses in Windows command handling for the VS Code integration and in helper-executable selection. | Source review. These command-execution paths were not dynamically reproduced. |
+| Server password storage | Legacy MD5 password records remain accepted in configurations that retain them. | Verified in the authentication code. |
+
+The report also recorded hardening observations concerning TLS configuration,
+workstation metadata in shared artifacts, Kerberos configuration, build
+dependencies and documentation of server settings.
+
+### Reporting and status
+
+We submitted the report on **15 October 2026** through
+`GHSA-qmc6-jm45-jjp9`. **nsadeveloper789** closed it on **10 December 2026**.
+GitHub's advisory record shows a closed state and no publication date. This
+page provides the public summary of our report.
+
+The evidence above describes the October audit of 12.1.4. Some findings already
+had changes in the development branch at that time. The current fix status
+requires checking each finding against the applicable release and downstream
+build.
+[Ghidra release history](https://github.com/NationalSecurityAgency/ghidra/releases).
+
 <a id="zte-f670l-public-scope"></a>
 ## ZTE F670L — public research and CVE scope, reviewed 22 November 2026
 

@@ -1,5 +1,38 @@
 [
   {
+    "id": "ghidra-research-tools-20261211",
+    "date": "2026-12-11",
+    "kind": "disclosure",
+    "title": {
+      "en": "Ghidra — looking after the tools we use",
+      "ru": "Ghidra. Проверили и собственный инструмент",
+      "es": "Ghidra — también revisamos nuestras herramientas",
+      "zh": "Ghidra：也检查我们使用的工具"
+    },
+    "body": {
+      "en": "We used Ghidra extensively for firmware analysis during TRON-069 and decided to review the tool itself. With Reproof assisting the research, our audit of Ghidra 12.1.4 produced 16 reported findings covering server authentication, decompiler memory access, import and analysis stability, extraction, external tools and legacy password storage. The public summary records how each group was verified.\n\nWe reported the findings through GHSA-qmc6-jm45-jjp9 on 15 October. nsadeveloper789 closed the report on 10 December. The fix status requires checking each finding against the applicable release. We hope that addressing these issues will help researchers do security research more safely.",
+      "ru": "В TRON-069 мы много использовали Ghidra для анализа прошивок и решили проверить сам инструмент. Аудит Ghidra 12.1.4 с помощью Reproof дал 16 замечаний по аутентификации сервера, работе декомпилятора с памятью, устойчивости импорта и анализа, извлечению файлов, запуску внешних инструментов и хранению старых паролей. В публичном обзоре указано, как проверялась каждая группа находок.\n\nОтчёт подан 15 октября через GHSA-qmc6-jm45-jjp9. 10 декабря его закрыл nsadeveloper789. Статус исправлений требует сверки по каждому пункту и релизу. Надеемся, что устранение этих недочётов позволит всем исследователям заниматься безопасностью безопаснее.",
+      "es": "Durante TRON-069 usamos Ghidra para analizar numerosas imágenes de firmware y decidimos revisar la propia herramienta. La auditoría de Ghidra 12.1.4, con ayuda de Reproof, produjo 16 hallazgos sobre autenticación del servidor, acceso a memoria en el descompilador, estabilidad de la importación y el análisis, extracción de archivos, herramientas externas y almacenamiento de contraseñas antiguas. El resumen público indica cómo se verificó cada grupo.\n\nEnviamos el informe mediante GHSA-qmc6-jm45-jjp9 el 15 de octubre. nsadeveloper789 lo cerró el 10 de diciembre. El estado de las correcciones requiere comprobar cada hallazgo en la versión correspondiente. Esperamos que resolver estos problemas permita a los investigadores trabajar en seguridad de forma más segura.",
+      "zh": "在 TRON-069 项目中，我们大量使用 Ghidra 分析固件，也决定检查这项工具本身。在 Reproof 的辅助下，对 Ghidra 12.1.4 的审计形成了 16 项报告发现，涉及服务器认证、反编译器内存访问、导入和分析的稳定性、文件提取、外部工具调用以及旧式密码存储。公开摘要说明了各组发现的验证方式。\n\n我们于 10 月 15 日通过 GHSA-qmc6-jm45-jjp9 提交报告，nsadeveloper789 于 12 月 10 日将其关闭。各项问题的修复状态仍需对照相应版本逐项核实。我们希望这些问题的解决能让研究人员更安全地开展安全研究。"
+    },
+    "evidence": [
+      {
+        "file": "PUBLIC-DISCLOSURES.md",
+        "anchor": "ghidra-research-tools-20261211"
+      }
+    ],
+    "links": [
+      {
+        "label": "Ghidra",
+        "url": "https://github.com/NationalSecurityAgency/ghidra"
+      },
+      {
+        "label": "Reproof",
+        "url": "https://github.com/scadastrangelove/reproof"
+      }
+    ]
+  },
+  {
     "id": "zte-f670l-public-research-scope",
     "date": "2026-11-22",
     "kind": "disclosure",
