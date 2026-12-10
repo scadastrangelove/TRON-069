@@ -8,4 +8,6 @@ h1,h2,h3{line-height:1.23;text-wrap:balance}h1{font-size:clamp(1.7rem,5vw,2.65re
 article,footer{margin-top:2rem;border-top:1px solid #dce1ec;padding-top:1.4rem}
 time,footer{color:#54627c;font-size:.9rem}li+li{margin-top:.7rem}
 .table-wrap,pre{max-width:100%;overflow:auto}table{width:100%;border-collapse:collapse;font-size:.9rem;min-width:32rem}
-th,td{text-align:left;vertical-align:top;padding:.65rem;border-bottom:1px solid #dce1ec}th{background:#f2effc}code{font-size:.9em}
+th,td{min-width:12rem;overflow-wrap:normal;text-align:left;vertical-align:top;padding:.65rem;border-bottom:1px solid #dce1ec}th{background:#f2effc}code{font-size:.9em}
+
+td a,td code{overflow-wrap:anywhere}
