@@ -1,0 +1,67 @@
+{
+ "dork": "\"HuaweiHomeGateway\" port:8085",
+ "total": 3,
+ "taken": "2026-12-11T01:07:29+00:00",
+ "run_id": "84555d3c-f04f-42b6-9cd2-9d29c6ee1859",
+ "collection_status": "ok",
+ "requested_facets": "country:250,org:100,asn:100,port:100",
+ "facet_meta": {
+  "country": {
+   "values_returned": 1,
+   "covered": 3,
+   "remainder": 0
+  },
+  "org": {
+   "values_returned": 1,
+   "covered": 3,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 1,
+   "covered": 3,
+   "remainder": 0
+  },
+  "port": {
+   "values_returned": 1,
+   "covered": 3,
+   "remainder": 0
+  }
+ },
+ "countries": [
+  {
+   "count": 3,
+   "value": "MX"
+  }
+ ],
+ "asn": [
+  {
+   "count": 3,
+   "value": "as8151"
+  }
+ ],
+ "ports": [
+  {
+   "count": 3,
+   "value": 8085
+  }
+ ],
+ "orgs": [
+  {
+   "count": 3,
+   "value": "Uninet S.A. de C.V."
+  }
+ ],
+ "id": "huawei-port-8085",
+ "parent": "huaweihomegateway",
+ "group": "huawei-deployment",
+ "label": {
+  "en": "CR port 8085",
+  "ru": "CR-порт 8085",
+  "es": "Puerto CR 8085",
+  "zh": "CR 端口 8085"
+ },
+ "source": {
+  "file": "MANAGEMENT-INFRASTRUCTURE.md"
+ },
+ "denominator": null
+}

@@ -1,0 +1,115 @@
+{
+ "dork": "\"TR069 client TCP connection request Server\" country:SG port:1025",
+ "total": 36001,
+ "taken": "2026-12-11T01:06:30+00:00",
+ "run_id": "84555d3c-f04f-42b6-9cd2-9d29c6ee1859",
+ "collection_status": "ok",
+ "requested_facets": "country:250,org:100,asn:100,port:100",
+ "facet_meta": {
+  "country": {
+   "values_returned": 1,
+   "covered": 36001,
+   "remainder": 0
+  },
+  "org": {
+   "values_returned": 9,
+   "covered": 36001,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 5,
+   "covered": 36001,
+   "remainder": 0
+  },
+  "port": {
+   "values_returned": 1,
+   "covered": 36001,
+   "remainder": 0
+  }
+ },
+ "countries": [
+  {
+   "count": 36001,
+   "value": "SG"
+  }
+ ],
+ "asn": [
+  {
+   "count": 33808,
+   "value": "as9506"
+  },
+  {
+   "count": 2086,
+   "value": "as3758"
+  },
+  {
+   "count": 105,
+   "value": "as135600"
+  },
+  {
+   "count": 1,
+   "value": "as55430"
+  },
+  {
+   "count": 1,
+   "value": "as9009"
+  }
+ ],
+ "ports": [
+  {
+   "count": 36001,
+   "value": 1025
+  }
+ ],
+ "orgs": [
+  {
+   "count": 30172,
+   "value": "SingNET Broadband"
+  },
+  {
+   "count": 3090,
+   "value": "SINGTEL BUSINESS INTERNET"
+  },
+  {
+   "count": 2287,
+   "value": "SingNet Pte Ltd"
+  },
+  {
+   "count": 327,
+   "value": "Singapore Telecommunications Ltd, Magix Services"
+  },
+  {
+   "count": 73,
+   "value": "Whiz Communications Pte Ltd"
+  },
+  {
+   "count": 32,
+   "value": "Cogent Communications, LLC"
+  },
+  {
+   "count": 18,
+   "value": "SingNET EVOLVE Broadband"
+  },
+  {
+   "count": 1,
+   "value": "EDIS GmbH"
+  },
+  {
+   "count": 1,
+   "value": "StarHub Cable Vision Ltd"
+  }
+ ],
+ "id": "tr069-singtel-port-1025",
+ "parent": "tr069-client",
+ "group": "writeup-followups",
+ "label": {
+  "ru": "TR069 Client · Singtel / SG · 1025",
+  "en": "TR069 Client · Singtel / SG · 1025",
+  "es": "TR069 Client · Singtel / SG · 1025",
+  "zh": "TR069 Client · Singtel / SG · 1025"
+ },
+ "source": {
+  "file": "DEANON-TR069CLIENT.md"
+ },
+ "denominator": null
+}

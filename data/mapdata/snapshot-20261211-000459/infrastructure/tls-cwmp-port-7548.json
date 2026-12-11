@@ -1,0 +1,77 @@
+{
+ "dork": "ssl.cert.subject.CN:cwmp port:7548",
+ "total": 1,
+ "taken": "2026-12-11T01:08:00+00:00",
+ "run_id": "84555d3c-f04f-42b6-9cd2-9d29c6ee1859",
+ "collection_status": "ok",
+ "requested_facets": "country:250,org:100,asn:100,port:100,ssl.cert.fingerprint:100",
+ "facet_meta": {
+  "country": {
+   "values_returned": 1,
+   "covered": 1,
+   "remainder": 0
+  },
+  "org": {
+   "values_returned": 1,
+   "covered": 1,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 1,
+   "covered": 1,
+   "remainder": 0
+  },
+  "port": {
+   "values_returned": 1,
+   "covered": 1,
+   "remainder": 0
+  },
+  "ssl.cert.fingerprint": {
+   "values_returned": 1,
+   "covered": 1,
+   "remainder": 0
+  }
+ },
+ "countries": [
+  {
+   "count": 1,
+   "value": "IN"
+  }
+ ],
+ "asn": [
+  {
+   "count": 1,
+   "value": "as135799"
+  }
+ ],
+ "ports": [
+  {
+   "count": 1,
+   "value": 7548
+  }
+ ],
+ "orgs": [
+  {
+   "count": 1,
+   "value": "Apek Technology Pvt. Ltd."
+  }
+ ],
+ "id": "tls-cwmp-port-7548",
+ "group": "management-infrastructure",
+ "label": {
+  "en": "CWMP names · port 7548",
+  "ru": "CWMP в CN · порт 7548",
+  "es": "Nombres CWMP · puerto 7548",
+  "zh": "CWMP 名称 · 端口 7548"
+ },
+ "source": {
+  "file": "MANAGEMENT-INFRASTRUCTURE.md"
+ },
+ "classification": "acs-candidate",
+ "fingerprints": [
+  {
+   "count": 1,
+   "value": "d62c0de7d5e627093f6f934b99f5fc3e6f3fe879"
+  }
+ ]
+}

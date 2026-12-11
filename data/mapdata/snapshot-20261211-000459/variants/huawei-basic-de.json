@@ -1,0 +1,119 @@
+{
+ "dork": "\"HuaweiHomeGateway\" \"WWW-Authenticate: Basic\" country:DE",
+ "total": 25528,
+ "taken": "2026-12-11T01:05:26+00:00",
+ "run_id": "84555d3c-f04f-42b6-9cd2-9d29c6ee1859",
+ "collection_status": "ok",
+ "requested_facets": "country:250,org:100,asn:100,port:100",
+ "facet_meta": {
+  "country": {
+   "values_returned": 1,
+   "covered": 25528,
+   "remainder": 0
+  },
+  "org": {
+   "values_returned": 6,
+   "covered": 25528,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 3,
+   "covered": 25528,
+   "remainder": 0
+  },
+  "port": {
+   "values_returned": 7,
+   "covered": 25528,
+   "remainder": 0
+  }
+ },
+ "countries": [
+  {
+   "count": 25528,
+   "value": "DE"
+  }
+ ],
+ "asn": [
+  {
+   "count": 25520,
+   "value": "as3320"
+  },
+  {
+   "count": 6,
+   "value": "as16509"
+  },
+  {
+   "count": 2,
+   "value": "as6805"
+  }
+ ],
+ "ports": [
+  {
+   "count": 25522,
+   "value": 7547
+  },
+  {
+   "count": 1,
+   "value": 8999
+  },
+  {
+   "count": 1,
+   "value": 12379
+  },
+  {
+   "count": 1,
+   "value": 21264
+  },
+  {
+   "count": 1,
+   "value": 22609
+  },
+  {
+   "count": 1,
+   "value": 23809
+  },
+  {
+   "count": 1,
+   "value": 48703
+  }
+ ],
+ "orgs": [
+  {
+   "count": 25520,
+   "value": "Deutsche Telekom AG"
+  },
+  {
+   "count": 4,
+   "value": "A100 ROW GmbH"
+  },
+  {
+   "count": 1,
+   "value": "Amazon Technologies Inc."
+  },
+  {
+   "count": 1,
+   "value": "Amazon.com, Inc."
+  },
+  {
+   "count": 1,
+   "value": "NCC"
+  },
+  {
+   "count": 1,
+   "value": "Telefonica O2 Germany GmbH & Co. OHG"
+  }
+ ],
+ "id": "huawei-basic-de",
+ "parent": "huaweihomegateway",
+ "group": "huawei-auth",
+ "label": {
+  "ru": "Ответы Basic · DE",
+  "en": "Basic responses · DE",
+  "es": "Respuestas Basic · DE",
+  "zh": "Basic 响应 · DE"
+ },
+ "source": {
+  "file": "DEANON-HUAWEI-CR.md"
+ },
+ "denominator": null
+}

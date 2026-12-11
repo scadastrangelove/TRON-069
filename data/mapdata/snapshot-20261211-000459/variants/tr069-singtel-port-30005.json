@@ -1,0 +1,99 @@
+{
+ "dork": "\"TR069 client TCP connection request Server\" country:SG port:30005",
+ "total": 164813,
+ "taken": "2026-12-11T01:06:34+00:00",
+ "run_id": "84555d3c-f04f-42b6-9cd2-9d29c6ee1859",
+ "collection_status": "ok",
+ "requested_facets": "country:250,org:100,asn:100,port:100",
+ "facet_meta": {
+  "country": {
+   "values_returned": 1,
+   "covered": 164813,
+   "remainder": 0
+  },
+  "org": {
+   "values_returned": 7,
+   "covered": 164813,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 3,
+   "covered": 164813,
+   "remainder": 0
+  },
+  "port": {
+   "values_returned": 1,
+   "covered": 164813,
+   "remainder": 0
+  }
+ },
+ "countries": [
+  {
+   "count": 164813,
+   "value": "SG"
+  }
+ ],
+ "asn": [
+  {
+   "count": 148612,
+   "value": "as9506"
+  },
+  {
+   "count": 9481,
+   "value": "as3758"
+  },
+  {
+   "count": 6720,
+   "value": "as135600"
+  }
+ ],
+ "ports": [
+  {
+   "count": 164813,
+   "value": 30005
+  }
+ ],
+ "orgs": [
+  {
+   "count": 131880,
+   "value": "SingNET Broadband"
+  },
+  {
+   "count": 13823,
+   "value": "SINGTEL BUSINESS INTERNET"
+  },
+  {
+   "count": 11245,
+   "value": "SingNet Pte Ltd"
+  },
+  {
+   "count": 4493,
+   "value": "Whiz Communications Pte Ltd"
+  },
+  {
+   "count": 2227,
+   "value": "Cogent Communications, LLC"
+  },
+  {
+   "count": 1144,
+   "value": "Singapore Telecommunications Ltd, Magix Services"
+  },
+  {
+   "count": 1,
+   "value": "WORLD AQUATICS CHAMPIONSHIPS SINGAPORE PTE. LTD"
+  }
+ ],
+ "id": "tr069-singtel-port-30005",
+ "parent": "tr069-client",
+ "group": "writeup-followups",
+ "label": {
+  "ru": "TR069 Client · Singtel / SG · 30005",
+  "en": "TR069 Client · Singtel / SG · 30005",
+  "es": "TR069 Client · Singtel / SG · 30005",
+  "zh": "TR069 Client · Singtel / SG · 30005"
+ },
+ "source": {
+  "file": "DEANON-TR069CLIENT.md"
+ },
+ "denominator": null
+}

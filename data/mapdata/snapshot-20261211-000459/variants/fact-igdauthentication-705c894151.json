@@ -1,0 +1,71 @@
+{
+ "dork": "port:49501 \"IgdAuthentication\"",
+ "total": 270692,
+ "taken": "2026-12-11T01:06:09+00:00",
+ "run_id": "84555d3c-f04f-42b6-9cd2-9d29c6ee1859",
+ "collection_status": "ok",
+ "requested_facets": "country:250,org:100,asn:100,port:100",
+ "facet_meta": {
+  "country": {
+   "values_returned": 1,
+   "covered": 270692,
+   "remainder": 0
+  },
+  "org": {
+   "values_returned": 2,
+   "covered": 270692,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 1,
+   "covered": 270692,
+   "remainder": 0
+  },
+  "port": {
+   "values_returned": 1,
+   "covered": 270692,
+   "remainder": 0
+  }
+ },
+ "countries": [
+  {
+   "count": 270692,
+   "value": "PL"
+  }
+ ],
+ "asn": [
+  {
+   "count": 270692,
+   "value": "as9141"
+  }
+ ],
+ "ports": [
+  {
+   "count": 270692,
+   "value": 49501
+  }
+ ],
+ "orgs": [
+  {
+   "count": 267098,
+   "value": "P4 Sp. z o.o."
+  },
+  {
+   "count": 3594,
+   "value": "PLAY"
+  }
+ ],
+ "id": "fact-igdauthentication-705c894151",
+ "parent": "igdauthentication",
+ "group": "facts",
+ "label": {
+  "ru": "экология порта 49501",
+  "en": "Port 49501 distribution",
+  "es": "Distribución del puerto 49501",
+  "zh": "端口 49501 分布"
+ },
+ "source": {
+  "file": "NOTES.md"
+ },
+ "denominator": null
+}

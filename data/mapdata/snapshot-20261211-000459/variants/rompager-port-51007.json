@@ -1,0 +1,172 @@
+{
+ "dork": "\"RomPager\" port:51007",
+ "total": 2097,
+ "taken": "2026-12-11T01:07:11+00:00",
+ "run_id": "84555d3c-f04f-42b6-9cd2-9d29c6ee1859",
+ "collection_status": "ok",
+ "requested_facets": "country:250,org:100,asn:100,port:100",
+ "facet_meta": {
+  "country": {
+   "values_returned": 8,
+   "covered": 2097,
+   "remainder": 0
+  },
+  "org": {
+   "values_returned": 13,
+   "covered": 2097,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 8,
+   "covered": 2097,
+   "remainder": 0
+  },
+  "port": {
+   "values_returned": 1,
+   "covered": 2097,
+   "remainder": 0
+  }
+ },
+ "countries": [
+  {
+   "count": 2086,
+   "value": "GB"
+  },
+  {
+   "count": 3,
+   "value": "CN"
+  },
+  {
+   "count": 3,
+   "value": "IN"
+  },
+  {
+   "count": 1,
+   "value": "AU"
+  },
+  {
+   "count": 1,
+   "value": "FR"
+  },
+  {
+   "count": 1,
+   "value": "IL"
+  },
+  {
+   "count": 1,
+   "value": "MX"
+  },
+  {
+   "count": 1,
+   "value": "US"
+  }
+ ],
+ "asn": [
+  {
+   "count": 2086,
+   "value": "as13285"
+  },
+  {
+   "count": 3,
+   "value": "as16509"
+  },
+  {
+   "count": 3,
+   "value": "as55990"
+  },
+  {
+   "count": 1,
+   "value": "as135377"
+  },
+  {
+   "count": 1,
+   "value": "as44709"
+  },
+  {
+   "count": 1,
+   "value": "as63949"
+  },
+  {
+   "count": 1,
+   "value": "as701"
+  },
+  {
+   "count": 1,
+   "value": "as9009"
+  }
+ ],
+ "ports": [
+  {
+   "count": 2097,
+   "value": 51007
+  }
+ ],
+ "orgs": [
+  {
+   "count": 1132,
+   "value": "Customer Dynamic IPs"
+  },
+  {
+   "count": 773,
+   "value": "TalkTalk Communications Limited"
+  },
+  {
+   "count": 172,
+   "value": "Telecomms Remainco Limited"
+  },
+  {
+   "count": 9,
+   "value": "TalkTalk Business Related WBMC services"
+  },
+  {
+   "count": 3,
+   "value": "Huawei Public Cloud Service (Huawei Software Technologies Ltd.Co)"
+  },
+  {
+   "count": 1,
+   "value": "Amazon Data Services India"
+  },
+  {
+   "count": 1,
+   "value": "Amazon Data Services Mexico"
+  },
+  {
+   "count": 1,
+   "value": "Amazon Technologies Inc."
+  },
+  {
+   "count": 1,
+   "value": "CLOUDWEBMANAGE-IL O.M.C. COMPUTERS & COMMUNICATIONS LTD"
+  },
+  {
+   "count": 1,
+   "value": "EDIS GmbH"
+  },
+  {
+   "count": 1,
+   "value": "Linode"
+  },
+  {
+   "count": 1,
+   "value": "UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED"
+  },
+  {
+   "count": 1,
+   "value": "Verizon Business"
+  }
+ ],
+ "id": "rompager-port-51007",
+ "parent": "rompager",
+ "group": "legacy-http",
+ "label": {
+  "en": "All versions · port 51007",
+  "ru": "Все версии · порт 51007",
+  "es": "Todas las versiones · puerto 51007",
+  "zh": "所有版本 · 端口 51007"
+ },
+ "source": {
+  "file": "LEGACY-HTTP.md",
+  "anchor": "rompager"
+ },
+ "denominator": null
+}

@@ -1,0 +1,107 @@
+{
+ "dork": "\"HuaweiHomeGateway\" port:9090",
+ "total": 10,
+ "taken": "2026-12-11T01:07:30+00:00",
+ "run_id": "84555d3c-f04f-42b6-9cd2-9d29c6ee1859",
+ "collection_status": "ok",
+ "requested_facets": "country:250,org:100,asn:100,port:100",
+ "facet_meta": {
+  "country": {
+   "values_returned": 3,
+   "covered": 10,
+   "remainder": 0
+  },
+  "org": {
+   "values_returned": 6,
+   "covered": 10,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 4,
+   "covered": 10,
+   "remainder": 0
+  },
+  "port": {
+   "values_returned": 1,
+   "covered": 10,
+   "remainder": 0
+  }
+ },
+ "countries": [
+  {
+   "count": 5,
+   "value": "TH"
+  },
+  {
+   "count": 4,
+   "value": "IN"
+  },
+  {
+   "count": 1,
+   "value": "BR"
+  }
+ ],
+ "asn": [
+  {
+   "count": 4,
+   "value": "as7470"
+  },
+  {
+   "count": 4,
+   "value": "as9829"
+  },
+  {
+   "count": 1,
+   "value": "as28198"
+  },
+  {
+   "count": 1,
+   "value": "as4618"
+  }
+ ],
+ "ports": [
+  {
+   "count": 10,
+   "value": 9090
+  }
+ ],
+ "orgs": [
+  {
+   "count": 3,
+   "value": "Broadband Multiplay Project, O/o DGM BB, NOC BSNL Bangalore"
+  },
+  {
+   "count": 3,
+   "value": "TRUE INTERNET CORPORATION CO. LTD."
+  },
+  {
+   "count": 1,
+   "value": "Bharat Sanchar Nigam Ltd"
+  },
+  {
+   "count": 1,
+   "value": "Fix ip for coporate customer"
+  },
+  {
+   "count": 1,
+   "value": "Internet Thailand Company Limited"
+  },
+  {
+   "count": 1,
+   "value": "SEMPRE TELECOMUNICACOES LTDA"
+  }
+ ],
+ "id": "huawei-port-9090",
+ "parent": "huaweihomegateway",
+ "group": "huawei-deployment",
+ "label": {
+  "en": "CR port 9090",
+  "ru": "CR-порт 9090",
+  "es": "Puerto CR 9090",
+  "zh": "CR 端口 9090"
+ },
+ "source": {
+  "file": "MANAGEMENT-INFRASTRUCTURE.md"
+ },
+ "denominator": null
+}

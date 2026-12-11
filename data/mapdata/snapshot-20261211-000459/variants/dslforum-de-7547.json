@@ -1,0 +1,116 @@
+{
+ "dork": "\"DSLForum CPE Management\" country:DE port:7547",
+ "total": 15232,
+ "taken": "2026-12-11T01:06:46+00:00",
+ "run_id": "84555d3c-f04f-42b6-9cd2-9d29c6ee1859",
+ "collection_status": "ok",
+ "requested_facets": "country:250,org:100,asn:100,port:100",
+ "facet_meta": {
+  "country": {
+   "values_returned": 1,
+   "covered": 15232,
+   "remainder": 0
+  },
+  "org": {
+   "values_returned": 8,
+   "covered": 15232,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 6,
+   "covered": 15232,
+   "remainder": 0
+  },
+  "port": {
+   "values_returned": 1,
+   "covered": 15232,
+   "remainder": 0
+  }
+ },
+ "countries": [
+  {
+   "count": 15232,
+   "value": "DE"
+  }
+ ],
+ "asn": [
+  {
+   "count": 15214,
+   "value": "as3320"
+  },
+  {
+   "count": 8,
+   "value": "as8881"
+  },
+  {
+   "count": 5,
+   "value": "as6805"
+  },
+  {
+   "count": 3,
+   "value": "as12312"
+  },
+  {
+   "count": 1,
+   "value": "as12355"
+  },
+  {
+   "count": 1,
+   "value": "as12693"
+  }
+ ],
+ "ports": [
+  {
+   "count": 15232,
+   "value": 7547
+  }
+ ],
+ "orgs": [
+  {
+   "count": 15214,
+   "value": "Deutsche Telekom AG"
+  },
+  {
+   "count": 6,
+   "value": "1&1 Telecom GmbH"
+  },
+  {
+   "count": 4,
+   "value": "NCC"
+  },
+  {
+   "count": 3,
+   "value": "ecotel communication ag"
+  },
+  {
+   "count": 2,
+   "value": "1&1 Versatel GmbH"
+  },
+  {
+   "count": 1,
+   "value": "AGILIScom AG - DSL Nuthe-Urstromtal"
+  },
+  {
+   "count": 1,
+   "value": "HeLi NET Telekommunikation GmbH & Co. KG"
+  },
+  {
+   "count": 1,
+   "value": "Telefonica Germany GmbH & Co. OHG"
+  }
+ ],
+ "id": "dslforum-de-7547",
+ "parent": "dt-speedport-sdk",
+ "group": "fingerprint-followup",
+ "label": {
+  "en": "DSLForum · DE:7547",
+  "ru": "DSLForum · DE:7547",
+  "es": "DSLForum · DE:7547",
+  "zh": "DSLForum · DE:7547"
+ },
+ "source": {
+  "file": "FINGERPRINTS.md",
+  "anchor": "dslforum-cpe-management"
+ },
+ "denominator": null
+}

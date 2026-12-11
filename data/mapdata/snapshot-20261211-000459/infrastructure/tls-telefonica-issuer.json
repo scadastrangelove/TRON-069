@@ -1,0 +1,241 @@
+{
+ "dork": "ssl.cert.issuer.CN:\"Telefonica Moviles\"",
+ "total": 1218,
+ "taken": "2026-12-11T01:07:50+00:00",
+ "run_id": "84555d3c-f04f-42b6-9cd2-9d29c6ee1859",
+ "collection_status": "ok",
+ "requested_facets": "country:250,org:100,asn:100,port:100,ssl.cert.fingerprint:100",
+ "facet_meta": {
+  "country": {
+   "values_returned": 6,
+   "covered": 1218,
+   "remainder": 0
+  },
+  "org": {
+   "values_returned": 18,
+   "covered": 1218,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 12,
+   "covered": 1218,
+   "remainder": 0
+  },
+  "port": {
+   "values_returned": 2,
+   "covered": 1218,
+   "remainder": 0
+  },
+  "ssl.cert.fingerprint": {
+   "values_returned": 8,
+   "covered": 1218,
+   "remainder": 0
+  }
+ },
+ "countries": [
+  {
+   "count": 1196,
+   "value": "ES"
+  },
+  {
+   "count": 11,
+   "value": "AR"
+  },
+  {
+   "count": 5,
+   "value": "VE"
+  },
+  {
+   "count": 4,
+   "value": "BR"
+  },
+  {
+   "count": 1,
+   "value": "RO"
+  },
+  {
+   "count": 1,
+   "value": "SE"
+  }
+ ],
+ "asn": [
+  {
+   "count": 1190,
+   "value": "as3352"
+  },
+  {
+   "count": 6,
+   "value": "as12430"
+  },
+  {
+   "count": 5,
+   "value": "as8048"
+  },
+  {
+   "count": 4,
+   "value": "as262175"
+  },
+  {
+   "count": 3,
+   "value": "as265804"
+  },
+  {
+   "count": 3,
+   "value": "as271252"
+  },
+  {
+   "count": 2,
+   "value": "as4926"
+  },
+  {
+   "count": 1,
+   "value": "as22927"
+  },
+  {
+   "count": 1,
+   "value": "as263181"
+  },
+  {
+   "count": 1,
+   "value": "as268177"
+  },
+  {
+   "count": 1,
+   "value": "as3301"
+  },
+  {
+   "count": 1,
+   "value": "as57269"
+  }
+ ],
+ "ports": [
+  {
+   "count": 1217,
+   "value": 443
+  },
+  {
+   "count": 1,
+   "value": 8443
+  }
+ ],
+ "orgs": [
+  {
+   "count": 625,
+   "value": "Telefonica de Espana SAU"
+  },
+  {
+   "count": 364,
+   "value": "Red de servicios IP"
+  },
+  {
+   "count": 121,
+   "value": "Telefonica de Espana SAU Red de servicios IP Spain"
+  },
+  {
+   "count": 46,
+   "value": "Telefonica de Espana SAU (NCC"
+  },
+  {
+   "count": 21,
+   "value": "Red de Servicios IP"
+  },
+  {
+   "count": 13,
+   "value": "Telefonica De Espana SAU (NCC"
+  },
+  {
+   "count": 5,
+   "value": "CANTV Servicios, Venezuela"
+  },
+  {
+   "count": 5,
+   "value": "VODAFONE ESPANA S.A.U."
+  },
+  {
+   "count": 3,
+   "value": "BHNET FIBRA TELECOMUNICACOES LTDA"
+  },
+  {
+   "count": 3,
+   "value": "COMUNIDAD 3 PLAY"
+  },
+  {
+   "count": 3,
+   "value": "Telefonica de Argentina"
+  },
+  {
+   "count": 3,
+   "value": "Telefónica Móviles Argentina"
+  },
+  {
+   "count": 1,
+   "value": "Cooperativa Telefónica de Grand Bourg"
+  },
+  {
+   "count": 1,
+   "value": "D & B TELECOMUNICAÇÕES LTDA"
+  },
+  {
+   "count": 1,
+   "value": "DIGI SPAIN TELECOM S.A"
+  },
+  {
+   "count": 1,
+   "value": "GLOBAL MOBILE OPERATOR"
+  },
+  {
+   "count": 1,
+   "value": "Telefónica Móviles Argentina S.A. (Movistar Argentina)"
+  },
+  {
+   "count": 1,
+   "value": "Telia Network Services"
+  }
+ ],
+ "id": "tls-telefonica-issuer",
+ "group": "management-infrastructure",
+ "label": {
+  "en": "Telefónica issuer names",
+  "ru": "Имена issuer Telefónica",
+  "es": "Nombres de emisor Telefónica",
+  "zh": "Telefónica 颁发者名称"
+ },
+ "source": {
+  "file": "MANAGEMENT-INFRASTRUCTURE.md"
+ },
+ "classification": "issuer-match",
+ "fingerprints": [
+  {
+   "count": 1200,
+   "value": "52e41c6fa636712e42b4a94a05d48910be0d194c"
+  },
+  {
+   "count": 9,
+   "value": "25bd5f897c7deed69e747259197978cddd9c5335"
+  },
+  {
+   "count": 2,
+   "value": "75d153b38736ef229d22277a679503162581ebae"
+  },
+  {
+   "count": 2,
+   "value": "b4def4c23369ea33268bc23128454b328df4924b"
+  },
+  {
+   "count": 2,
+   "value": "cdc267370d99933217a438a73ddcaae0f8df1714"
+  },
+  {
+   "count": 1,
+   "value": "1ef69b6ddcd7d15ae99f2d0aa912805ead14cd85"
+  },
+  {
+   "count": 1,
+   "value": "540fed39b3f7f6666a7619960297bdfb12ecb975"
+  },
+  {
+   "count": 1,
+   "value": "7a1d3bc8a56b5dbbaa08baced8b4d86569334d7e"
+  }
+ ]
+}

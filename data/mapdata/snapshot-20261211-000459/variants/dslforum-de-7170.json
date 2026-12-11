@@ -1,0 +1,92 @@
+{
+ "dork": "\"DSLForum CPE Management\" country:DE port:7170",
+ "total": 52483,
+ "taken": "2026-12-11T01:06:47+00:00",
+ "run_id": "84555d3c-f04f-42b6-9cd2-9d29c6ee1859",
+ "collection_status": "ok",
+ "requested_facets": "country:250,org:100,asn:100,port:100",
+ "facet_meta": {
+  "country": {
+   "values_returned": 1,
+   "covered": 52483,
+   "remainder": 0
+  },
+  "org": {
+   "values_returned": 6,
+   "covered": 52483,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 2,
+   "covered": 52483,
+   "remainder": 0
+  },
+  "port": {
+   "values_returned": 1,
+   "covered": 52483,
+   "remainder": 0
+  }
+ },
+ "countries": [
+  {
+   "count": 52483,
+   "value": "DE"
+  }
+ ],
+ "asn": [
+  {
+   "count": 52481,
+   "value": "as6805"
+  },
+  {
+   "count": 2,
+   "value": "as3320"
+  }
+ ],
+ "ports": [
+  {
+   "count": 52483,
+   "value": 7170
+  }
+ ],
+ "orgs": [
+  {
+   "count": 22989,
+   "value": "NCC"
+  },
+  {
+   "count": 13111,
+   "value": "Telefonica O2 Germany GmbH & Co. OHG"
+  },
+  {
+   "count": 8455,
+   "value": "Telefonica Germany GmbH & Co.OHG"
+  },
+  {
+   "count": 7924,
+   "value": "Telefonica Germany GmbH & Co. OHG"
+  },
+  {
+   "count": 2,
+   "value": "Deutsche Telekom AG"
+  },
+  {
+   "count": 2,
+   "value": "This space is statically assigned"
+  }
+ ],
+ "id": "dslforum-de-7170",
+ "parent": "dt-speedport-sdk",
+ "group": "fingerprint-followup",
+ "label": {
+  "en": "DSLForum · DE:7170",
+  "ru": "DSLForum · DE:7170",
+  "es": "DSLForum · DE:7170",
+  "zh": "DSLForum · DE:7170"
+ },
+ "source": {
+  "file": "FINGERPRINTS.md",
+  "anchor": "dslforum-cpe-management"
+ },
+ "denominator": null
+}

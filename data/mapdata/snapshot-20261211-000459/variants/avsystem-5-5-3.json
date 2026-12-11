@@ -1,0 +1,131 @@
+{
+ "dork": "\"avsystem-libcwmp/5.5.3\"",
+ "total": 8,
+ "taken": "2026-12-11T01:05:36+00:00",
+ "run_id": "84555d3c-f04f-42b6-9cd2-9d29c6ee1859",
+ "collection_status": "ok",
+ "requested_facets": "country:250,org:100,asn:100,port:100",
+ "facet_meta": {
+  "country": {
+   "values_returned": 5,
+   "covered": 8,
+   "remainder": 0
+  },
+  "org": {
+   "values_returned": 7,
+   "covered": 8,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 7,
+   "covered": 8,
+   "remainder": 0
+  },
+  "port": {
+   "values_returned": 1,
+   "covered": 8,
+   "remainder": 0
+  }
+ },
+ "countries": [
+  {
+   "count": 3,
+   "value": "ES"
+  },
+  {
+   "count": 2,
+   "value": "IT"
+  },
+  {
+   "count": 1,
+   "value": "CH"
+  },
+  {
+   "count": 1,
+   "value": "DE"
+  },
+  {
+   "count": 1,
+   "value": "PL"
+  }
+ ],
+ "asn": [
+  {
+   "count": 2,
+   "value": "as44092"
+  },
+  {
+   "count": 1,
+   "value": "as12334"
+  },
+  {
+   "count": 1,
+   "value": "as12338"
+  },
+  {
+   "count": 1,
+   "value": "as16342"
+  },
+  {
+   "count": 1,
+   "value": "as3269"
+  },
+  {
+   "count": 1,
+   "value": "as3320"
+  },
+  {
+   "count": 1,
+   "value": "as35518"
+  }
+ ],
+ "ports": [
+  {
+   "count": 8,
+   "value": 7547
+  }
+ ],
+ "orgs": [
+  {
+   "count": 2,
+   "value": "HAL Service SpA"
+  },
+  {
+   "count": 1,
+   "value": "Deutsche Telekom AG"
+  },
+  {
+   "count": 1,
+   "value": "Global Telecommunication Service Provider"
+  },
+  {
+   "count": 1,
+   "value": "Telecom Italia S.p.A."
+  },
+  {
+   "count": 1,
+   "value": "Toya sp. z o.o."
+  },
+  {
+   "count": 1,
+   "value": "ggsn-internet.mundo-r.com"
+  },
+  {
+   "count": 1,
+   "value": "sasag Kabelkommunikation AG"
+  }
+ ],
+ "id": "avsystem-5-5-3",
+ "parent": "avsystem-libcwmp",
+ "group": "avsystem-versions",
+ "label": {
+  "ru": "Версия 5.5.3",
+  "en": "Version 5.5.3",
+  "es": "Versión 5.5.3",
+  "zh": "版本 5.5.3"
+ },
+ "source": {
+  "file": "ACS-HUNT.md"
+ },
+ "denominator": "avsystem-total"
+}

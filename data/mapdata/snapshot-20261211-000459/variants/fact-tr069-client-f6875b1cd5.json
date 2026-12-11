@@ -1,0 +1,131 @@
+{
+ "dork": "\"TR069 client TCP connection request Server\" org:\"Charter Communications\"",
+ "total": 577245,
+ "taken": "2026-12-11T01:05:58+00:00",
+ "run_id": "84555d3c-f04f-42b6-9cd2-9d29c6ee1859",
+ "collection_status": "ok",
+ "requested_facets": "country:250,org:100,asn:100,port:100",
+ "facet_meta": {
+  "country": {
+   "values_returned": 2,
+   "covered": 577245,
+   "remainder": 0
+  },
+  "org": {
+   "values_returned": 3,
+   "covered": 577245,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 14,
+   "covered": 577245,
+   "remainder": 0
+  },
+  "port": {
+   "values_returned": 1,
+   "covered": 577245,
+   "remainder": 0
+  }
+ },
+ "countries": [
+  {
+   "count": 577243,
+   "value": "US"
+  },
+  {
+   "count": 2,
+   "value": "BD"
+  }
+ ],
+ "asn": [
+  {
+   "count": 155813,
+   "value": "as20115"
+  },
+  {
+   "count": 85685,
+   "value": "as11427"
+  },
+  {
+   "count": 79635,
+   "value": "as20001"
+  },
+  {
+   "count": 75264,
+   "value": "as10796"
+  },
+  {
+   "count": 50695,
+   "value": "as11426"
+  },
+  {
+   "count": 42114,
+   "value": "as11351"
+  },
+  {
+   "count": 35542,
+   "value": "as33363"
+  },
+  {
+   "count": 34228,
+   "value": "as12271"
+  },
+  {
+   "count": 9034,
+   "value": "as33588"
+  },
+  {
+   "count": 7844,
+   "value": "as22516"
+  },
+  {
+   "count": 854,
+   "value": "as10838"
+  },
+  {
+   "count": 332,
+   "value": "as20231"
+  },
+  {
+   "count": 197,
+   "value": "as11955"
+  },
+  {
+   "count": 8,
+   "value": "as19643"
+  }
+ ],
+ "ports": [
+  {
+   "count": 577245,
+   "value": 7547
+  }
+ ],
+ "orgs": [
+  {
+   "count": 380715,
+   "value": "Charter Communications Inc"
+  },
+  {
+   "count": 178088,
+   "value": "Charter Communications LLC"
+  },
+  {
+   "count": 18442,
+   "value": "Charter Communications, Inc"
+  }
+ ],
+ "id": "fact-tr069-client-f6875b1cd5",
+ "parent": "tr069-client",
+ "group": "facts",
+ "label": {
+  "ru": "карман Charter/Spectrum",
+  "en": "Charter/Spectrum subset",
+  "es": "Subconjunto Charter/Spectrum",
+  "zh": "Charter/Spectrum 子集"
+ },
+ "source": {
+  "file": "DEANON-TR069CLIENT.md"
+ },
+ "denominator": null
+}

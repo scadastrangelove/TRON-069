@@ -1,0 +1,259 @@
+{
+ "dork": "\"HuaweiHomeGateway\" port:30005",
+ "total": 2037,
+ "taken": "2026-12-11T01:07:28+00:00",
+ "run_id": "84555d3c-f04f-42b6-9cd2-9d29c6ee1859",
+ "collection_status": "ok",
+ "requested_facets": "country:250,org:100,asn:100,port:100",
+ "facet_meta": {
+  "country": {
+   "values_returned": 12,
+   "covered": 2037,
+   "remainder": 0
+  },
+  "org": {
+   "values_returned": 21,
+   "covered": 2037,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 18,
+   "covered": 2037,
+   "remainder": 0
+  },
+  "port": {
+   "values_returned": 1,
+   "covered": 2037,
+   "remainder": 0
+  }
+ },
+ "countries": [
+  {
+   "count": 1014,
+   "value": "CW"
+  },
+  {
+   "count": 805,
+   "value": "AU"
+  },
+  {
+   "count": 186,
+   "value": "AR"
+  },
+  {
+   "count": 11,
+   "value": "VE"
+  },
+  {
+   "count": 8,
+   "value": "BR"
+  },
+  {
+   "count": 5,
+   "value": "AE"
+  },
+  {
+   "count": 2,
+   "value": "MX"
+  },
+  {
+   "count": 2,
+   "value": "US"
+  },
+  {
+   "count": 1,
+   "value": "AF"
+  },
+  {
+   "count": 1,
+   "value": "CL"
+  },
+  {
+   "count": 1,
+   "value": "EE"
+  },
+  {
+   "count": 1,
+   "value": "NL"
+  }
+ ],
+ "asn": [
+  {
+   "count": 1014,
+   "value": "as11081"
+  },
+  {
+   "count": 784,
+   "value": "as7545"
+  },
+  {
+   "count": 186,
+   "value": "as7303"
+  },
+  {
+   "count": 21,
+   "value": "as4739"
+  },
+  {
+   "count": 11,
+   "value": "as8048"
+  },
+  {
+   "count": 5,
+   "value": "as15802"
+  },
+  {
+   "count": 3,
+   "value": "as16735"
+  },
+  {
+   "count": 2,
+   "value": "as28669"
+  },
+  {
+   "count": 2,
+   "value": "as52790"
+  },
+  {
+   "count": 1,
+   "value": "as1257"
+  },
+  {
+   "count": 1,
+   "value": "as142570"
+  },
+  {
+   "count": 1,
+   "value": "as20473"
+  },
+  {
+   "count": 1,
+   "value": "as396982"
+  },
+  {
+   "count": 1,
+   "value": "as41436"
+  },
+  {
+   "count": 1,
+   "value": "as53006"
+  },
+  {
+   "count": 1,
+   "value": "as63949"
+  },
+  {
+   "count": 1,
+   "value": "as8075"
+  },
+  {
+   "count": 1,
+   "value": "as8151"
+  }
+ ],
+ "ports": [
+  {
+   "count": 2037,
+   "value": 30005
+  }
+ ],
+ "orgs": [
+  {
+   "count": 1014,
+   "value": "United Telecommunication Services (UTS)"
+  },
+  {
+   "count": 789,
+   "value": "iiNet Limited"
+  },
+  {
+   "count": 105,
+   "value": "Telecom Argentina S.A."
+  },
+  {
+   "count": 46,
+   "value": "Apolo -Gold-Telecom-Per"
+  },
+  {
+   "count": 35,
+   "value": "Telecom Personal Bs As"
+  },
+  {
+   "count": 11,
+   "value": "CANTV Servicios, Venezuela"
+  },
+  {
+   "count": 9,
+   "value": "AAPT Limited"
+  },
+  {
+   "count": 7,
+   "value": "TPG Internet Pty Ltd"
+  },
+  {
+   "count": 4,
+   "value": "ALGAR TELECOM S/A"
+  },
+  {
+   "count": 4,
+   "value": "Emirates Integrated Telecommunications Company PJSC"
+  },
+  {
+   "count": 2,
+   "value": "CONECTA NET TELECOMUNICAÇÕES LTDA ME"
+  },
+  {
+   "count": 2,
+   "value": "VERO S.A"
+  },
+  {
+   "count": 1,
+   "value": "ARYAN DUNYA ICT"
+  },
+  {
+   "count": 1,
+   "value": "CloudWebManage-EU Kamatera Inc"
+  },
+  {
+   "count": 1,
+   "value": "Emirates Integrated Telecommunications Company PJSC (EITC-DU)"
+  },
+  {
+   "count": 1,
+   "value": "EstNOC OY"
+  },
+  {
+   "count": 1,
+   "value": "Google LLC"
+  },
+  {
+   "count": 1,
+   "value": "Linode"
+  },
+  {
+   "count": 1,
+   "value": "Microsoft Corporation"
+  },
+  {
+   "count": 1,
+   "value": "The Constant Company, LLC"
+  },
+  {
+   "count": 1,
+   "value": "Uninet S.A. de C.V."
+  }
+ ],
+ "id": "huawei-port-30005",
+ "parent": "huaweihomegateway",
+ "group": "huawei-deployment",
+ "label": {
+  "en": "CR port 30005",
+  "ru": "CR-порт 30005",
+  "es": "Puerto CR 30005",
+  "zh": "CR 端口 30005"
+ },
+ "source": {
+  "file": "MANAGEMENT-INFRASTRUCTURE.md"
+ },
+ "denominator": null
+}

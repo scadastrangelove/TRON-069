@@ -1,0 +1,1543 @@
+{
+ "dork": "\"TR069 client TCP connection request Server\" \"qop=\"",
+ "total": 1068867,
+ "taken": "2026-12-11T01:05:03+00:00",
+ "run_id": "84555d3c-f04f-42b6-9cd2-9d29c6ee1859",
+ "collection_status": "ok",
+ "requested_facets": "country:250,org:100,asn:100,port:100",
+ "facet_meta": {
+  "country": {
+   "values_returned": 129,
+   "covered": 1068864,
+   "remainder": 3
+  },
+  "org": {
+   "values_returned": 100,
+   "covered": 1005182,
+   "remainder": 63685
+  },
+  "asn": {
+   "values_returned": 100,
+   "covered": 1018975,
+   "remainder": 49892
+  },
+  "port": {
+   "values_returned": 44,
+   "covered": 1068867,
+   "remainder": 0
+  }
+ },
+ "countries": [
+  {
+   "count": 313003,
+   "value": "MA"
+  },
+  {
+   "count": 224559,
+   "value": "CA"
+  },
+  {
+   "count": 165140,
+   "value": "SG"
+  },
+  {
+   "count": 134440,
+   "value": "US"
+  },
+  {
+   "count": 39547,
+   "value": "BR"
+  },
+  {
+   "count": 35991,
+   "value": "PR"
+  },
+  {
+   "count": 31863,
+   "value": "SA"
+  },
+  {
+   "count": 23655,
+   "value": "TN"
+  },
+  {
+   "count": 21492,
+   "value": "GB"
+  },
+  {
+   "count": 7225,
+   "value": "IM"
+  },
+  {
+   "count": 7140,
+   "value": "IN"
+  },
+  {
+   "count": 5394,
+   "value": "IT"
+  },
+  {
+   "count": 5275,
+   "value": "KZ"
+  },
+  {
+   "count": 4071,
+   "value": "TW"
+  },
+  {
+   "count": 3428,
+   "value": "NL"
+  },
+  {
+   "count": 3210,
+   "value": "EE"
+  },
+  {
+   "count": 3206,
+   "value": "KW"
+  },
+  {
+   "count": 2587,
+   "value": "AU"
+  },
+  {
+   "count": 2570,
+   "value": "XK"
+  },
+  {
+   "count": 2399,
+   "value": "GR"
+  },
+  {
+   "count": 2357,
+   "value": "NZ"
+  },
+  {
+   "count": 2321,
+   "value": "RS"
+  },
+  {
+   "count": 2203,
+   "value": "PH"
+  },
+  {
+   "count": 1812,
+   "value": "TR"
+  },
+  {
+   "count": 1709,
+   "value": "CR"
+  },
+  {
+   "count": 1638,
+   "value": "AT"
+  },
+  {
+   "count": 1567,
+   "value": "CY"
+  },
+  {
+   "count": 1446,
+   "value": "MX"
+  },
+  {
+   "count": 1408,
+   "value": "TH"
+  },
+  {
+   "count": 1253,
+   "value": "PS"
+  },
+  {
+   "count": 1160,
+   "value": "FI"
+  },
+  {
+   "count": 1073,
+   "value": "DK"
+  },
+  {
+   "count": 1006,
+   "value": "QA"
+  },
+  {
+   "count": 1005,
+   "value": "KE"
+  },
+  {
+   "count": 905,
+   "value": "SE"
+  },
+  {
+   "count": 763,
+   "value": "ID"
+  },
+  {
+   "count": 725,
+   "value": "NO"
+  },
+  {
+   "count": 706,
+   "value": "FJ"
+  },
+  {
+   "count": 621,
+   "value": "SL"
+  },
+  {
+   "count": 612,
+   "value": "JP"
+  },
+  {
+   "count": 561,
+   "value": "PY"
+  },
+  {
+   "count": 526,
+   "value": "LB"
+  },
+  {
+   "count": 505,
+   "value": "AR"
+  },
+  {
+   "count": 454,
+   "value": "TV"
+  },
+  {
+   "count": 367,
+   "value": "RO"
+  },
+  {
+   "count": 335,
+   "value": "OM"
+  },
+  {
+   "count": 333,
+   "value": "HU"
+  },
+  {
+   "count": 311,
+   "value": "ZA"
+  },
+  {
+   "count": 252,
+   "value": "JM"
+  },
+  {
+   "count": 222,
+   "value": "GA"
+  },
+  {
+   "count": 187,
+   "value": "IS"
+  },
+  {
+   "count": 182,
+   "value": "LT"
+  },
+  {
+   "count": 170,
+   "value": "JO"
+  },
+  {
+   "count": 151,
+   "value": "CO"
+  },
+  {
+   "count": 151,
+   "value": "ES"
+  },
+  {
+   "count": 142,
+   "value": "IR"
+  },
+  {
+   "count": 139,
+   "value": "EC"
+  },
+  {
+   "count": 125,
+   "value": "AM"
+  },
+  {
+   "count": 115,
+   "value": "UA"
+  },
+  {
+   "count": 113,
+   "value": "HK"
+  },
+  {
+   "count": 79,
+   "value": "BT"
+  },
+  {
+   "count": 68,
+   "value": "LV"
+  },
+  {
+   "count": 63,
+   "value": "AZ"
+  },
+  {
+   "count": 57,
+   "value": "RW"
+  },
+  {
+   "count": 57,
+   "value": "WF"
+  },
+  {
+   "count": 55,
+   "value": "LI"
+  },
+  {
+   "count": 50,
+   "value": "CN"
+  },
+  {
+   "count": 48,
+   "value": "WS"
+  },
+  {
+   "count": 40,
+   "value": "NI"
+  },
+  {
+   "count": 40,
+   "value": "NP"
+  },
+  {
+   "count": 39,
+   "value": "BG"
+  },
+  {
+   "count": 39,
+   "value": "LR"
+  },
+  {
+   "count": 36,
+   "value": "LK"
+  },
+  {
+   "count": 25,
+   "value": "NE"
+  },
+  {
+   "count": 22,
+   "value": "BF"
+  },
+  {
+   "count": 20,
+   "value": "CI"
+  },
+  {
+   "count": 20,
+   "value": "EH"
+  },
+  {
+   "count": 18,
+   "value": "FR"
+  },
+  {
+   "count": 18,
+   "value": "PK"
+  },
+  {
+   "count": 17,
+   "value": "UG"
+  },
+  {
+   "count": 13,
+   "value": "BE"
+  },
+  {
+   "count": 12,
+   "value": "SI"
+  },
+  {
+   "count": 12,
+   "value": "UY"
+  },
+  {
+   "count": 11,
+   "value": "LU"
+  },
+  {
+   "count": 10,
+   "value": "DE"
+  },
+  {
+   "count": 10,
+   "value": "PL"
+  },
+  {
+   "count": 9,
+   "value": "PT"
+  },
+  {
+   "count": 9,
+   "value": "SK"
+  },
+  {
+   "count": 9,
+   "value": "TG"
+  },
+  {
+   "count": 8,
+   "value": "CK"
+  },
+  {
+   "count": 8,
+   "value": "KR"
+  },
+  {
+   "count": 7,
+   "value": "CZ"
+  },
+  {
+   "count": 6,
+   "value": "AE"
+  },
+  {
+   "count": 6,
+   "value": "KH"
+  },
+  {
+   "count": 6,
+   "value": "MG"
+  },
+  {
+   "count": 6,
+   "value": "ZM"
+  },
+  {
+   "count": 5,
+   "value": "BA"
+  },
+  {
+   "count": 5,
+   "value": "CW"
+  },
+  {
+   "count": 5,
+   "value": "GL"
+  },
+  {
+   "count": 5,
+   "value": "MW"
+  },
+  {
+   "count": 5,
+   "value": "MY"
+  },
+  {
+   "count": 5,
+   "value": "ZW"
+  },
+  {
+   "count": 4,
+   "value": "NG"
+  },
+  {
+   "count": 4,
+   "value": "UZ"
+  },
+  {
+   "count": 3,
+   "value": "AW"
+  },
+  {
+   "count": 3,
+   "value": "CH"
+  },
+  {
+   "count": 3,
+   "value": "EG"
+  },
+  {
+   "count": 3,
+   "value": "IQ"
+  },
+  {
+   "count": 3,
+   "value": "MK"
+  },
+  {
+   "count": 3,
+   "value": "MT"
+  },
+  {
+   "count": 3,
+   "value": "PE"
+  },
+  {
+   "count": 3,
+   "value": "RU"
+  },
+  {
+   "count": 3,
+   "value": "VN"
+  },
+  {
+   "count": 2,
+   "value": "AL"
+  },
+  {
+   "count": 2,
+   "value": "CL"
+  },
+  {
+   "count": 2,
+   "value": "LA"
+  },
+  {
+   "count": 2,
+   "value": "PA"
+  },
+  {
+   "count": 1,
+   "value": "BD"
+  },
+  {
+   "count": 1,
+   "value": "BO"
+  },
+  {
+   "count": 1,
+   "value": "DO"
+  },
+  {
+   "count": 1,
+   "value": "DZ"
+  },
+  {
+   "count": 1,
+   "value": "IL"
+  },
+  {
+   "count": 1,
+   "value": "MD"
+  },
+  {
+   "count": 1,
+   "value": "ME"
+  },
+  {
+   "count": 1,
+   "value": "MU"
+  },
+  {
+   "count": 1,
+   "value": "MV"
+  },
+  {
+   "count": 1,
+   "value": "SY"
+  },
+  {
+   "count": 1,
+   "value": "TJ"
+  },
+  {
+   "count": 1,
+   "value": "VE"
+  }
+ ],
+ "asn": [
+  {
+   "count": 308736,
+   "value": "as36903"
+  },
+  {
+   "count": 162855,
+   "value": "as1403"
+  },
+  {
+   "count": 148676,
+   "value": "as9506"
+  },
+  {
+   "count": 35639,
+   "value": "as10396"
+  },
+  {
+   "count": 33826,
+   "value": "as25019"
+  },
+  {
+   "count": 25407,
+   "value": "as40029"
+  },
+  {
+   "count": 15157,
+   "value": "as21949"
+  },
+  {
+   "count": 14228,
+   "value": "as397142"
+  },
+  {
+   "count": 13477,
+   "value": "as206347"
+  },
+  {
+   "count": 12473,
+   "value": "as7794"
+  },
+  {
+   "count": 12169,
+   "value": "as20135"
+  },
+  {
+   "count": 11795,
+   "value": "as37693"
+  },
+  {
+   "count": 9478,
+   "value": "as3758"
+  },
+  {
+   "count": 8595,
+   "value": "as33548"
+  },
+  {
+   "count": 8580,
+   "value": "as12183"
+  },
+  {
+   "count": 8254,
+   "value": "as37705"
+  },
+  {
+   "count": 8068,
+   "value": "as210874"
+  },
+  {
+   "count": 7340,
+   "value": "as135600"
+  },
+  {
+   "count": 7225,
+   "value": "as13122"
+  },
+  {
+   "count": 6927,
+   "value": "as27338"
+  },
+  {
+   "count": 6634,
+   "value": "as394838"
+  },
+  {
+   "count": 5919,
+   "value": "as262673"
+  },
+  {
+   "count": 5830,
+   "value": "as28210"
+  },
+  {
+   "count": 5274,
+   "value": "as9198"
+  },
+  {
+   "count": 5210,
+   "value": "as1267"
+  },
+  {
+   "count": 5101,
+   "value": "as33136"
+  },
+  {
+   "count": 4246,
+   "value": "as6713"
+  },
+  {
+   "count": 3568,
+   "value": "as35847"
+  },
+  {
+   "count": 3566,
+   "value": "as35432"
+  },
+  {
+   "count": 3517,
+   "value": "as27699"
+  },
+  {
+   "count": 3181,
+   "value": "as2586"
+  },
+  {
+   "count": 3170,
+   "value": "as42961"
+  },
+  {
+   "count": 3123,
+   "value": "as25921"
+  },
+  {
+   "count": 3001,
+   "value": "as11722"
+  },
+  {
+   "count": 2737,
+   "value": "as812"
+  },
+  {
+   "count": 2570,
+   "value": "as8661"
+  },
+  {
+   "count": 2548,
+   "value": "as393684"
+  },
+  {
+   "count": 2539,
+   "value": "as26599"
+  },
+  {
+   "count": 2528,
+   "value": "as32444"
+  },
+  {
+   "count": 2454,
+   "value": "as7738"
+  },
+  {
+   "count": 2406,
+   "value": "as394868"
+  },
+  {
+   "count": 2359,
+   "value": "as397545"
+  },
+  {
+   "count": 2320,
+   "value": "as8771"
+  },
+  {
+   "count": 2291,
+   "value": "as54696"
+  },
+  {
+   "count": 2280,
+   "value": "as24560"
+  },
+  {
+   "count": 2264,
+   "value": "as134674"
+  },
+  {
+   "count": 2248,
+   "value": "as11847"
+  },
+  {
+   "count": 2128,
+   "value": "as22051"
+  },
+  {
+   "count": 2100,
+   "value": "as15065"
+  },
+  {
+   "count": 2078,
+   "value": "as400202"
+  },
+  {
+   "count": 2031,
+   "value": "as29974"
+  },
+  {
+   "count": 1941,
+   "value": "as131596"
+  },
+  {
+   "count": 1903,
+   "value": "as5071"
+  },
+  {
+   "count": 1830,
+   "value": "as11727"
+  },
+  {
+   "count": 1822,
+   "value": "as8167"
+  },
+  {
+   "count": 1764,
+   "value": "as397377"
+  },
+  {
+   "count": 1710,
+   "value": "as45763"
+  },
+  {
+   "count": 1677,
+   "value": "as132199"
+  },
+  {
+   "count": 1629,
+   "value": "as12605"
+  },
+  {
+   "count": 1617,
+   "value": "as1241"
+  },
+  {
+   "count": 1563,
+   "value": "as22423"
+  },
+  {
+   "count": 1413,
+   "value": "as34984"
+  },
+  {
+   "count": 1402,
+   "value": "as131611"
+  },
+  {
+   "count": 1390,
+   "value": "as17306"
+  },
+  {
+   "count": 1390,
+   "value": "as5607"
+  },
+  {
+   "count": 1356,
+   "value": "as6128"
+  },
+  {
+   "count": 1350,
+   "value": "as13999"
+  },
+  {
+   "count": 1316,
+   "value": "as36316"
+  },
+  {
+   "count": 1290,
+   "value": "as394468"
+  },
+  {
+   "count": 1273,
+   "value": "as14543"
+  },
+  {
+   "count": 1266,
+   "value": "as20318"
+  },
+  {
+   "count": 1252,
+   "value": "as12975"
+  },
+  {
+   "count": 1248,
+   "value": "as26480"
+  },
+  {
+   "count": 1247,
+   "value": "as37492"
+  },
+  {
+   "count": 1206,
+   "value": "as46320"
+  },
+  {
+   "count": 1186,
+   "value": "as37671"
+  },
+  {
+   "count": 1179,
+   "value": "as62682"
+  },
+  {
+   "count": 1151,
+   "value": "as53338"
+  },
+  {
+   "count": 1124,
+   "value": "as52974"
+  },
+  {
+   "count": 1114,
+   "value": "as1136"
+  },
+  {
+   "count": 1101,
+   "value": "as270814"
+  },
+  {
+   "count": 1034,
+   "value": "as18881"
+  },
+  {
+   "count": 1008,
+   "value": "as39699"
+  },
+  {
+   "count": 996,
+   "value": "as202596"
+  },
+  {
+   "count": 994,
+   "value": "as131090"
+  },
+  {
+   "count": 975,
+   "value": "as42689"
+  },
+  {
+   "count": 940,
+   "value": "as262241"
+  },
+  {
+   "count": 932,
+   "value": "as28220"
+  },
+  {
+   "count": 914,
+   "value": "as53088"
+  },
+  {
+   "count": 892,
+   "value": "as48728"
+  },
+  {
+   "count": 844,
+   "value": "as30444"
+  },
+  {
+   "count": 832,
+   "value": "as2609"
+  },
+  {
+   "count": 806,
+   "value": "as52871"
+  },
+  {
+   "count": 765,
+   "value": "as25472"
+  },
+  {
+   "count": 738,
+   "value": "as27419"
+  },
+  {
+   "count": 728,
+   "value": "as393467"
+  },
+  {
+   "count": 706,
+   "value": "as4638"
+  },
+  {
+   "count": 681,
+   "value": "as3308"
+  },
+  {
+   "count": 680,
+   "value": "as6167"
+  },
+  {
+   "count": 674,
+   "value": "as26077"
+  }
+ ],
+ "ports": [
+  {
+   "count": 845499,
+   "value": 7547
+  },
+  {
+   "count": 165417,
+   "value": 30005
+  },
+  {
+   "count": 17620,
+   "value": 8081
+  },
+  {
+   "count": 16473,
+   "value": 51005
+  },
+  {
+   "count": 10921,
+   "value": 3005
+  },
+  {
+   "count": 7193,
+   "value": 1024
+  },
+  {
+   "count": 2466,
+   "value": 7548
+  },
+  {
+   "count": 2382,
+   "value": 8084
+  },
+  {
+   "count": 551,
+   "value": 8082
+  },
+  {
+   "count": 85,
+   "value": 7080
+  },
+  {
+   "count": 51,
+   "value": 58000
+  },
+  {
+   "count": 50,
+   "value": 5400
+  },
+  {
+   "count": 31,
+   "value": 57547
+  },
+  {
+   "count": 19,
+   "value": 1025
+  },
+  {
+   "count": 16,
+   "value": 60996
+  },
+  {
+   "count": 12,
+   "value": 80
+  },
+  {
+   "count": 11,
+   "value": 10301
+  },
+  {
+   "count": 11,
+   "value": 30000
+  },
+  {
+   "count": 9,
+   "value": 8080
+  },
+  {
+   "count": 9,
+   "value": 9090
+  },
+  {
+   "count": 7,
+   "value": 30001
+  },
+  {
+   "count": 5,
+   "value": 30003
+  },
+  {
+   "count": 3,
+   "value": 7676
+  },
+  {
+   "count": 3,
+   "value": 8091
+  },
+  {
+   "count": 3,
+   "value": 30002
+  },
+  {
+   "count": 2,
+   "value": 7000
+  },
+  {
+   "count": 1,
+   "value": 311
+  },
+  {
+   "count": 1,
+   "value": 930
+  },
+  {
+   "count": 1,
+   "value": 1026
+  },
+  {
+   "count": 1,
+   "value": 1977
+  },
+  {
+   "count": 1,
+   "value": 2081
+  },
+  {
+   "count": 1,
+   "value": 3307
+  },
+  {
+   "count": 1,
+   "value": 3390
+  },
+  {
+   "count": 1,
+   "value": 4430
+  },
+  {
+   "count": 1,
+   "value": 4506
+  },
+  {
+   "count": 1,
+   "value": 5261
+  },
+  {
+   "count": 1,
+   "value": 8001
+  },
+  {
+   "count": 1,
+   "value": 8088
+  },
+  {
+   "count": 1,
+   "value": 9333
+  },
+  {
+   "count": 1,
+   "value": 12294
+  },
+  {
+   "count": 1,
+   "value": 16311
+  },
+  {
+   "count": 1,
+   "value": 21006
+  },
+  {
+   "count": 1,
+   "value": 21248
+  },
+  {
+   "count": 1,
+   "value": 30110
+  }
+ ],
+ "orgs": [
+  {
+   "count": 219492,
+   "value": "Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM - Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM"
+  },
+  {
+   "count": 156425,
+   "value": "EBOX"
+  },
+  {
+   "count": 131928,
+   "value": "SingNET Broadband"
+  },
+  {
+   "count": 47695,
+   "value": "MarocTelecomASDL"
+  },
+  {
+   "count": 45699,
+   "value": "Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM"
+  },
+  {
+   "count": 40846,
+   "value": "Cogent Communications, LLC"
+  },
+  {
+   "count": 35358,
+   "value": "Puerto Rico Telephone Company"
+  },
+  {
+   "count": 25167,
+   "value": "Novus Entertainment Inc."
+  },
+  {
+   "count": 18808,
+   "value": "STC, Jeddah Residential Fixed-Broadband"
+  },
+  {
+   "count": 15157,
+   "value": "Beanfield Technologies Inc."
+  },
+  {
+   "count": 14037,
+   "value": "City of Fort Collins"
+  },
+  {
+   "count": 13825,
+   "value": "SINGTEL BUSINESS INTERNET"
+  },
+  {
+   "count": 12473,
+   "value": "Execulink Telecom Inc."
+  },
+  {
+   "count": 12208,
+   "value": "ATI - Agence Tunisienne Internet"
+  },
+  {
+   "count": 11253,
+   "value": "SingNet Pte Ltd"
+  },
+  {
+   "count": 8595,
+   "value": "Unwired Broadband, LLC"
+  },
+  {
+   "count": 7924,
+   "value": "VERO S.A"
+  },
+  {
+   "count": 7687,
+   "value": "Millennium Telcom LLC"
+  },
+  {
+   "count": 7308,
+   "value": "TELEFÔNICA BRASIL S.A"
+  },
+  {
+   "count": 6634,
+   "value": "Pulse"
+  },
+  {
+   "count": 6214,
+   "value": "GoNetSpeed"
+  },
+  {
+   "count": 6093,
+   "value": "Residential ADSL - Manx Telecom"
+  },
+  {
+   "count": 5846,
+   "value": "GIGA MAIS FIBRA TELECOMUNICACOES S.A."
+  },
+  {
+   "count": 5210,
+   "value": "WIND TRE S.P.A."
+  },
+  {
+   "count": 5135,
+   "value": "TOPNET"
+  },
+  {
+   "count": 5115,
+   "value": "Whiz Communications Pte Ltd"
+  },
+  {
+   "count": 5101,
+   "value": "Ozark Fiber, LLC"
+  },
+  {
+   "count": 4964,
+   "value": "OOREDOO TUNISIE SA - OOREDOO TUNISIE SA"
+  },
+  {
+   "count": 4731,
+   "value": "Navigata Communications Limited"
+  },
+  {
+   "count": 4276,
+   "value": "V tal"
+  },
+  {
+   "count": 4215,
+   "value": "Box Broadband Limited"
+  },
+  {
+   "count": 4094,
+   "value": "Windstream Communications LLC"
+  },
+  {
+   "count": 3786,
+   "value": "MIPPS INC."
+  },
+  {
+   "count": 3568,
+   "value": "Ezee Fiber"
+  },
+  {
+   "count": 3566,
+   "value": "Cablenet Communication Systems plc"
+  },
+  {
+   "count": 3412,
+   "value": "STC, Madinah Residential Fixed-Broadband"
+  },
+  {
+   "count": 3256,
+   "value": "JSC Kazakhtelecom"
+  },
+  {
+   "count": 3123,
+   "value": "LUS Fiber"
+  },
+  {
+   "count": 3079,
+   "value": "Mobile Telecommunications Company K.S.C.P."
+  },
+  {
+   "count": 2737,
+   "value": "Rogers Communications Canada Inc."
+  },
+  {
+   "count": 2562,
+   "value": "Telekomi i Kosovës"
+  },
+  {
+   "count": 2501,
+   "value": "Anthem Broadband"
+  },
+  {
+   "count": 2432,
+   "value": "Greenlight Networks, LLC"
+  },
+  {
+   "count": 2343,
+   "value": "Purple Cow Internet Inc"
+  },
+  {
+   "count": 2318,
+   "value": "YUnet International d.o.o."
+  },
+  {
+   "count": 2289,
+   "value": "Foothills Broadband, LLC"
+  },
+  {
+   "count": 2286,
+   "value": "Saudi Telecom Company JSC"
+  },
+  {
+   "count": 2128,
+   "value": "Bristol Tennessee Essential Services"
+  },
+  {
+   "count": 2021,
+   "value": "Wightman Telecom"
+  },
+  {
+   "count": 1909,
+   "value": "STC, Riyadh Residential Fixed-Broadband"
+  },
+  {
+   "count": 1788,
+   "value": "Bruce Telecom"
+  },
+  {
+   "count": 1730,
+   "value": "Slic Network Solutions, Inc"
+  },
+  {
+   "count": 1728,
+   "value": "Town of Estes Park"
+  },
+  {
+   "count": 1710,
+   "value": "Opticomm Co Pty Ltd"
+  },
+  {
+   "count": 1671,
+   "value": "STC, Jeddah-Residential-Fixed-Broadband"
+  },
+  {
+   "count": 1620,
+   "value": "Taiwan Broadband Communication"
+  },
+  {
+   "count": 1563,
+   "value": "City Wide Communications Inc."
+  },
+  {
+   "count": 1544,
+   "value": "Cable network clients"
+  },
+  {
+   "count": 1390,
+   "value": "Sky UK Limited"
+  },
+  {
+   "count": 1376,
+   "value": "JAB Wireless, INC."
+  },
+  {
+   "count": 1350,
+   "value": "Mega Cable, S.A. de C.V."
+  },
+  {
+   "count": 1332,
+   "value": "Wessex Internet Limited"
+  },
+  {
+   "count": 1328,
+   "value": "STC, Madinah-Residential-Fixed-Broadband"
+  },
+  {
+   "count": 1293,
+   "value": "San Da Cable TV Co., LTD."
+  },
+  {
+   "count": 1289,
+   "value": "Wave Wireless LLC"
+  },
+  {
+   "count": 1273,
+   "value": "SRT Communications, Inc."
+  },
+  {
+   "count": 1232,
+   "value": "Cable Customers"
+  },
+  {
+   "count": 1206,
+   "value": "CTAL"
+  },
+  {
+   "count": 1201,
+   "value": "ADSL LLU POOLS"
+  },
+  {
+   "count": 1178,
+   "value": "Hillbilly Wireless INC."
+  },
+  {
+   "count": 1147,
+   "value": "Singapore Telecommunications Ltd, Magix Services"
+  },
+  {
+   "count": 1124,
+   "value": "Henet Telecomunicacoes Ltda"
+  },
+  {
+   "count": 1103,
+   "value": "ZAAZ PROVEDOR DE INTERNET E TELECOMUNICACOES LTDA"
+  },
+  {
+   "count": 1090,
+   "value": "STC, Khamis Mushait Residential Fixed-Broadband"
+  },
+  {
+   "count": 1083,
+   "value": "Tata Play Broadband Private Limited"
+  },
+  {
+   "count": 1077,
+   "value": "Municipality of the County of Pictou"
+  },
+  {
+   "count": 1054,
+   "value": "Customers"
+  },
+  {
+   "count": 1051,
+   "value": "TATA PLAY BROADBAND PRIVATE LIMITED"
+  },
+  {
+   "count": 1045,
+   "value": "Orange Tunisie - Orange Tunisie"
+  },
+  {
+   "count": 1023,
+   "value": "Static IP Services"
+  },
+  {
+   "count": 1011,
+   "value": "Internet Utilities NA LLC"
+  },
+  {
+   "count": 996,
+   "value": "GNC Realisations 2026 Limited"
+  },
+  {
+   "count": 995,
+   "value": "Palestine Telecommunications Company (PALTEL)"
+  },
+  {
+   "count": 944,
+   "value": "10 Fl. 72. CAT TELECOM TOWER Bangrak Bangkok Thailand"
+  },
+  {
+   "count": 940,
+   "value": "COOPERATIVA DE ELECTRIFICACION RURAL DE ALFARO RUIZ R.L."
+  },
+  {
+   "count": 914,
+   "value": "FORNET COMUNICACOES LTDA"
+  },
+  {
+   "count": 913,
+   "value": "ALARES INTERNET S/A"
+  },
+  {
+   "count": 894,
+   "value": "Verizon Business"
+  },
+  {
+   "count": 890,
+   "value": "ITCI Corporation"
+  },
+  {
+   "count": 848,
+   "value": "Primus Telecommunications Canada Inc."
+  },
+  {
+   "count": 840,
+   "value": "Ocala Fiber Network"
+  },
+  {
+   "count": 820,
+   "value": "INFRA-AW"
+  },
+  {
+   "count": 790,
+   "value": "Manx Telecom Trading Ltd"
+  },
+  {
+   "count": 758,
+   "value": "Superonline Iletisim Hizmetleri A.S."
+  },
+  {
+   "count": 738,
+   "value": "Big River Telephone Company, LLC"
+  },
+  {
+   "count": 728,
+   "value": "BOLT Fiber Optic Services"
+  },
+  {
+   "count": 708,
+   "value": "TASCOM TELECOMUNICAÇÕES LTDA"
+  },
+  {
+   "count": 694,
+   "value": "Charter Communications Inc"
+  },
+  {
+   "count": 667,
+   "value": "Voafibra Comunicacao"
+  },
+  {
+   "count": 666,
+   "value": "Norlys Digital A/S"
+  }
+ ],
+ "id": "tr069-qop",
+ "parent": "tr069-client",
+ "group": "tr069-family",
+ "label": {
+  "ru": "Ответы с маркером qop",
+  "en": "Responses with a qop marker",
+  "es": "Respuestas con marcador qop",
+  "zh": "含 qop 标记的响应"
+ },
+ "source": {
+  "file": "DEANON-TR069CLIENT.md"
+ },
+ "denominator": null
+}

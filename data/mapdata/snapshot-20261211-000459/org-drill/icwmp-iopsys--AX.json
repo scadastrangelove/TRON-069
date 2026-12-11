@@ -1,0 +1,49 @@
+{
+ "dork": "\"authenticate@cwmp\" country:AX",
+ "total": 29,
+ "taken": "2026-12-11T00:15:38+00:00",
+ "run_id": "84555d3c-f04f-42b6-9cd2-9d29c6ee1859",
+ "collection_status": "ok",
+ "requested_facets": "org:100,asn:100",
+ "facet_meta": {
+  "org": {
+   "values_returned": 3,
+   "covered": 29,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 2,
+   "covered": 29,
+   "remainder": 0
+  }
+ },
+ "countries": [],
+ "asn": [
+  {
+   "count": 28,
+   "value": "as3238"
+  },
+  {
+   "count": 1,
+   "value": "as200134"
+  }
+ ],
+ "ports": [],
+ "orgs": [
+  {
+   "count": 24,
+   "value": "Residential broadband access, DHCP addressing."
+  },
+  {
+   "count": 4,
+   "value": "ALCOM"
+  },
+  {
+   "count": 1,
+   "value": "IP-Connect AB"
+  }
+ ],
+ "line": "icwmp (iopsys)",
+ "line_id": "icwmp-iopsys",
+ "cc": "AX"
+}

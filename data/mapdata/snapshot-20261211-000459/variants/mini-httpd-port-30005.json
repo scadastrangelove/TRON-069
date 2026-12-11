@@ -1,0 +1,216 @@
+{
+ "dork": "\"mini_httpd\" port:30005",
+ "total": 28,
+ "taken": "2026-12-11T01:07:21+00:00",
+ "run_id": "84555d3c-f04f-42b6-9cd2-9d29c6ee1859",
+ "collection_status": "ok",
+ "requested_facets": "country:250,org:100,asn:100,port:100",
+ "facet_meta": {
+  "country": {
+   "values_returned": 13,
+   "covered": 28,
+   "remainder": 0
+  },
+  "org": {
+   "values_returned": 17,
+   "covered": 28,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 10,
+   "covered": 28,
+   "remainder": 0
+  },
+  "port": {
+   "values_returned": 1,
+   "covered": 28,
+   "remainder": 0
+  }
+ },
+ "countries": [
+  {
+   "count": 8,
+   "value": "US"
+  },
+  {
+   "count": 5,
+   "value": "JP"
+  },
+  {
+   "count": 4,
+   "value": "CN"
+  },
+  {
+   "count": 2,
+   "value": "CA"
+  },
+  {
+   "count": 1,
+   "value": "AU"
+  },
+  {
+   "count": 1,
+   "value": "FR"
+  },
+  {
+   "count": 1,
+   "value": "GB"
+  },
+  {
+   "count": 1,
+   "value": "IE"
+  },
+  {
+   "count": 1,
+   "value": "IN"
+  },
+  {
+   "count": 1,
+   "value": "IT"
+  },
+  {
+   "count": 1,
+   "value": "KR"
+  },
+  {
+   "count": 1,
+   "value": "PL"
+  },
+  {
+   "count": 1,
+   "value": "ZA"
+  }
+ ],
+ "asn": [
+  {
+   "count": 10,
+   "value": "as63949"
+  },
+  {
+   "count": 7,
+   "value": "as16509"
+  },
+  {
+   "count": 3,
+   "value": "as37963"
+  },
+  {
+   "count": 2,
+   "value": "as22773"
+  },
+  {
+   "count": 1,
+   "value": "as20473"
+  },
+  {
+   "count": 1,
+   "value": "as36007"
+  },
+  {
+   "count": 1,
+   "value": "as396949"
+  },
+  {
+   "count": 1,
+   "value": "as55990"
+  },
+  {
+   "count": 1,
+   "value": "as9009"
+  },
+  {
+   "count": 1,
+   "value": "as9318"
+  }
+ ],
+ "ports": [
+  {
+   "count": 28,
+   "value": 30005
+  }
+ ],
+ "orgs": [
+  {
+   "count": 7,
+   "value": "Linode"
+  },
+  {
+   "count": 3,
+   "value": "Aliyun Computing Co., LTD"
+  },
+  {
+   "count": 2,
+   "value": "Amazon.com, Inc."
+  },
+  {
+   "count": 2,
+   "value": "Cox Communications Inc."
+  },
+  {
+   "count": 2,
+   "value": "Linode, LLC"
+  },
+  {
+   "count": 1,
+   "value": "Akamai Technologies, Inc."
+  },
+  {
+   "count": 1,
+   "value": "Amazon Data Services Canada"
+  },
+  {
+   "count": 1,
+   "value": "Amazon Data Services India"
+  },
+  {
+   "count": 1,
+   "value": "Amazon Data Services Italy"
+  },
+  {
+   "count": 1,
+   "value": "Amazon Data Services South Africa"
+  },
+  {
+   "count": 1,
+   "value": "Amazon Technologies Inc."
+  },
+  {
+   "count": 1,
+   "value": "Cloud Web Manage"
+  },
+  {
+   "count": 1,
+   "value": "EDIS GmbH"
+  },
+  {
+   "count": 1,
+   "value": "Huawei Public Cloud Service (Huawei Software Technologies Ltd.Co)"
+  },
+  {
+   "count": 1,
+   "value": "Kamatera, Inc."
+  },
+  {
+   "count": 1,
+   "value": "SK Broadband Co Ltd"
+  },
+  {
+   "count": 1,
+   "value": "The Constant Company, LLC"
+  }
+ ],
+ "id": "mini-httpd-port-30005",
+ "parent": "mini-httpd",
+ "group": "legacy-http",
+ "label": {
+  "en": "All versions · port 30005",
+  "ru": "Все версии · порт 30005",
+  "es": "Todas las versiones · puerto 30005",
+  "zh": "所有版本 · 端口 30005"
+ },
+ "source": {
+  "file": "LEGACY-HTTP.md",
+  "anchor": "mini-httpd"
+ },
+ "denominator": null
+}

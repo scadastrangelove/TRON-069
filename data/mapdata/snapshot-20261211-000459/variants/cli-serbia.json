@@ -1,0 +1,80 @@
+{
+ "dork": "\"TR069 client CLI Server\" country:RS",
+ "total": 131,
+ "taken": "2026-12-11T01:06:54+00:00",
+ "run_id": "84555d3c-f04f-42b6-9cd2-9d29c6ee1859",
+ "collection_status": "ok",
+ "requested_facets": "country:250,org:100,asn:100,port:100",
+ "facet_meta": {
+  "country": {
+   "values_returned": 1,
+   "covered": 131,
+   "remainder": 0
+  },
+  "org": {
+   "values_returned": 4,
+   "covered": 131,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 1,
+   "covered": 131,
+   "remainder": 0
+  },
+  "port": {
+   "values_returned": 1,
+   "covered": 131,
+   "remainder": 0
+  }
+ },
+ "countries": [
+  {
+   "count": 131,
+   "value": "RS"
+  }
+ ],
+ "asn": [
+  {
+   "count": 131,
+   "value": "as8400"
+  }
+ ],
+ "ports": [
+  {
+   "count": 131,
+   "value": 1234
+  }
+ ],
+ "orgs": [
+  {
+   "count": 53,
+   "value": "TELEKOM SRBIJA a.d."
+  },
+  {
+   "count": 47,
+   "value": "TELEKOM SRBIJA, ADSL users"
+  },
+  {
+   "count": 27,
+   "value": "Telekom Srbija, ADSL users"
+  },
+  {
+   "count": 4,
+   "value": "TELEKOM SRBIJA"
+  }
+ ],
+ "id": "cli-serbia",
+ "parent": "tr069-client-cli-server-netcore",
+ "group": "fingerprint-followup",
+ "label": {
+  "en": "CLI · Serbia",
+  "ru": "CLI · Сербия",
+  "es": "CLI · Serbia",
+  "zh": "CLI · 塞尔维亚"
+ },
+ "source": {
+  "file": "FINGERPRINTS.md",
+  "anchor": "cli-build-classes"
+ },
+ "denominator": null
+}

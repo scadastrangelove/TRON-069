@@ -1,0 +1,907 @@
+{
+ "dork": "\"avsystem-libcwmp\"",
+ "total": 6709,
+ "taken": "2026-12-11T01:05:32+00:00",
+ "run_id": "84555d3c-f04f-42b6-9cd2-9d29c6ee1859",
+ "collection_status": "ok",
+ "requested_facets": "country:250,org:100,asn:100,port:100",
+ "facet_meta": {
+  "country": {
+   "values_returned": 27,
+   "covered": 6709,
+   "remainder": 0
+  },
+  "org": {
+   "values_returned": 100,
+   "covered": 6698,
+   "remainder": 11
+  },
+  "asn": {
+   "values_returned": 72,
+   "covered": 6709,
+   "remainder": 0
+  },
+  "port": {
+   "values_returned": 15,
+   "covered": 6709,
+   "remainder": 0
+  }
+ },
+ "countries": [
+  {
+   "count": 4623,
+   "value": "CH"
+  },
+  {
+   "count": 946,
+   "value": "DK"
+  },
+  {
+   "count": 772,
+   "value": "SE"
+  },
+  {
+   "count": 137,
+   "value": "PT"
+  },
+  {
+   "count": 78,
+   "value": "IL"
+  },
+  {
+   "count": 64,
+   "value": "QA"
+  },
+  {
+   "count": 16,
+   "value": "DE"
+  },
+  {
+   "count": 15,
+   "value": "US"
+  },
+  {
+   "count": 14,
+   "value": "GB"
+  },
+  {
+   "count": 6,
+   "value": "NO"
+  },
+  {
+   "count": 6,
+   "value": "ZA"
+  },
+  {
+   "count": 5,
+   "value": "NL"
+  },
+  {
+   "count": 4,
+   "value": "AU"
+  },
+  {
+   "count": 4,
+   "value": "CN"
+  },
+  {
+   "count": 4,
+   "value": "IT"
+  },
+  {
+   "count": 3,
+   "value": "ES"
+  },
+  {
+   "count": 2,
+   "value": "LT"
+  },
+  {
+   "count": 1,
+   "value": "AF"
+  },
+  {
+   "count": 1,
+   "value": "AT"
+  },
+  {
+   "count": 1,
+   "value": "BA"
+  },
+  {
+   "count": 1,
+   "value": "CZ"
+  },
+  {
+   "count": 1,
+   "value": "FR"
+  },
+  {
+   "count": 1,
+   "value": "HR"
+  },
+  {
+   "count": 1,
+   "value": "HU"
+  },
+  {
+   "count": 1,
+   "value": "NG"
+  },
+  {
+   "count": 1,
+   "value": "PL"
+  },
+  {
+   "count": 1,
+   "value": "SI"
+  }
+ ],
+ "asn": [
+  {
+   "count": 4620,
+   "value": "as3303"
+  },
+  {
+   "count": 1666,
+   "value": "as44034"
+  },
+  {
+   "count": 121,
+   "value": "as2860"
+  },
+  {
+   "count": 78,
+   "value": "as12400"
+  },
+  {
+   "count": 62,
+   "value": "as8781"
+  },
+  {
+   "count": 18,
+   "value": "as8473"
+  },
+  {
+   "count": 14,
+   "value": "as15457"
+  },
+  {
+   "count": 13,
+   "value": "as3301"
+  },
+  {
+   "count": 12,
+   "value": "as198726"
+  },
+  {
+   "count": 11,
+   "value": "as58273"
+  },
+  {
+   "count": 10,
+   "value": "as1257"
+  },
+  {
+   "count": 7,
+   "value": "as8434"
+  },
+  {
+   "count": 4,
+   "value": "as4812"
+  },
+  {
+   "count": 3,
+   "value": "as29518"
+  },
+  {
+   "count": 3,
+   "value": "as31726"
+  },
+  {
+   "count": 3,
+   "value": "as7922"
+  },
+  {
+   "count": 2,
+   "value": "as11492"
+  },
+  {
+   "count": 2,
+   "value": "as1221"
+  },
+  {
+   "count": 2,
+   "value": "as206557"
+  },
+  {
+   "count": 2,
+   "value": "as211559"
+  },
+  {
+   "count": 2,
+   "value": "as37457"
+  },
+  {
+   "count": 2,
+   "value": "as37611"
+  },
+  {
+   "count": 2,
+   "value": "as44092"
+  },
+  {
+   "count": 2,
+   "value": "as7545"
+  },
+  {
+   "count": 1,
+   "value": "as10796"
+  },
+  {
+   "count": 1,
+   "value": "as1136"
+  },
+  {
+   "count": 1,
+   "value": "as11426"
+  },
+  {
+   "count": 1,
+   "value": "as11427"
+  },
+  {
+   "count": 1,
+   "value": "as11845"
+  },
+  {
+   "count": 1,
+   "value": "as12322"
+  },
+  {
+   "count": 1,
+   "value": "as12334"
+  },
+  {
+   "count": 1,
+   "value": "as12338"
+  },
+  {
+   "count": 1,
+   "value": "as15435"
+  },
+  {
+   "count": 1,
+   "value": "as15600"
+  },
+  {
+   "count": 1,
+   "value": "as16342"
+  },
+  {
+   "count": 1,
+   "value": "as1897"
+  },
+  {
+   "count": 1,
+   "value": "as198282"
+  },
+  {
+   "count": 1,
+   "value": "as199468"
+  },
+  {
+   "count": 1,
+   "value": "as20011"
+  },
+  {
+   "count": 1,
+   "value": "as20115"
+  },
+  {
+   "count": 1,
+   "value": "as201838"
+  },
+  {
+   "count": 1,
+   "value": "as204020"
+  },
+  {
+   "count": 1,
+   "value": "as204672"
+  },
+  {
+   "count": 1,
+   "value": "as2116"
+  },
+  {
+   "count": 1,
+   "value": "as21334"
+  },
+  {
+   "count": 1,
+   "value": "as21508"
+  },
+  {
+   "count": 1,
+   "value": "as23473"
+  },
+  {
+   "count": 1,
+   "value": "as25163"
+  },
+  {
+   "count": 1,
+   "value": "as29286"
+  },
+  {
+   "count": 1,
+   "value": "as3212"
+  },
+  {
+   "count": 1,
+   "value": "as3269"
+  },
+  {
+   "count": 1,
+   "value": "as3292"
+  },
+  {
+   "count": 1,
+   "value": "as3308"
+  },
+  {
+   "count": 1,
+   "value": "as3320"
+  },
+  {
+   "count": 1,
+   "value": "as33491"
+  },
+  {
+   "count": 1,
+   "value": "as33652"
+  },
+  {
+   "count": 1,
+   "value": "as33796"
+  },
+  {
+   "count": 1,
+   "value": "as33915"
+  },
+  {
+   "count": 1,
+   "value": "as34244"
+  },
+  {
+   "count": 1,
+   "value": "as35244"
+  },
+  {
+   "count": 1,
+   "value": "as35518"
+  },
+  {
+   "count": 1,
+   "value": "as39647"
+  },
+  {
+   "count": 1,
+   "value": "as42541"
+  },
+  {
+   "count": 1,
+   "value": "as42560"
+  },
+  {
+   "count": 1,
+   "value": "as42580"
+  },
+  {
+   "count": 1,
+   "value": "as42707"
+  },
+  {
+   "count": 1,
+   "value": "as45178"
+  },
+  {
+   "count": 1,
+   "value": "as51184"
+  },
+  {
+   "count": 1,
+   "value": "as6079"
+  },
+  {
+   "count": 1,
+   "value": "as6871"
+  },
+  {
+   "count": 1,
+   "value": "as7016"
+  },
+  {
+   "count": 1,
+   "value": "as8764"
+  }
+ ],
+ "ports": [
+  {
+   "count": 3432,
+   "value": 1024
+  },
+  {
+   "count": 1692,
+   "value": 8081
+  },
+  {
+   "count": 892,
+   "value": 1025
+  },
+  {
+   "count": 274,
+   "value": 7547
+  },
+  {
+   "count": 192,
+   "value": 1026
+  },
+  {
+   "count": 79,
+   "value": 4567
+  },
+  {
+   "count": 59,
+   "value": 1027
+  },
+  {
+   "count": 47,
+   "value": 8082
+  },
+  {
+   "count": 26,
+   "value": 1028
+  },
+  {
+   "count": 11,
+   "value": 1029
+  },
+  {
+   "count": 1,
+   "value": 3390
+  },
+  {
+   "count": 1,
+   "value": 4440
+  },
+  {
+   "count": 1,
+   "value": 4443
+  },
+  {
+   "count": 1,
+   "value": 9000
+  },
+  {
+   "count": 1,
+   "value": 9092
+  }
+ ],
+ "orgs": [
+  {
+   "count": 2323,
+   "value": "Bluewin is an LIR and ISP in Switzerland."
+  },
+  {
+   "count": 1662,
+   "value": "3 Customer dynamic address pool"
+  },
+  {
+   "count": 1047,
+   "value": "Swisscom (Schweiz) AG is an LIR and ISP in Switzerland."
+  },
+  {
+   "count": 522,
+   "value": "Swisscom (Schweiz) AG is an internet service provider in CH."
+  },
+  {
+   "count": 384,
+   "value": "Swisscom (Schweiz) AG"
+  },
+  {
+   "count": 344,
+   "value": "Swisscom AG is a full service provider in CH"
+  },
+  {
+   "count": 76,
+   "value": "NOS COMUNICACOES S.A."
+  },
+  {
+   "count": 72,
+   "value": "Partner Communications Ltd."
+  },
+  {
+   "count": 40,
+   "value": "NOS COMUNICACOES, S.A."
+  },
+  {
+   "count": 14,
+   "value": "nos madeira comunicacoes s.a"
+  },
+  {
+   "count": 13,
+   "value": "Wemaconnect GmbH"
+  },
+  {
+   "count": 11,
+   "value": "Dynamic private network"
+  },
+  {
+   "count": 11,
+   "value": "QTEL-ADSL-POOL"
+  },
+  {
+   "count": 9,
+   "value": "Ooredoo Q.S.C."
+  },
+  {
+   "count": 9,
+   "value": "Telia Network Services"
+  },
+  {
+   "count": 7,
+   "value": "Comcast Cable Communications, LLC"
+  },
+  {
+   "count": 6,
+   "value": "KTC-BRAS-POOL-6"
+  },
+  {
+   "count": 6,
+   "value": "MOBILE-BROADBAND-POOL"
+  },
+  {
+   "count": 6,
+   "value": "NOS WI-FI POWERED BY FON"
+  },
+  {
+   "count": 6,
+   "value": "Ownit DHCP Customers"
+  },
+  {
+   "count": 5,
+   "value": "WBC-BRAS-POOL-6"
+  },
+  {
+   "count": 4,
+   "value": "ADSLPOOL"
+  },
+  {
+   "count": 4,
+   "value": "APC-BRAS-POOL-6"
+  },
+  {
+   "count": 4,
+   "value": "Albury Globals"
+  },
+  {
+   "count": 4,
+   "value": "Broadband for the Rural North Limited."
+  },
+  {
+   "count": 4,
+   "value": "Cellucar subscribers for GGSN"
+  },
+  {
+   "count": 4,
+   "value": "Dynamic corporate network"
+  },
+  {
+   "count": 4,
+   "value": "In case of improper use, please mail <abuse@tele2.com>"
+  },
+  {
+   "count": 4,
+   "value": "WAC-BRAS-POOL-6"
+  },
+  {
+   "count": 4,
+   "value": "WBC-BRAS-POOL"
+  },
+  {
+   "count": 3,
+   "value": "CHINANET shanghai province network"
+  },
+  {
+   "count": 3,
+   "value": "Charter Communications Inc"
+  },
+  {
+   "count": 3,
+   "value": "Chilworth Globals"
+  },
+  {
+   "count": 3,
+   "value": "Mobile Services"
+  },
+  {
+   "count": 2,
+   "value": "3 Customer static address pool"
+  },
+  {
+   "count": 2,
+   "value": "3 Customer static addresses"
+  },
+  {
+   "count": 2,
+   "value": "AFRIHOST SP (PTY) LTD"
+  },
+  {
+   "count": 2,
+   "value": "Bredband2 Customer"
+  },
+  {
+   "count": 2,
+   "value": "CLASSI-TEC"
+  },
+  {
+   "count": 2,
+   "value": "DHCP for Fibre Customers"
+  },
+  {
+   "count": 2,
+   "value": "HAL Service SpA"
+  },
+  {
+   "count": 2,
+   "value": "RID-0000481696"
+  },
+  {
+   "count": 2,
+   "value": "Telia Company AB"
+  },
+  {
+   "count": 2,
+   "value": "Telstra Limited"
+  },
+  {
+   "count": 2,
+   "value": "noc e-mail: <nnoc@saix.net>, phone: +27-12-680-7569"
+  },
+  {
+   "count": 1,
+   "value": "21st Century Technologies Limited"
+  },
+  {
+   "count": 1,
+   "value": "2Connect Telecommunications Infrastructure & Network Services Ltd."
+  },
+  {
+   "count": 1,
+   "value": "BOLIGNET-AARHUS F.M.B.A."
+  },
+  {
+   "count": 1,
+   "value": "BUSINESS-DSL-POOL-10"
+  },
+  {
+   "count": 1,
+   "value": "BUSINESS-DSL-POOL-11"
+  },
+  {
+   "count": 1,
+   "value": "BUSINESS-DSL-POOL-12"
+  },
+  {
+   "count": 1,
+   "value": "Bahnhof AB"
+  },
+  {
+   "count": 1,
+   "value": "Barsan Global Logistics B.V."
+  },
+  {
+   "count": 1,
+   "value": "Bredband2 AB"
+  },
+  {
+   "count": 1,
+   "value": "Broadband Network Services"
+  },
+  {
+   "count": 1,
+   "value": "CABLE ONE"
+  },
+  {
+   "count": 1,
+   "value": "CABLE ONE, INC."
+  },
+  {
+   "count": 1,
+   "value": "Cable-NET"
+  },
+  {
+   "count": 1,
+   "value": "Charter Communications LLC"
+  },
+  {
+   "count": 1,
+   "value": "Community Fibre Limited"
+  },
+  {
+   "count": 1,
+   "value": "Comviq"
+  },
+  {
+   "count": 1,
+   "value": "DELTA Fiber Nederland B.V."
+  },
+  {
+   "count": 1,
+   "value": "DHCP Customers"
+  },
+  {
+   "count": 1,
+   "value": "Deutsche Telekom AG"
+  },
+  {
+   "count": 1,
+   "value": "Dial-up and ADSL pool"
+  },
+  {
+   "count": 1,
+   "value": "Dimension Data"
+  },
+  {
+   "count": 1,
+   "value": "Eltele"
+  },
+  {
+   "count": 1,
+   "value": "FTTH-POOL-12"
+  },
+  {
+   "count": 1,
+   "value": "FTTH-POOL-13"
+  },
+  {
+   "count": 1,
+   "value": "FTTH-POOL-14"
+  },
+  {
+   "count": 1,
+   "value": "FTTH-POOL-8"
+  },
+  {
+   "count": 1,
+   "value": "FTTH_RKSA_77_222_172"
+  },
+  {
+   "count": 1,
+   "value": "Fenice Telekom Grupa d.o.o."
+  },
+  {
+   "count": 1,
+   "value": "Fiberby ApS"
+  },
+  {
+   "count": 1,
+   "value": "Fonira Telekom GmbH"
+  },
+  {
+   "count": 1,
+   "value": "For all abuse issues, please contact abuse@rcn.com"
+  },
+  {
+   "count": 1,
+   "value": "Free SAS"
+  },
+  {
+   "count": 1,
+   "value": "GGSNET"
+  },
+  {
+   "count": 1,
+   "value": "Global Telecommunication Service Provider"
+  },
+  {
+   "count": 1,
+   "value": "GlobalConnect-AS2116 GLOBALCONNECT"
+  },
+  {
+   "count": 1,
+   "value": "HBREIBAND_ISP_INTERNET_GF"
+  },
+  {
+   "count": 1,
+   "value": "HUAWEI-BRAS-ADSLPOOL"
+  },
+  {
+   "count": 1,
+   "value": "KPN B.V."
+  },
+  {
+   "count": 1,
+   "value": "Norlys Digital A/S"
+  },
+  {
+   "count": 1,
+   "value": "Ownit Broadband"
+  },
+  {
+   "count": 1,
+   "value": "PAVLOV MEDIA INC"
+  },
+  {
+   "count": 1,
+   "value": "QTEL-INFRASTRUCTURE-P7"
+  },
+  {
+   "count": 1,
+   "value": "Shanghai Dazhong International"
+  },
+  {
+   "count": 1,
+   "value": "Solway-Comms-UK GRAIN COMMUNICATIONS LIMITED"
+  },
+  {
+   "count": 1,
+   "value": "Swisscom is an LIR and ISP in Switzerland."
+  },
+  {
+   "count": 1,
+   "value": "TELEMACH SYSTEM"
+  },
+  {
+   "count": 1,
+   "value": "TPG Internet Pty Ltd"
+  },
+  {
+   "count": 1,
+   "value": "Tele2 Lithuania"
+  },
+  {
+   "count": 1,
+   "value": "Tele2 Sverige AB"
+  },
+  {
+   "count": 1,
+   "value": "Telecom Italia S.p.A."
+  },
+  {
+   "count": 1,
+   "value": "Teleservice Bredband Skane AB"
+  },
+  {
+   "count": 1,
+   "value": "Telia Lietuva, AB"
+  },
+  {
+   "count": 1,
+   "value": "Telia Network Services Backbone"
+  },
+  {
+   "count": 1,
+   "value": "Telia Network services"
+  },
+  {
+   "count": 1,
+   "value": "Toya sp. z o.o."
+  }
+ ],
+ "id": "avsystem-total",
+ "parent": "avsystem-libcwmp",
+ "group": "avsystem-versions",
+ "label": {
+  "ru": "Все версии AVSystem",
+  "en": "All AVSystem versions",
+  "es": "Todas las versiones AVSystem",
+  "zh": "AVSystem 全部版本"
+ },
+ "source": {
+  "file": "ACS-HUNT.md"
+ },
+ "denominator": null
+}

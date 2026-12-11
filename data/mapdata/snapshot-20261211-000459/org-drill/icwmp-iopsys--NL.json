@@ -1,0 +1,57 @@
+{
+ "dork": "\"authenticate@cwmp\" country:NL",
+ "total": 7,
+ "taken": "2026-12-11T00:15:41+00:00",
+ "run_id": "84555d3c-f04f-42b6-9cd2-9d29c6ee1859",
+ "collection_status": "ok",
+ "requested_facets": "org:100,asn:100",
+ "facet_meta": {
+  "org": {
+   "values_returned": 4,
+   "covered": 7,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 3,
+   "covered": 7,
+   "remainder": 0
+  }
+ },
+ "countries": [],
+ "asn": [
+  {
+   "count": 5,
+   "value": "as31615"
+  },
+  {
+   "count": 1,
+   "value": "as34612"
+  },
+  {
+   "count": 1,
+   "value": "as59395"
+  }
+ ],
+ "ports": [],
+ "orgs": [
+  {
+   "count": 3,
+   "value": "Pool for internet users"
+  },
+  {
+   "count": 2,
+   "value": "Pool for mobile users"
+  },
+  {
+   "count": 1,
+   "value": "MatrixData PPPoE"
+  },
+  {
+   "count": 1,
+   "value": "Southern Communications Ltd"
+  }
+ ],
+ "line": "icwmp (iopsys)",
+ "line_id": "icwmp-iopsys",
+ "cc": "NL"
+}

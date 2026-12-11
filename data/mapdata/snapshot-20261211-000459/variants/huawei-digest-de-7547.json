@@ -1,0 +1,111 @@
+{
+ "dork": "\"HuaweiHomeGateway\" \"WWW-Authenticate: Digest\" country:DE port:7547",
+ "total": 48525,
+ "taken": "2026-12-11T01:06:25+00:00",
+ "run_id": "84555d3c-f04f-42b6-9cd2-9d29c6ee1859",
+ "collection_status": "ok",
+ "requested_facets": "country:250,org:100,asn:100,port:100",
+ "facet_meta": {
+  "country": {
+   "values_returned": 1,
+   "covered": 48525,
+   "remainder": 0
+  },
+  "org": {
+   "values_returned": 7,
+   "covered": 48525,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 6,
+   "covered": 48525,
+   "remainder": 0
+  },
+  "port": {
+   "values_returned": 1,
+   "covered": 48525,
+   "remainder": 0
+  }
+ },
+ "countries": [
+  {
+   "count": 48525,
+   "value": "DE"
+  }
+ ],
+ "asn": [
+  {
+   "count": 47927,
+   "value": "as3320"
+  },
+  {
+   "count": 582,
+   "value": "as50670"
+  },
+  {
+   "count": 9,
+   "value": "as206355"
+  },
+  {
+   "count": 4,
+   "value": "as25019"
+  },
+  {
+   "count": 2,
+   "value": "as396982"
+  },
+  {
+   "count": 1,
+   "value": "as680"
+  }
+ ],
+ "ports": [
+  {
+   "count": 48525,
+   "value": 7547
+  }
+ ],
+ "orgs": [
+  {
+   "count": 47927,
+   "value": "Deutsche Telekom AG"
+  },
+  {
+   "count": 392,
+   "value": "VTEL HOLDINGS LIMITED/JORDAN CO."
+  },
+  {
+   "count": 190,
+   "value": "Company 64d34520KumHKEDa"
+  },
+  {
+   "count": 9,
+   "value": "Speednet srl"
+  },
+  {
+   "count": 4,
+   "value": "Saudi Telecom Company JSC"
+  },
+  {
+   "count": 2,
+   "value": "Google LLC"
+  },
+  {
+   "count": 1,
+   "value": "Technische Universitaet Dresden"
+  }
+ ],
+ "id": "huawei-digest-de-7547",
+ "parent": "huaweihomegateway",
+ "group": "writeup-followups",
+ "label": {
+  "ru": "Huawei Digest · DE · 7547",
+  "en": "Huawei Digest · DE · 7547",
+  "es": "Huawei Digest · DE · 7547",
+  "zh": "Huawei Digest · DE · 7547"
+ },
+ "source": {
+  "file": "DEANON-HUAWEI-CR.md"
+ },
+ "denominator": null
+}

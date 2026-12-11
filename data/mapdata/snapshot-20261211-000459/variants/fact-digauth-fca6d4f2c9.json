@@ -1,0 +1,95 @@
+{
+ "dork": "port:7547 \"Apache/2.0.40 (Red Hat Linux)\" !\"DigAuth\"",
+ "total": 6,
+ "taken": "2026-12-11T01:06:12+00:00",
+ "run_id": "84555d3c-f04f-42b6-9cd2-9d29c6ee1859",
+ "collection_status": "ok",
+ "requested_facets": "country:250,org:100,asn:100,port:100",
+ "facet_meta": {
+  "country": {
+   "values_returned": 3,
+   "covered": 6,
+   "remainder": 0
+  },
+  "org": {
+   "values_returned": 4,
+   "covered": 6,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 3,
+   "covered": 6,
+   "remainder": 0
+  },
+  "port": {
+   "values_returned": 1,
+   "covered": 6,
+   "remainder": 0
+  }
+ },
+ "countries": [
+  {
+   "count": 4,
+   "value": "TW"
+  },
+  {
+   "count": 1,
+   "value": "BR"
+  },
+  {
+   "count": 1,
+   "value": "CO"
+  }
+ ],
+ "asn": [
+  {
+   "count": 4,
+   "value": "as3462"
+  },
+  {
+   "count": 1,
+   "value": "as14080"
+  },
+  {
+   "count": 1,
+   "value": "as18881"
+  }
+ ],
+ "ports": [
+  {
+   "count": 6,
+   "value": 7547
+  }
+ ],
+ "orgs": [
+  {
+   "count": 3,
+   "value": "Chunghwa Telecom Data Communication Business Group"
+  },
+  {
+   "count": 1,
+   "value": "Data Communication Business Group,"
+  },
+  {
+   "count": 1,
+   "value": "TELEFÔNICA BRASIL S.A"
+  },
+  {
+   "count": 1,
+   "value": "Telmex Colombia S.A."
+  }
+ ],
+ "id": "fact-digauth-fca6d4f2c9",
+ "parent": "digauth",
+ "group": "facts",
+ "label": {
+  "ru": "fake-Apache ребренд (Vivo BR)",
+  "en": "Rebranded fake Apache (Vivo BR)",
+  "es": "Apache falso con otra marca (Vivo BR)",
+  "zh": "改名后的伪 Apache（Vivo BR）"
+ },
+ "source": {
+  "file": "DEANON-TR069CLIENT.md"
+ },
+ "denominator": null
+}

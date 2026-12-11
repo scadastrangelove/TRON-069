@@ -1,0 +1,1031 @@
+{
+ "dork": "\"Apache/2.0.40 (Red Hat Linux)\" \"DigAuth\"",
+ "total": 5988,
+ "taken": "2026-12-11T01:05:07+00:00",
+ "run_id": "84555d3c-f04f-42b6-9cd2-9d29c6ee1859",
+ "collection_status": "ok",
+ "requested_facets": "country:250,org:100,asn:100,port:100",
+ "facet_meta": {
+  "country": {
+   "values_returned": 39,
+   "covered": 5988,
+   "remainder": 0
+  },
+  "org": {
+   "values_returned": 100,
+   "covered": 5833,
+   "remainder": 155
+  },
+  "asn": {
+   "values_returned": 100,
+   "covered": 5986,
+   "remainder": 2
+  },
+  "port": {
+   "values_returned": 6,
+   "covered": 5988,
+   "remainder": 0
+  }
+ },
+ "countries": [
+  {
+   "count": 2219,
+   "value": "VN"
+  },
+  {
+   "count": 1353,
+   "value": "ID"
+  },
+  {
+   "count": 1166,
+   "value": "FR"
+  },
+  {
+   "count": 385,
+   "value": "KH"
+  },
+  {
+   "count": 317,
+   "value": "PH"
+  },
+  {
+   "count": 73,
+   "value": "SE"
+  },
+  {
+   "count": 64,
+   "value": "MZ"
+  },
+  {
+   "count": 64,
+   "value": "UA"
+  },
+  {
+   "count": 49,
+   "value": "TH"
+  },
+  {
+   "count": 38,
+   "value": "BR"
+  },
+  {
+   "count": 38,
+   "value": "KZ"
+  },
+  {
+   "count": 35,
+   "value": "TR"
+  },
+  {
+   "count": 32,
+   "value": "FI"
+  },
+  {
+   "count": 32,
+   "value": "HT"
+  },
+  {
+   "count": 18,
+   "value": "IT"
+  },
+  {
+   "count": 16,
+   "value": "DK"
+  },
+  {
+   "count": 16,
+   "value": "PL"
+  },
+  {
+   "count": 10,
+   "value": "AT"
+  },
+  {
+   "count": 9,
+   "value": "US"
+  },
+  {
+   "count": 7,
+   "value": "CZ"
+  },
+  {
+   "count": 7,
+   "value": "ZA"
+  },
+  {
+   "count": 6,
+   "value": "GB"
+  },
+  {
+   "count": 5,
+   "value": "CO"
+  },
+  {
+   "count": 4,
+   "value": "ES"
+  },
+  {
+   "count": 4,
+   "value": "JP"
+  },
+  {
+   "count": 3,
+   "value": "EC"
+  },
+  {
+   "count": 3,
+   "value": "HU"
+  },
+  {
+   "count": 2,
+   "value": "EE"
+  },
+  {
+   "count": 2,
+   "value": "IR"
+  },
+  {
+   "count": 2,
+   "value": "RU"
+  },
+  {
+   "count": 1,
+   "value": "CN"
+  },
+  {
+   "count": 1,
+   "value": "GR"
+  },
+  {
+   "count": 1,
+   "value": "KR"
+  },
+  {
+   "count": 1,
+   "value": "LT"
+  },
+  {
+   "count": 1,
+   "value": "LV"
+  },
+  {
+   "count": 1,
+   "value": "NO"
+  },
+  {
+   "count": 1,
+   "value": "PT"
+  },
+  {
+   "count": 1,
+   "value": "SK"
+  },
+  {
+   "count": 1,
+   "value": "TW"
+  }
+ ],
+ "asn": [
+  {
+   "count": 2070,
+   "value": "as7552"
+  },
+  {
+   "count": 1153,
+   "value": "as7713"
+  },
+  {
+   "count": 924,
+   "value": "as5410"
+  },
+  {
+   "count": 382,
+   "value": "as38623"
+  },
+  {
+   "count": 282,
+   "value": "as132199"
+  },
+  {
+   "count": 187,
+   "value": "as16347"
+  },
+  {
+   "count": 187,
+   "value": "as63859"
+  },
+  {
+   "count": 136,
+   "value": "as24086"
+  },
+  {
+   "count": 61,
+   "value": "as37342"
+  },
+  {
+   "count": 58,
+   "value": "as15895"
+  },
+  {
+   "count": 34,
+   "value": "as208363"
+  },
+  {
+   "count": 34,
+   "value": "as44034"
+  },
+  {
+   "count": 32,
+   "value": "as57013"
+  },
+  {
+   "count": 31,
+   "value": "as52260"
+  },
+  {
+   "count": 31,
+   "value": "as9299"
+  },
+  {
+   "count": 26,
+   "value": "as16135"
+  },
+  {
+   "count": 23,
+   "value": "as16086"
+  },
+  {
+   "count": 21,
+   "value": "as138524"
+  },
+  {
+   "count": 20,
+   "value": "as3301"
+  },
+  {
+   "count": 20,
+   "value": "as53127"
+  },
+  {
+   "count": 18,
+   "value": "as23693"
+  },
+  {
+   "count": 17,
+   "value": "as8434"
+  },
+  {
+   "count": 15,
+   "value": "as16232"
+  },
+  {
+   "count": 14,
+   "value": "as133481"
+  },
+  {
+   "count": 14,
+   "value": "as45758"
+  },
+  {
+   "count": 13,
+   "value": "as28270"
+  },
+  {
+   "count": 11,
+   "value": "as1257"
+  },
+  {
+   "count": 9,
+   "value": "as12912"
+  },
+  {
+   "count": 7,
+   "value": "as35283"
+  },
+  {
+   "count": 7,
+   "value": "as37611"
+  },
+  {
+   "count": 7,
+   "value": "as9158"
+  },
+  {
+   "count": 6,
+   "value": "as45903"
+  },
+  {
+   "count": 5,
+   "value": "as15897"
+  },
+  {
+   "count": 5,
+   "value": "as1759"
+  },
+  {
+   "count": 5,
+   "value": "as25540"
+  },
+  {
+   "count": 5,
+   "value": "as5617"
+  },
+  {
+   "count": 4,
+   "value": "as20978"
+  },
+  {
+   "count": 4,
+   "value": "as25255"
+  },
+  {
+   "count": 4,
+   "value": "as4775"
+  },
+  {
+   "count": 4,
+   "value": "as51997"
+  },
+  {
+   "count": 4,
+   "value": "as719"
+  },
+  {
+   "count": 4,
+   "value": "as9605"
+  },
+  {
+   "count": 3,
+   "value": "as16019"
+  },
+  {
+   "count": 3,
+   "value": "as21299"
+  },
+  {
+   "count": 3,
+   "value": "as213155"
+  },
+  {
+   "count": 3,
+   "value": "as22368"
+  },
+  {
+   "count": 3,
+   "value": "as25139"
+  },
+  {
+   "count": 3,
+   "value": "as28006"
+  },
+  {
+   "count": 3,
+   "value": "as29013"
+  },
+  {
+   "count": 3,
+   "value": "as3352"
+  },
+  {
+   "count": 3,
+   "value": "as45543"
+  },
+  {
+   "count": 3,
+   "value": "as8368"
+  },
+  {
+   "count": 2,
+   "value": "as13036"
+  },
+  {
+   "count": 2,
+   "value": "as207147"
+  },
+  {
+   "count": 2,
+   "value": "as23673"
+  },
+  {
+   "count": 2,
+   "value": "as30722"
+  },
+  {
+   "count": 2,
+   "value": "as3249"
+  },
+  {
+   "count": 2,
+   "value": "as3308"
+  },
+  {
+   "count": 2,
+   "value": "as35077"
+  },
+  {
+   "count": 2,
+   "value": "as35104"
+  },
+  {
+   "count": 2,
+   "value": "as45899"
+  },
+  {
+   "count": 2,
+   "value": "as51265"
+  },
+  {
+   "count": 2,
+   "value": "as5610"
+  },
+  {
+   "count": 2,
+   "value": "as58224"
+  },
+  {
+   "count": 2,
+   "value": "as8374"
+  },
+  {
+   "count": 2,
+   "value": "as8412"
+  },
+  {
+   "count": 1,
+   "value": "as12958"
+  },
+  {
+   "count": 1,
+   "value": "as138119"
+  },
+  {
+   "count": 1,
+   "value": "as14593"
+  },
+  {
+   "count": 1,
+   "value": "as15962"
+  },
+  {
+   "count": 1,
+   "value": "as198335"
+  },
+  {
+   "count": 1,
+   "value": "as212174"
+  },
+  {
+   "count": 1,
+   "value": "as24158"
+  },
+  {
+   "count": 1,
+   "value": "as24173"
+  },
+  {
+   "count": 1,
+   "value": "as24492"
+  },
+  {
+   "count": 1,
+   "value": "as25159"
+  },
+  {
+   "count": 1,
+   "value": "as25400"
+  },
+  {
+   "count": 1,
+   "value": "as262186"
+  },
+  {
+   "count": 1,
+   "value": "as264659"
+  },
+  {
+   "count": 1,
+   "value": "as269310"
+  },
+  {
+   "count": 1,
+   "value": "as270510"
+  },
+  {
+   "count": 1,
+   "value": "as28210"
+  },
+  {
+   "count": 1,
+   "value": "as2860"
+  },
+  {
+   "count": 1,
+   "value": "as29247"
+  },
+  {
+   "count": 1,
+   "value": "as29443"
+  },
+  {
+   "count": 1,
+   "value": "as35566"
+  },
+  {
+   "count": 1,
+   "value": "as395172"
+  },
+  {
+   "count": 1,
+   "value": "as4134"
+  },
+  {
+   "count": 1,
+   "value": "as44668"
+  },
+  {
+   "count": 1,
+   "value": "as45557"
+  },
+  {
+   "count": 1,
+   "value": "as4766"
+  },
+  {
+   "count": 1,
+   "value": "as49619"
+  },
+  {
+   "count": 1,
+   "value": "as51320"
+  },
+  {
+   "count": 1,
+   "value": "as51580"
+  },
+  {
+   "count": 1,
+   "value": "as60032"
+  },
+  {
+   "count": 1,
+   "value": "as61725"
+  },
+  {
+   "count": 1,
+   "value": "as61917"
+  },
+  {
+   "count": 1,
+   "value": "as6702"
+  },
+  {
+   "count": 1,
+   "value": "as8393"
+  },
+  {
+   "count": 1,
+   "value": "as8447"
+  }
+ ],
+ "ports": [
+  {
+   "count": 3464,
+   "value": 7547
+  },
+  {
+   "count": 1127,
+   "value": 8099
+  },
+  {
+   "count": 627,
+   "value": 51200
+  },
+  {
+   "count": 472,
+   "value": 51005
+  },
+  {
+   "count": 297,
+   "value": 51201
+  },
+  {
+   "count": 1,
+   "value": 8888
+  }
+ ],
+ "orgs": [
+  {
+   "count": 1748,
+   "value": "Viettel Group"
+  },
+  {
+   "count": 913,
+   "value": "PT TELKOM INDONESIA"
+  },
+  {
+   "count": 666,
+   "value": "Pool for Broadband DSL customers"
+  },
+  {
+   "count": 293,
+   "value": "VIETTEL (CAMBODIA) PTE., LTD."
+  },
+  {
+   "count": 174,
+   "value": "PT TELKOM INDONESIA Menara Multimedia Lt.7 Jl. Kebon sirih No.12 JAKARTA"
+  },
+  {
+   "count": 149,
+   "value": "Dai IP cho dich vu ADSL DGN+NAN"
+  },
+  {
+   "count": 140,
+   "value": "Dai IP su dung cho mang khach hang FTTH o HaNoi"
+  },
+  {
+   "count": 126,
+   "value": "Bouygues Telecom Division Mobile"
+  },
+  {
+   "count": 114,
+   "value": "INHERENT ADISTA SAS"
+  },
+  {
+   "count": 108,
+   "value": "PT. Eka Mas Republik"
+  },
+  {
+   "count": 83,
+   "value": "Dai IP cho dich vu ADSL tai HCM"
+  },
+  {
+   "count": 74,
+   "value": "GBB VISAYAS"
+  },
+  {
+   "count": 59,
+   "value": "Admin"
+  },
+  {
+   "count": 52,
+   "value": "Kyivstar GSM"
+  },
+  {
+   "count": 51,
+   "value": "VIETTEL (CAMBODIA) PTE, LTD"
+  },
+  {
+   "count": 42,
+   "value": "GLBB_IP_POOL"
+  },
+  {
+   "count": 41,
+   "value": "Bouygues Telecom SA"
+  },
+  {
+   "count": 40,
+   "value": "GBB-MAKATI-IP-POOL"
+  },
+  {
+   "count": 39,
+   "value": "ADSL HNI"
+  },
+  {
+   "count": 35,
+   "value": "ADVANCED WIRELESS NETWORK COMPANY LIMITED"
+  },
+  {
+   "count": 34,
+   "value": "Telekomunikasi Indonesia (PT)"
+  },
+  {
+   "count": 33,
+   "value": "3 Customer dynamic address pool"
+  },
+  {
+   "count": 32,
+   "value": "Eurasia-Star LLP"
+  },
+  {
+   "count": 31,
+   "value": "GBB MAKATI"
+  },
+  {
+   "count": 31,
+   "value": "Télécommunications de Haití (Teleco)"
+  },
+  {
+   "count": 30,
+   "value": "Dai IP cho dich vu ADSL HNI"
+  },
+  {
+   "count": 29,
+   "value": "GBB-VISMIN-IP-POOL"
+  },
+  {
+   "count": 25,
+   "value": "CellhireFrance Cellhire France SARL"
+  },
+  {
+   "count": 24,
+   "value": "Pool for retail DSL customers"
+  },
+  {
+   "count": 23,
+   "value": "TURKCELL INTERNET"
+  },
+  {
+   "count": 21,
+   "value": "VIETTEL (CAMBODIA) PTE, LTD."
+  },
+  {
+   "count": 20,
+   "value": "Asia Pacific Network Information Center, Pty. Ltd."
+  },
+  {
+   "count": 20,
+   "value": "DNA Oyj"
+  },
+  {
+   "count": 20,
+   "value": "PT Telekomunikasi Indonesia"
+  },
+  {
+   "count": 20,
+   "value": "Telia Network Services"
+  },
+  {
+   "count": 20,
+   "value": "VB Telecom Com. e Serv. de Info Ltda"
+  },
+  {
+   "count": 18,
+   "value": "PT. Telekomunikasi Selular (Telkomsel) Indonesia"
+  },
+  {
+   "count": 17,
+   "value": "Pool for Enterprise customers"
+  },
+  {
+   "count": 17,
+   "value": "VIETTEL (CAMBODIA) PTE., LTD"
+  },
+  {
+   "count": 15,
+   "value": "HOME_DSL"
+  },
+  {
+   "count": 15,
+   "value": "NETWORK ASSIGNED IP ADDRESS"
+  },
+  {
+   "count": 15,
+   "value": "Telecom Italia Mobile"
+  },
+  {
+   "count": 14,
+   "value": "ADISTA SAS"
+  },
+  {
+   "count": 14,
+   "value": "AIS Fibre"
+  },
+  {
+   "count": 14,
+   "value": "Pool for retail FTTH customers"
+  },
+  {
+   "count": 13,
+   "value": "Telenor Sverige AB"
+  },
+  {
+   "count": 12,
+   "value": "GBB SAN JUAN"
+  },
+  {
+   "count": 12,
+   "value": "Philippine Long Distance Telephone Co."
+  },
+  {
+   "count": 10,
+   "value": "AdditionalIP range for 3G service of Viettel in Ha Noi"
+  },
+  {
+   "count": 10,
+   "value": "GBB-SJN-IP-POOL"
+  },
+  {
+   "count": 10,
+   "value": "GBB-VISAYAS-IP-POOL"
+  },
+  {
+   "count": 10,
+   "value": "Karisma Citra Bahari"
+  },
+  {
+   "count": 10,
+   "value": "PT.TELKOM INDONESIA"
+  },
+  {
+   "count": 10,
+   "value": "Pool for Broadband DSL Customers"
+  },
+  {
+   "count": 9,
+   "value": "Cellhire France SARL"
+  },
+  {
+   "count": 9,
+   "value": "Interconnexions France vpn ADISTA"
+  },
+  {
+   "count": 9,
+   "value": "Serveurcom - Network"
+  },
+  {
+   "count": 8,
+   "value": "DSL POOL"
+  },
+  {
+   "count": 8,
+   "value": "Mobile Services"
+  },
+  {
+   "count": 8,
+   "value": "PT Rebdila Borusia"
+  },
+  {
+   "count": 8,
+   "value": "Pool for Cable customers"
+  },
+  {
+   "count": 7,
+   "value": "ALARES INTERNET S/A"
+  },
+  {
+   "count": 7,
+   "value": "NETWORK_VISMIN_DSL_IP_POOL"
+  },
+  {
+   "count": 7,
+   "value": "Networth Telecom SAS"
+  },
+  {
+   "count": 7,
+   "value": "Pool for Broadband FTTH customers"
+  },
+  {
+   "count": 7,
+   "value": "Telenor A/S"
+  },
+  {
+   "count": 7,
+   "value": "xDSL Services of HaNoi"
+  },
+  {
+   "count": 6,
+   "value": "AFRIHOST SP (PTY) LTD - AFRIHOST SP (PTY) LTD"
+  },
+  {
+   "count": 6,
+   "value": "Alares Cabo Servicos de Telecomunicacoes S.A."
+  },
+  {
+   "count": 6,
+   "value": "CMC Telecom Infrastructure Company"
+  },
+  {
+   "count": 6,
+   "value": "CV. Demen"
+  },
+  {
+   "count": 6,
+   "value": "PT. Bakrie Telecom Tbk"
+  },
+  {
+   "count": 6,
+   "value": "Pool for Hotspot access"
+  },
+  {
+   "count": 5,
+   "value": "BRAS user pool"
+  },
+  {
+   "count": 5,
+   "value": "GENERIC CUSTOMER AND INFRASTRUCTURE NETWORK"
+  },
+  {
+   "count": 5,
+   "value": "Orange Mobile"
+  },
+  {
+   "count": 5,
+   "value": "PT Rohim Khoirul Cipta Sentosa"
+  },
+  {
+   "count": 5,
+   "value": "Telia Finland Oyj"
+  },
+  {
+   "count": 4,
+   "value": "Bouygues Telecom Fixe and Mobile Division"
+  },
+  {
+   "count": 4,
+   "value": "Elisa Oyj"
+  },
+  {
+   "count": 4,
+   "value": "FTTx DAMS SARL ISP"
+  },
+  {
+   "count": 4,
+   "value": "Hutchison Drei Austria GmbH"
+  },
+  {
+   "count": 4,
+   "value": "LLP Asket"
+  },
+  {
+   "count": 4,
+   "value": "NTT DOCOMO,INC."
+  },
+  {
+   "count": 4,
+   "value": "PT Mora Telematika Indonesia TBK"
+  },
+  {
+   "count": 4,
+   "value": "UNYC SAS"
+  },
+  {
+   "count": 4,
+   "value": "xDSL Serveurcom ISP"
+  },
+  {
+   "count": 3,
+   "value": "\"Kyivstar\" PJSC"
+  },
+  {
+   "count": 3,
+   "value": "Ankara GPRS (2G-3G)"
+  },
+  {
+   "count": 3,
+   "value": "Artic Solutions SARL"
+  },
+  {
+   "count": 3,
+   "value": "CORPORACION NACIONAL DE TELECOMUNICACIONES - CNT EP"
+  },
+  {
+   "count": 3,
+   "value": "CV. SEPTUA MAJUPE"
+  },
+  {
+   "count": 3,
+   "value": "Dstny BE N.V."
+  },
+  {
+   "count": 3,
+   "value": "Golden Telecom LLC"
+  },
+  {
+   "count": 3,
+   "value": "Kar-Tel LLC"
+  },
+  {
+   "count": 3,
+   "value": "NETWORK ASSIGNED DSL (SSG-REDBACK CEBU) Ip pool"
+  },
+  {
+   "count": 3,
+   "value": "Network Serveurcom ISP"
+  },
+  {
+   "count": 3,
+   "value": "PT. DEARMA PINDO"
+  },
+  {
+   "count": 3,
+   "value": "SaiGon Tourist Cable Television"
+  },
+  {
+   "count": 3,
+   "value": "TVCABO - Comunicacoes Multimedia, Lda"
+  }
+ ],
+ "id": "tr069-openagent-a",
+ "parent": "tr069-client",
+ "group": "tr069-family",
+ "label": {
+  "ru": "Openagent: подсемейство A",
+  "en": "Openagent: subfamily A",
+  "es": "Openagent: subfamilia A",
+  "zh": "Openagent：子族 A"
+ },
+ "source": {
+  "file": "DEANON-TR069CLIENT.md"
+ },
+ "denominator": null
+}

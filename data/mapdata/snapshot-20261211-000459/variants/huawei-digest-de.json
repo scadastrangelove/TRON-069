@@ -1,0 +1,155 @@
+{
+ "dork": "\"HuaweiHomeGateway\" \"WWW-Authenticate: Digest\" country:DE",
+ "total": 48543,
+ "taken": "2026-12-11T01:05:30+00:00",
+ "run_id": "84555d3c-f04f-42b6-9cd2-9d29c6ee1859",
+ "collection_status": "ok",
+ "requested_facets": "country:250,org:100,asn:100,port:100",
+ "facet_meta": {
+  "country": {
+   "values_returned": 1,
+   "covered": 48543,
+   "remainder": 0
+  },
+  "org": {
+   "values_returned": 9,
+   "covered": 48543,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 7,
+   "covered": 48543,
+   "remainder": 0
+  },
+  "port": {
+   "values_returned": 9,
+   "covered": 48543,
+   "remainder": 0
+  }
+ },
+ "countries": [
+  {
+   "count": 48543,
+   "value": "DE"
+  }
+ ],
+ "asn": [
+  {
+   "count": 47933,
+   "value": "as3320"
+  },
+  {
+   "count": 582,
+   "value": "as50670"
+  },
+  {
+   "count": 10,
+   "value": "as396982"
+  },
+  {
+   "count": 9,
+   "value": "as206355"
+  },
+  {
+   "count": 4,
+   "value": "as14061"
+  },
+  {
+   "count": 4,
+   "value": "as25019"
+  },
+  {
+   "count": 1,
+   "value": "as680"
+  }
+ ],
+ "ports": [
+  {
+   "count": 48530,
+   "value": 7547
+  },
+  {
+   "count": 3,
+   "value": 80
+  },
+  {
+   "count": 2,
+   "value": 1024
+  },
+  {
+   "count": 2,
+   "value": 1025
+  },
+  {
+   "count": 2,
+   "value": 37215
+  },
+  {
+   "count": 1,
+   "value": 443
+  },
+  {
+   "count": 1,
+   "value": 7548
+  },
+  {
+   "count": 1,
+   "value": 30008
+  },
+  {
+   "count": 1,
+   "value": 51005
+  }
+ ],
+ "orgs": [
+  {
+   "count": 47932,
+   "value": "Deutsche Telekom AG"
+  },
+  {
+   "count": 392,
+   "value": "VTEL HOLDINGS LIMITED/JORDAN CO."
+  },
+  {
+   "count": 190,
+   "value": "Company 64d34520KumHKEDa"
+  },
+  {
+   "count": 10,
+   "value": "Google LLC"
+  },
+  {
+   "count": 9,
+   "value": "Speednet srl"
+  },
+  {
+   "count": 4,
+   "value": "DigitalOcean, LLC"
+  },
+  {
+   "count": 4,
+   "value": "Saudi Telecom Company JSC"
+  },
+  {
+   "count": 1,
+   "value": "Technische Universitaet Dresden"
+  },
+  {
+   "count": 1,
+   "value": "Telekom Deutschland GmbH"
+  }
+ ],
+ "id": "huawei-digest-de",
+ "parent": "huaweihomegateway",
+ "group": "huawei-auth",
+ "label": {
+  "ru": "Ответы Digest · DE",
+  "en": "Digest responses · DE",
+  "es": "Respuestas Digest · DE",
+  "zh": "Digest 响应 · DE"
+ },
+ "source": {
+  "file": "DEANON-HUAWEI-CR.md"
+ },
+ "denominator": null
+}

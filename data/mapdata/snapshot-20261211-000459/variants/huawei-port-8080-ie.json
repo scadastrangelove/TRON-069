@@ -1,0 +1,179 @@
+{
+ "dork": "\"HuaweiHomeGateway\" port:8080 country:IE",
+ "total": 12323,
+ "taken": "2026-12-11T01:05:17+00:00",
+ "run_id": "84555d3c-f04f-42b6-9cd2-9d29c6ee1859",
+ "collection_status": "ok",
+ "requested_facets": "country:250,org:100,asn:100,port:100",
+ "facet_meta": {
+  "country": {
+   "values_returned": 1,
+   "covered": 12323,
+   "remainder": 0
+  },
+  "org": {
+   "values_returned": 24,
+   "covered": 12323,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 6,
+   "covered": 12323,
+   "remainder": 0
+  },
+  "port": {
+   "values_returned": 1,
+   "covered": 12323,
+   "remainder": 0
+  }
+ },
+ "countries": [
+  {
+   "count": 12323,
+   "value": "IE"
+  }
+ ],
+ "asn": [
+  {
+   "count": 6254,
+   "value": "as2110"
+  },
+  {
+   "count": 6053,
+   "value": "as5466"
+  },
+  {
+   "count": 10,
+   "value": "as15502"
+  },
+  {
+   "count": 4,
+   "value": "as5607"
+  },
+  {
+   "count": 1,
+   "value": "as207044"
+  },
+  {
+   "count": 1,
+   "value": "as25441"
+  }
+ ],
+ "ports": [
+  {
+   "count": 12323,
+   "value": 8080
+  }
+ ],
+ "orgs": [
+  {
+   "count": 4233,
+   "value": "Enet Communications LIMITED"
+  },
+  {
+   "count": 3155,
+   "value": "Eircom"
+  },
+  {
+   "count": 1773,
+   "value": "Eircom Limited"
+  },
+  {
+   "count": 1094,
+   "value": "eircom Ltd"
+  },
+  {
+   "count": 786,
+   "value": "Enet Communications DSL DYNAMIC IP"
+  },
+  {
+   "count": 414,
+   "value": "Enet Communications WLB Broadband Customers"
+  },
+  {
+   "count": 239,
+   "value": "Enet Communications Whitelabel BB"
+  },
+  {
+   "count": 172,
+   "value": "Enet Communications WL Broadband Customers"
+  },
+  {
+   "count": 110,
+   "value": "Ireland On-Line Broadband Customers"
+  },
+  {
+   "count": 86,
+   "value": "Enet Communications Broadband Customers"
+  },
+  {
+   "count": 72,
+   "value": "Enet Communications BB Customer IP'S"
+  },
+  {
+   "count": 49,
+   "value": "Enet Communications Business Broadband Customers"
+  },
+  {
+   "count": 44,
+   "value": "CityWest RoI LAN Infrastructure"
+  },
+  {
+   "count": 25,
+   "value": "Enet CommunicationsBroadband Customers"
+  },
+  {
+   "count": 22,
+   "value": "IP Network Infrastructure (Fixed Broadband Address Pools)"
+  },
+  {
+   "count": 21,
+   "value": "Enet Communications DSL Loopbacks"
+  },
+  {
+   "count": 9,
+   "value": "PURE Telecom - Whitelabel DSL - Assigned Statics"
+  },
+  {
+   "count": 6,
+   "value": "Vodafone Ireland Limited"
+  },
+  {
+   "count": 4,
+   "value": "Sky UK Limited"
+  },
+  {
+   "count": 3,
+   "value": "Hackwatch News"
+  },
+  {
+   "count": 3,
+   "value": "Vodafone ISP"
+  },
+  {
+   "count": 1,
+   "value": "Imagine Communications Group Limited"
+  },
+  {
+   "count": 1,
+   "value": "Mobile Broadband ISP"
+  },
+  {
+   "count": 1,
+   "value": "Permanet Business Customers"
+  }
+ ],
+ "id": "huawei-port-8080-ie",
+ "parent": "huaweihomegateway",
+ "group": "huawei-ports",
+ "label": {
+  "ru": "CR-порт 8080 · IE",
+  "en": "CR port 8080 · IE",
+  "es": "Puerto CR 8080 · IE",
+  "zh": "CR 端口 8080 · IE"
+ },
+ "source": {
+  "file": "DEANON-HUAWEI-CR.md"
+ },
+ "denominator": null
+}

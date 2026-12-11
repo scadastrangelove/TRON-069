@@ -1,0 +1,53 @@
+{
+ "dork": "port:7547 \"algorithm=\\\"MD5\\\",qop=\\\"auth\\\"\" \"nonce=\\\"17\" country:CN",
+ "total": 6,
+ "taken": "2026-12-11T00:58:28+00:00",
+ "run_id": "84555d3c-f04f-42b6-9cd2-9d29c6ee1859",
+ "collection_status": "ok",
+ "requested_facets": "org:100,asn:100",
+ "facet_meta": {
+  "org": {
+   "values_returned": 3,
+   "covered": 6,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 3,
+   "covered": 6,
+   "remainder": 0
+  }
+ },
+ "countries": [],
+ "asn": [
+  {
+   "count": 4,
+   "value": "as4837"
+  },
+  {
+   "count": 1,
+   "value": "as4808"
+  },
+  {
+   "count": 1,
+   "value": "as9808"
+  }
+ ],
+ "ports": [],
+ "orgs": [
+  {
+   "count": 4,
+   "value": "China Unicom Shandong province network"
+  },
+  {
+   "count": 1,
+   "value": "China Mobile Communications Group Co., Ltd"
+  },
+  {
+   "count": 1,
+   "value": "China Unicom Beijing province network"
+  }
+ ],
+ "line": "decimal-nonce class",
+ "line_id": "decimal-nonce-class",
+ "cc": "CN"
+}

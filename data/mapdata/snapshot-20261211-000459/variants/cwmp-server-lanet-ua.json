@@ -1,0 +1,91 @@
+{
+ "dork": "\"Server: cwmp server\" country:UA org:\"Lanet\"",
+ "total": 11929,
+ "taken": "2026-12-11T01:06:39+00:00",
+ "run_id": "84555d3c-f04f-42b6-9cd2-9d29c6ee1859",
+ "collection_status": "ok",
+ "requested_facets": "country:250,org:100,asn:100,port:100",
+ "facet_meta": {
+  "country": {
+   "values_returned": 1,
+   "covered": 11929,
+   "remainder": 0
+  },
+  "org": {
+   "values_returned": 1,
+   "covered": 11929,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 7,
+   "covered": 11929,
+   "remainder": 0
+  },
+  "port": {
+   "values_returned": 1,
+   "covered": 11929,
+   "remainder": 0
+  }
+ },
+ "countries": [
+  {
+   "count": 11929,
+   "value": "UA"
+  }
+ ],
+ "asn": [
+  {
+   "count": 5201,
+   "value": "as39608"
+  },
+  {
+   "count": 2844,
+   "value": "as202103"
+  },
+  {
+   "count": 2725,
+   "value": "as49332"
+  },
+  {
+   "count": 614,
+   "value": "as41911"
+  },
+  {
+   "count": 346,
+   "value": "as205673"
+  },
+  {
+   "count": 116,
+   "value": "as51180"
+  },
+  {
+   "count": 83,
+   "value": "as43120"
+  }
+ ],
+ "ports": [
+  {
+   "count": 11929,
+   "value": 7547
+  }
+ ],
+ "orgs": [
+  {
+   "count": 11929,
+   "value": "Lanet Network Ltd"
+  }
+ ],
+ "id": "cwmp-server-lanet-ua",
+ "parent": "cwmp-server",
+ "group": "writeup-followups",
+ "label": {
+  "ru": "cwmp server · Lanet UA; вендор не установлен",
+  "en": "cwmp server · Lanet UA; vendor unknown",
+  "es": "cwmp server · Lanet UA; fabricante desconocido",
+  "zh": "cwmp server · Lanet UA；厂商未确定"
+ },
+ "source": {
+  "file": "ACS-HUNT.md"
+ },
+ "denominator": null
+}
