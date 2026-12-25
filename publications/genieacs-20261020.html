@@ -74,4 +74,11 @@ administrative API and its management authority.</p>
 The <a href="https://github.com/genieacs/genieacs/compare/v1.2.16...v1.2"><code>v1.2</code> branch was three commits ahead of that tag</a>.
 Its tip was <code>e773297</code>, committed on 14 September, before the October and November
 changes on <code>master</code>. <a href="https://github.com/genieacs/genieacs/pull/423">PR #423</a> remained open.</p>
+<h3>Upstream status on 25 December 2026</h3>
+<ul>
+<li><strong>Stable release.</strong> v1.2.16 was still the latest release, and the <code>v1.2</code> branch had not changed since 14 September. The fixes in the table above had not reached a stable release.</li>
+<li><strong>PR #423.</strong> The maintainer <a href="https://github.com/genieacs/genieacs/pull/423">said on 23 October</a> that the project would take the query-operator commit and handle or decline the other changes separately. That commit is <a href="https://github.com/genieacs/genieacs/commit/94a2643">on <code>master</code></a> with its original authorship. The pull request was still open.</li>
+<li><strong>NBI.</strong> Version 1.2.16 listens on all interfaces by default. Operators can set <code>GENIEACS_NBI_INTERFACE=127.0.0.1</code> and restrict access to port 7557. The loopback default is on <code>master</code>.</li>
+<li><strong>Community fix.</strong> <a href="https://github.com/genieacs/genieacs/pull/427">PR #427</a>, opened on 10 December, reports that an invalid task stops an NBI worker in 1.2.16 and on <code>master</code>. It was open and awaiting review.</li>
+</ul>
 <footer><a href="https://github.com/scadastrangelove/TRON-069/blob/main/PUBLIC-DISCLOSURES.md#genieacs-20261020">Source on GitHub</a></footer></main></body></html>

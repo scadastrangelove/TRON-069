@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>icwmp — release branches still lack the October fixes, 26 December 2026 | TRON-069</title><link rel="canonical" href="https://scadastrangelove.github.io/TRON-069/publications/icwmp-releases-20261226.html">
+<meta name="description" content="On 25 December we compared the seven fix commits with the public IOPSYS repositories. All seven are on devel. We found none of them, or an equivalent patch, on release-7.6."><link rel="stylesheet" href="reader.css"></head>
+<body><header><nav><a href="../index.html">TRON-069</a><a href="news-en.html">News</a><a href="index.html">Public disclosures</a></nav></header>
+<main><h1>icwmp — release branches still lack the October fixes, 26 December 2026</h1><p>On 25 December we compared the seven <a href="iopsys-icwmp-20261020.html">fix commits</a> with
+the public IOPSYS repositories. All seven are on <code>devel</code>. We found none of them,
+or an equivalent patch, on <code>release-7.6</code>.</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Public branch</th>
+<th>icwmp revision in the package feed</th>
+<th>October fixes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://dev.iopsys.eu/feed/iopsys/-/blob/release-7.6/icwmp/Makefile"><code>release-7.6</code></a></td>
+<td><code>b3754bf</code>, 18 November 2026</td>
+<td>Absent</td>
+</tr>
+<tr>
+<td><a href="https://dev.iopsys.eu/feed/iopsys/-/blob/release-7.6.3/icwmp/Makefile"><code>release-7.6.3</code></a></td>
+<td><code>2139d91</code></td>
+<td>Absent</td>
+</tr>
+<tr>
+<td><a href="https://dev.iopsys.eu/feed/iopsys/-/blob/devel/icwmp/Makefile"><code>devel</code></a></td>
+<td><code>5ff39dd</code>, 24 December 2026</td>
+<td>Present</td>
+</tr>
+</tbody>
+</table></div>
+<p>The feed directories for these branches contain no separate icwmp patches. The
+<a href="https://dev.iopsys.eu/bbf/icwmp/-/commits/no_log_passwords_7.6"><code>no_log_passwords_7.6</code></a>
+branch, updated on 9 December, prepares the password-logging fix for the 7.6
+line. Work on <code>devel</code> continued through 24 December with further bounds, memory
+and temporary-file fixes.</p>
+<p>This was a source comparison. We did not test a device or a vendor build.
+A supplier may carry patches outside these repositories. If your firmware is
+based on 7.6, ask the supplier which of the seven commits it includes.</p>
+<footer><a href="https://github.com/scadastrangelove/TRON-069/blob/main/PUBLIC-DISCLOSURES.md#icwmp-releases-20261226">Source on GitHub</a></footer></main></body></html>

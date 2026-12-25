@@ -43,6 +43,17 @@ can turn its configuration authority into a route to device execution.
 This supplies a concrete downstream mechanism for the Bad CPE model; the
 initial CPE → ACS compromise is a separate prerequisite.
 
+Third-party disclosures from November and December 2026 add three device-side examples:
+
+- **Impersonated ACS over radio.** In the Tozed Kangwei ZLT X300, an attacker with a rogue LTE base station can pose as the carrier's ACS and inject commands into the TR-069 client. CISA lists no fix. [CVE-2026-147761](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08).
+- **Hostile ACS.** Oversized Download or Upload credentials overflow a stack buffer in the Cudy TR3000 client. Version 2.5.42 fixes it. [CVE-2026-75488](https://www.cudy.com/pages/security-advisory/cudy-sa-26-11-88-d-2-ea).
+- **Connection Request over UDP.** VulDB records a stack overflow in the STUN Connection Request handler of the D-Link DIR-882. [CVE-2026-156833](https://vuldb.com/cve/CVE-2026-156833).
+
+These reports concern individual devices. Only the ZLT X300 report describes
+command execution, which could turn a CPE hostile without its real ACS. The other
+two describe memory corruption. None demonstrates the next step, from the device
+to the ACS, so the scenario tracker is unchanged.
+
 ## What the atlas measures
 
 The map counts dated matches for public fingerprints. The CPE–ACS graph adds

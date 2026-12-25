@@ -1,10 +1,11 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>EasyCwmp 1.8.6 security advisory | TRON-069</title><link rel="canonical" href="https://scadastrangelove.github.io/TRON-069/publications/easycwmp-advisory.html">
-<meta name="description" content="Published 22 November 2026 by Sergey Gordeychik, SCADA StrangeLove. We will publish the technical details on 1 December 2026."><link rel="stylesheet" href="reader.css"></head>
+<meta name="description" content="Published 22 November 2026 by Sergey Gordeychik, SCADA StrangeLove. Technical details were added on 26 December 2026. No fixed version is available: on 25 December, the latest upstream commit was still the reviewed one."><link rel="stylesheet" href="reader.css"></head>
 <body><header><nav><a href="../index.html">TRON-069</a><a href="news-en.html">News</a><a href="index.html">Public disclosures</a></nav></header>
 <main><h1>EasyCwmp 1.8.6 security advisory</h1><p>Published 22 November 2026 by Sergey Gordeychik, SCADA StrangeLove.
-We will publish the technical details on <strong>1 December 2026</strong>.</p>
+<a href="easycwmp-advisory.html#technical-details">Technical details</a> were added on 26 December 2026. No fixed version is
+available: on 25 December, the latest upstream commit was still the reviewed one.</p>
 <p>The research covered EasyCwmp 1.8.6 at upstream revision
 <a href="https://github.com/pivasoftware/easycwmp/tree/6094b8676bf59e25277958a8291d8fc673251311"><code>6094b86</code></a>.
 Integrators should review their firmware's actual build, configuration and patches.</p>
@@ -63,12 +64,144 @@ as well as compromise of the real ACS.</p>
 </tr>
 </tbody>
 </table></div>
+<a id="technical-details"></a>
+<h2>Technical details</h2>
+<p>Added 26 December 2026. File and line references point to revision <code>6094b86</code>.</p>
+<p>Verification levels:</p>
+<ul>
+<li><strong>Reproduced.</strong> We built that revision as an OpenWrt 23.05.5 (x86_64) package, changing only its build system. We ran it in isolation against a scripted ACS on loopback.</li>
+<li><strong>ASan.</strong> We ran the function under AddressSanitizer in a test harness.</li>
+<li><strong>Code.</strong> We reviewed the source without running this path.</li>
+</ul>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Finding</th>
+<th>Attacker position</th>
+<th>Verification</th>
+<th>CVSS 3.1</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>#1 · Command execution through SetParameterValues (CWE-78)</td>
+<td>ACS, or on-path through #6</td>
+<td>Reproduced</td>
+<td>8.1 <code>AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H</code></td>
+</tr>
+<tr>
+<td>#2 · Connection Request accepted without credentials (CWE-287)</td>
+<td>Network access to TCP 7547</td>
+<td>Reproduced</td>
+<td>5.3 <code>AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N</code></td>
+</tr>
+<tr>
+<td>#3 · ACS credentials sent with Basic on request (CWE-522)</td>
+<td>On-path</td>
+<td>Reproduced</td>
+<td>5.9 <code>AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N</code></td>
+</tr>
+<tr>
+<td>#4 · Privilege escalation through temporary files (CWE-377)</td>
+<td>Local unprivileged process</td>
+<td>Reproduced</td>
+<td>7.8 <code>AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H</code></td>
+</tr>
+<tr>
+<td>#5 · Out-of-bounds read in the Base64 decoder (CWE-125)</td>
+<td>Network, Basic mode only</td>
+<td>ASan</td>
+<td>3.7 <code>AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N</code></td>
+</tr>
+<tr>
+<td>#6 · ACS certificate unverified by default (CWE-295)</td>
+<td>On-path</td>
+<td>Code</td>
+<td>7.4 <code>AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N</code></td>
+</tr>
+<tr>
+<td>#7 · Downloads applied without an integrity check (CWE-494)</td>
+<td>ACS or on-path</td>
+<td>Code</td>
+<td>8.1 <code>AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H</code></td>
+</tr>
+<tr>
+<td>#8 · Unquoted transfer arguments (CWE-88)</td>
+<td>ACS or on-path</td>
+<td>Code</td>
+<td>4.8 <code>AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:N</code></td>
+</tr>
+</tbody>
+</table></div>
+<h3>#1 · Command execution through SetParameterValues</h3>
+<p>The script writes each ACS-supplied value inside double quotes to a command
+file (<a href="https://github.com/pivasoftware/easycwmp/blob/6094b8676bf59e25277958a8291d8fc673251311/ext/openwrt/scripts/functions/common/common#L687"><code>common:687</code></a>). It later passes every line to <code>eval</code> as root
+(<a href="https://github.com/pivasoftware/easycwmp/blob/6094b8676bf59e25277958a8291d8fc673251311/ext/openwrt/scripts/easycwmp.sh#L422-L424"><code>easycwmp.sh:422-424</code></a>). The shell expands command substitution inside double quotes,
+so a value containing it runs as a command. In a complete Inform and
+SetParameterValues session, a harmless marker command ran as root. An ordinary
+control value was applied normally.</p>
+<h3>#2 · Connection Request authentication</h3>
+<p>The listener binds to all interfaces (<a href="https://github.com/pivasoftware/easycwmp/blob/6094b8676bf59e25277958a8291d8fc673251311/src/http.c#L208"><code>http.c:208</code></a>). It treats a request
+as authenticated when the local username or password is missing
+(<a href="https://github.com/pivasoftware/easycwmp/blob/6094b8676bf59e25277958a8291d8fc673251311/src/http.c#L261-L263"><code>http.c:261-263</code></a>). In our test, an unauthenticated request received 401
+with credentials set and 200 after we removed them. The shipped configuration
+contains fixed example credentials (<a href="https://github.com/pivasoftware/easycwmp/blob/6094b8676bf59e25277958a8291d8fc673251311/ext/openwrt/config/easycwmp#L9-L10"><code>easycwmp:9-10</code></a>). An accepted request makes the
+device open a session to its configured ACS.</p>
+<h3>#3 and #6 · ACS identity and credentials</h3>
+<p>The client verifies certificates only when <code>ssl_verify</code> contains the exact
+string <code>enabled</code> (<a href="https://github.com/pivasoftware/easycwmp/blob/6094b8676bf59e25277958a8291d8fc673251311/src/config.c#L228-L232"><code>config.c:228-232</code></a>). Otherwise it turns off peer
+verification (<a href="https://github.com/pivasoftware/easycwmp/blob/6094b8676bf59e25277958a8291d8fc673251311/src/http.c#L77-L78"><code>http.c:77-78</code></a>). The shipped configuration omits this
+option and uses an <code>http://</code> ACS URL. The client offers both Basic and Digest
+(<a href="https://github.com/pivasoftware/easycwmp/blob/6094b8676bf59e25277958a8291d8fc673251311/src/http.c#L65"><code>http.c:65</code></a>). When our test ACS requested Basic only, the device resent
+its Inform with the ACS username and password in that header.</p>
+<h3>#4 · Temporary files</h3>
+<p>The script uses two fixed paths in <code>/tmp</code> (<a href="https://github.com/pivasoftware/easycwmp/blob/6094b8676bf59e25277958a8291d8fc673251311/ext/openwrt/scripts/easycwmp.sh#L27-L28"><code>easycwmp.sh:27-28</code></a>). It runs one file as
+root (<a href="https://github.com/pivasoftware/easycwmp/blob/6094b8676bf59e25277958a8291d8fc673251311/ext/openwrt/scripts/easycwmp.sh#L477-L479"><code>easycwmp.sh:477-479</code></a>) and evaluates the other line by line. It checks neither
+ownership nor prior existence. A file planted by the <code>nobody</code> user was executed
+by the root process. This finding matters where untrusted code runs locally.</p>
+<h3>#5 · Base64 decoder</h3>
+<p>The lookup table has 255 entries (<a href="https://github.com/pivasoftware/easycwmp/blob/6094b8676bf59e25277958a8291d8fc673251311/src/base64.c#L18"><code>base64.c:18</code></a>) and is indexed by an
+unsigned byte (<a href="https://github.com/pivasoftware/easycwmp/blob/6094b8676bf59e25277958a8291d8fc673251311/src/base64.c#L45"><code>base64.c:45</code></a>). Input byte 0xFF reads one byte past the
+table. Before authentication, this code is reached when the Connection Request
+listener uses Basic. Digest is the default.</p>
+<h3>#7 and #8 · File transfers</h3>
+<p>The script downloads the supplied URL with <code>wget</code>
+(<a href="https://github.com/pivasoftware/easycwmp/blob/6094b8676bf59e25277958a8291d8fc673251311/ext/openwrt/scripts/easycwmp.sh#L293"><code>easycwmp.sh:293</code></a>). Depending on the file type, it passes the result to <code>sysupgrade</code>
+or <code>uci import</code> (<a href="https://github.com/pivasoftware/easycwmp/blob/6094b8676bf59e25277958a8291d8fc673251311/ext/openwrt/scripts/easycwmp.sh#L358-L383"><code>easycwmp.sh:358-383</code></a>). No signature or hash is checked. Upload
+credentials and the destination are expanded unquoted into a <code>curl</code> command
+(<a href="https://github.com/pivasoftware/easycwmp/blob/6094b8676bf59e25277958a8291d8fc673251311/ext/openwrt/scripts/easycwmp.sh#L317"><code>easycwmp.sh:317</code></a>), so spaces add arguments. The credentials are also visible in the
+process list.</p>
+<h3>#9 and #10 · Reliability</h3>
+<p>During startup the agent queries network interface status over ubus. If that
+service does not answer, the call blocks and the Connection Request listener
+(<a href="https://github.com/pivasoftware/easycwmp/blob/6094b8676bf59e25277958a8291d8fc673251311/src/easycwmp.c#L330"><code>easycwmp.c:330</code></a>) never starts. The command pipe is read without
+preserving backslashes (<a href="https://github.com/pivasoftware/easycwmp/blob/6094b8676bf59e25277958a8291d8fc673251311/ext/openwrt/scripts/easycwmp.sh#L532"><code>easycwmp.sh:532</code></a>), so values containing a double quote or a
+backslash fail to apply.</p>
+<h2>Changes for integrators</h2>
+<ul>
+<li>Use an <code>https://</code> ACS URL, set <code>ssl_verify</code> to <code>enabled</code> and ship a CA bundle. Set <code>CURLOPT_SSL_VERIFYHOST</code> to 2 explicitly and restrict <code>CURLOPT_HTTPAUTH</code> to Digest.</li>
+<li>Set unique Connection Request credentials on each device. Restrict TCP 7547 to the ACS address range.</li>
+<li>Pass parameter values as arguments and remove <code>eval</code>. Read the command pipe with <code>read -r</code>.</li>
+<li>Create temporary files with <code>mktemp</code> in a directory writable only by root.</li>
+<li>Quote every expansion in the transfer functions. Verify a signature before applying an image or configuration.</li>
+<li>Extend the Base64 lookup table to 256 entries.</li>
+<li>Plan a move to a maintained TR-069 client. The latest upstream commit is from December 2019.</li>
+</ul>
+<h2>Independent report</h2>
+<p>On 14 November 2026, ojaneri published
+<a href="https://github.com/pivasoftware/easycwmp/issues/56">issue #56</a> in the upstream
+repository. It independently describes the SetParameterValues command injection
+(#1) and the lack of destination checks on Download and Upload URLs. The second
+topic is outside our report. The author requested CVE IDs from MITRE. On
+25 December the issue listed no assigned identifiers.</p>
 <h2>Coordination</h2>
 <ul>
 <li><strong>8 October 2026.</strong> The reporter sent the findings to Piva Software and proposed a 45-day coordination window. The general contact mailbox returned SMTP 550 (mailbox unavailable).</li>
 <li><strong>10 October.</strong> The reporter forwarded the report to the vendor's sales contact.</li>
 <li><strong>21 October.</strong> CERT/CC declined to assign CVEs or coordinate the case (VU#937703).</li>
+<li><strong>14 November.</strong> An <a href="https://github.com/pivasoftware/easycwmp/issues/56">independent report</a> of the command injection appeared in the upstream issue tracker.</li>
 <li><strong>22 November.</strong> The reporter published this advisory and sent the maintainer a final notice giving <strong>1 December 2026</strong> as the publication date for the technical details. As of 22 November, the reporter had received no vendor response or confirmation of a fix.</li>
+<li><strong>26 December.</strong> The reporter added the technical details, later than the date announced in November.</li>
 </ul>
 <p>This is an independent project advisory. The reviewed source revision is the
 scope of the report. Operators can use the checks above to assess their own

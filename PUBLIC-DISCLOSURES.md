@@ -4,6 +4,29 @@ This page links published reports relevant to TRON-069. The
 [Rust-in-Peace disclosure tracker](https://github.com/scadastrangelove/rust-in-peace/blob/main/DISCLOSURES-PUBLIC.md)
 tracks the wider research programme, including reports that remain private.
 
+<a id="icwmp-releases-20261226"></a>
+## icwmp — release branches still lack the October fixes, 26 December 2026
+
+On 25 December we compared the seven [fix commits](#iopsys-icwmp-20261020) with
+the public IOPSYS repositories. All seven are on `devel`. We found none of them,
+or an equivalent patch, on `release-7.6`.
+
+| Public branch | icwmp revision in the package feed | October fixes |
+| --- | --- | --- |
+| [`release-7.6`](https://dev.iopsys.eu/feed/iopsys/-/blob/release-7.6/icwmp/Makefile) | `b3754bf`, 18 November 2026 | Absent |
+| [`release-7.6.3`](https://dev.iopsys.eu/feed/iopsys/-/blob/release-7.6.3/icwmp/Makefile) | `2139d91` | Absent |
+| [`devel`](https://dev.iopsys.eu/feed/iopsys/-/blob/devel/icwmp/Makefile) | `5ff39dd`, 24 December 2026 | Present |
+
+The feed directories for these branches contain no separate icwmp patches. The
+[`no_log_passwords_7.6`](https://dev.iopsys.eu/bbf/icwmp/-/commits/no_log_passwords_7.6)
+branch, updated on 9 December, prepares the password-logging fix for the 7.6
+line. Work on `devel` continued through 24 December with further bounds, memory
+and temporary-file fixes.
+
+This was a source comparison. We did not test a device or a vendor build.
+A supplier may carry patches outside these repositories. If your firmware is
+based on 7.6, ask the supplier which of the seven commits it includes.
+
 <a id="ghidra-research-tools-20261211"></a>
 ## Ghidra — looking after the tools we use
 
@@ -85,6 +108,8 @@ The [EasyCwmp advisory](EASY-CWMP-ADVISORY.md) documents ACS peer authentication
 Connection Request authentication with unset credentials, local temporary-file
 handling and management-input processing. It includes the tested revision,
 operator checks, the limits of the decoder finding and the disclosure timeline.
+[Technical details](EASY-CWMP-ADVISORY.md#technical-details) and a reference to an
+independent public report were added on 26 December 2026.
 
 <a id="icwmp-20261122"></a>
 ## icwmp — operator update, 22 November 2026
@@ -161,6 +186,13 @@ The latest stable release was [v1.2.16, published 29 March](https://github.com/g
 The [`v1.2` branch was three commits ahead of that tag](https://github.com/genieacs/genieacs/compare/v1.2.16...v1.2).
 Its tip was `e773297`, committed on 14 September, before the October and November
 changes on `master`. [PR #423](https://github.com/genieacs/genieacs/pull/423) remained open.
+
+### Upstream status on 25 December 2026
+
+- **Stable release.** v1.2.16 was still the latest release, and the `v1.2` branch had not changed since 14 September. The fixes in the table above had not reached a stable release.
+- **PR #423.** The maintainer [said on 23 October](https://github.com/genieacs/genieacs/pull/423) that the project would take the query-operator commit and handle or decline the other changes separately. That commit is [on `master`](https://github.com/genieacs/genieacs/commit/94a2643) with its original authorship. The pull request was still open.
+- **NBI.** Version 1.2.16 listens on all interfaces by default. Operators can set `GENIEACS_NBI_INTERFACE=127.0.0.1` and restrict access to port 7557. The loopback default is on `master`.
+- **Community fix.** [PR #427](https://github.com/genieacs/genieacs/pull/427), opened on 10 December, reports that an invalid task stops an NBI worker in 1.2.16 and on `master`. It was open and awaiting review.
 
 <a id="iopsys-icwmp-20261020"></a>
 ## icwmp (iopsys) — fixes confirmed 15 October 2026

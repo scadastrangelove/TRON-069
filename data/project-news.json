@@ -1,5 +1,182 @@
 [
   {
+    "id": "easycwmp-technical-details-20261226",
+    "date": "2026-12-26",
+    "kind": "disclosure",
+    "title": {
+      "en": "EasyCwmp 1.8.6: technical details and an independent report",
+      "ru": "EasyCwmp 1.8.6. Технические подробности и независимый отчёт",
+      "es": "EasyCwmp 1.8.6: detalles técnicos y un informe independiente",
+      "zh": "EasyCwmp 1.8.6：技术细节与一份独立报告"
+    },
+    "body": {
+      "en": "The advisory now gives the affected source lines, how each finding was verified, CVSS scores and changes for integrators. We publish it later than the 1 December date we announced.\n\nOn 14 November ojaneri independently described the same SetParameterValues command injection in the upstream issue tracker and requested CVE IDs. The latest upstream commit is from December 2019, and no fixed version is available.",
+      "ru": "В бюллетене теперь указаны строки кода, способ проверки каждой находки, оценки CVSS и изменения для интеграторов. Публикуем позже объявленной даты 1 декабря.\n\n14 ноября в трекере проекта появился независимый отчёт ojaneri о той же инъекции команд через SetParameterValues. Номера CVE запрошены. Последний коммит в проекте сделан в декабре 2019 года, исправленной версии нет.",
+      "es": "El aviso incluye ahora las líneas de código afectadas, cómo se verificó cada hallazgo, las puntuaciones CVSS y los cambios para integradores. Lo publicamos después del 1 de diciembre, la fecha que habíamos anunciado.\n\nEl 14 de noviembre, ojaneri describió de forma independiente la misma inyección de comandos mediante SetParameterValues en el repositorio original y solicitó identificadores CVE. El último cambio del proyecto es de diciembre de 2019 y no hay una versión corregida.",
+      "zh": "公告现已列出相关源代码行、各项发现的验证方式、CVSS 评分以及供集成商参考的修改建议。发布时间晚于我们此前宣布的 12 月 1 日。\n\n11 月 14 日，ojaneri 在上游问题跟踪系统中独立描述了同一个 SetParameterValues 命令注入问题，并申请了 CVE 编号。上游最近一次提交是在 2019 年 12 月，目前没有修复版本。"
+    },
+    "evidence": [
+      {
+        "file": "EASY-CWMP-ADVISORY.md",
+        "anchor": "technical-details"
+      }
+    ],
+    "links": [
+      {
+        "label": "pivasoftware/easycwmp · issue #56",
+        "url": "https://github.com/pivasoftware/easycwmp/issues/56"
+      }
+    ],
+    "related": {
+      "lines": [
+        "easycwmp-vanilla"
+      ]
+    }
+  },
+  {
+    "id": "icwmp-release-branches-20261226",
+    "date": "2026-12-26",
+    "kind": "disclosure",
+    "title": {
+      "en": "icwmp: the October fixes have not reached the 7.6 release branches",
+      "ru": "icwmp. Октябрьские исправления ещё не попали в релизные ветки 7.6",
+      "es": "icwmp: las correcciones de octubre aún no están en las ramas 7.6",
+      "zh": "icwmp：十月的修复尚未进入 7.6 发布分支"
+    },
+    "body": {
+      "en": "We compared the seven fix commits with the public IOPSYS repositories on 25 December. All seven are on devel. The icwmp revisions used by release-7.6 and release-7.6.3 do not contain them.\n\nA supplier may carry patches elsewhere. If your firmware is based on 7.6, ask which of the seven commits it includes.",
+      "ru": "25 декабря мы сверили семь коммитов с исправлениями с публичными репозиториями IOPSYS. Все семь есть в devel. В ревизиях icwmp, которые используют release-7.6 и release-7.6.3, их нет.\n\nПоставщик может хранить патчи в другом месте. Если ваша прошивка основана на 7.6, уточните у него, какие из семи коммитов в неё вошли.",
+      "es": "El 25 de diciembre comparamos los siete cambios con los repositorios públicos de IOPSYS. Los siete están en devel. Las revisiones de icwmp que usan release-7.6 y release-7.6.3 no los contienen.\n\nUn proveedor puede mantener parches en otro lugar. Si su firmware se basa en 7.6, pregúntele cuáles de los siete cambios incluye.",
+      "zh": "12 月 25 日，我们将七个修复提交与 IOPSYS 的公开仓库进行了比对。七个提交均在 devel 分支，而 release-7.6 和 release-7.6.3 所用的 icwmp 版本均未包含。\n\n供应商可能在其他位置维护补丁。如果您的固件基于 7.6，请向供应商确认其中包含哪些提交。"
+    },
+    "evidence": [
+      {
+        "file": "PUBLIC-DISCLOSURES.md",
+        "anchor": "icwmp-releases-20261226"
+      }
+    ],
+    "related": {
+      "lines": [
+        "icwmp-iopsys"
+      ]
+    }
+  },
+  {
+    "id": "dlink-dir-882-stun-cr",
+    "date": "2026-12-22",
+    "kind": "fleet",
+    "title": {
+      "en": "D-Link DIR-882: overflow in the STUN Connection Request handler",
+      "ru": "D-Link DIR-882. Переполнение в обработчике Connection Request через STUN",
+      "es": "D-Link DIR-882: desbordamiento en el gestor STUN de Connection Request",
+      "zh": "D-Link DIR-882：STUN 连接请求处理程序存在溢出"
+    },
+    "body": {
+      "en": "VulDB published CVE-2026-156833, a stack overflow in the TR-069 client of DIR-882 firmware 4.0.1. The record says the flaw is remotely reachable and that an exploit is public. It cites no D-Link advisory or fixed version.",
+      "ru": "VulDB опубликовала CVE-2026-156833: переполнение стека в клиенте TR-069 прошивки DIR-882 4.0.1. По данным записи, уязвимость доступна удалённо, а эксплойт опубликован. Бюллетень D-Link и исправленная версия в ней не указаны.",
+      "es": "VulDB publicó CVE-2026-156833, un desbordamiento de pila en el cliente TR-069 del firmware 4.0.1 del DIR-882. Según el registro, el fallo es accesible de forma remota y existe un exploit público. No cita ningún aviso de D-Link ni una versión corregida.",
+      "zh": "VulDB 发布了 CVE-2026-156833：DIR-882 固件 4.0.1 的 TR-069 客户端存在栈溢出。该记录称此漏洞可远程触发，且利用代码已公开。记录中未列出 D-Link 公告或修复版本。"
+    },
+    "links": [
+      {
+        "label": "VulDB · CVE-2026-156833",
+        "url": "https://vuldb.com/cve/CVE-2026-156833"
+      },
+      {
+        "label": "CVE record",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-156833"
+      }
+    ]
+  },
+  {
+    "id": "tozed-zlt-x300-rogue-acs",
+    "date": "2026-12-17",
+    "kind": "fleet",
+    "title": {
+      "en": "ZLT X300: a rogue base station can pose as the ACS",
+      "ru": "ZLT X300. Поддельная базовая станция может выдать себя за ACS",
+      "es": "ZLT X300: una estación base falsa puede hacerse pasar por el ACS",
+      "zh": "ZLT X300：伪基站可冒充 ACS"
+    },
+    "body": {
+      "en": "CISA published CVE-2026-147761 for the Tozed Kangwei ZLT X300 and X300A 5G routers, firmware up to V7.0.0.0. An attacker with a rogue LTE base station can impersonate the carrier’s ACS and inject commands into the TR-069 client. CISA lists no fix and says the vendor did not respond.\n\nThis is the ACS → CPE leg of the Bad CPE model: the device accepts commands from whoever convincingly plays its management server.",
+      "ru": "CISA опубликовала CVE-2026-147761 для 5G-роутеров Tozed Kangwei ZLT X300 и X300A с прошивкой до V7.0.0.0 включительно. Атакующий с поддельной базовой станцией LTE может выдать себя за ACS оператора и внедрить команды в клиент TR-069. Исправления в бюллетене нет, производитель на запрос CISA не ответил.\n\nВ модели Bad CPE это участок ACS → CPE: устройство выполняет команды того, кто убедительно играет роль его сервера управления.",
+      "es": "CISA publicó CVE-2026-147761 para los routers 5G Tozed Kangwei ZLT X300 y X300A con firmware hasta V7.0.0.0. Un atacante con una estación base LTE falsa puede suplantar al ACS del operador e inyectar comandos en el cliente TR-069. CISA no indica ninguna corrección y señala que el fabricante no respondió.\n\nEs el tramo ACS → CPE del modelo Bad CPE: el dispositivo acepta órdenes de quien represente de forma convincente a su servidor de gestión.",
+      "zh": "CISA 发布了 CVE-2026-147761，涉及通则康威 ZLT X300 和 X300A 5G 路由器，固件版本不高于 V7.0.0.0。攻击者可利用伪 LTE 基站冒充运营商的 ACS，并向 TR-069 客户端注入命令。CISA 未列出修复方案，并表示厂商未作回应。\n\n这对应 Bad CPE 模型中的 ACS → CPE 环节：只要对方能冒充管理服务器，设备就会接受其命令。"
+    },
+    "evidence": [
+      {
+        "file": "ACS-LANDSCAPE.md",
+        "anchor": "management-to-device"
+      }
+    ],
+    "links": [
+      {
+        "label": "CISA · ICSA-26-351-08",
+        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08"
+      }
+    ]
+  },
+  {
+    "id": "gsoap-2-8-148-update",
+    "date": "2026-12-10",
+    "kind": "fleet",
+    "title": {
+      "en": "gSOAP 2.8.148: Genivia recommends updating, CVE details to follow",
+      "ru": "gSOAP 2.8.148. Genivia советует обновиться, CVE опубликуют позже",
+      "es": "gSOAP 2.8.148: Genivia recomienda actualizar y publicará los CVE más adelante",
+      "zh": "gSOAP 2.8.148：Genivia 建议更新，CVE 稍后公布"
+    },
+    "body": {
+      "en": "Genivia’s advisory page says critical bugs were found and names 2.8.148 as the version that fixes them. It plans to publish CVE details in 60 days. Version 2.8.149 followed on 22 December.\n\nGenivia also says it patched the older releases offered for download. Two copies with the same version number may therefore contain different code. Compare archive hashes as well as version strings.",
+      "ru": "На странице бюллетеней Genivia сказано, что найдены критические ошибки и что их исправляет версия 2.8.148. Сведения о CVE компания обещает опубликовать через 60 дней. 22 декабря вышла версия 2.8.149.\n\nКроме того, Genivia сообщает, что исправила и старые выпуски, доступные для скачивания. Поэтому код в двух архивах с одним номером версии может различаться. Сверяйте не только версию, но и хеш архива.",
+      "es": "La página de avisos de Genivia indica que se encontraron errores críticos y que la versión 2.8.148 los corrige. Prevé publicar los CVE en 60 días. La versión 2.8.149 salió el 22 de diciembre.\n\nGenivia también afirma haber corregido las versiones antiguas que ofrece para descarga. Por eso, dos copias con el mismo número de versión pueden contener código distinto. Compare el hash del archivo además de la versión.",
+      "zh": "Genivia 的公告页面称发现了严重缺陷，并指出 2.8.148 版本已修复这些问题，相关 CVE 将在 60 天后公布。2.8.149 版本随后于 12 月 22 日发布。\n\nGenivia 还表示，已为可供下载的旧版本打上补丁。因此，版本号相同的两份代码可能并不一致。除版本号外，还应核对压缩包哈希。"
+    },
+    "links": [
+      {
+        "label": "Genivia · advisories",
+        "url": "https://www.genivia.com/advisory.html"
+      },
+      {
+        "label": "Genivia · changelog",
+        "url": "https://www.genivia.com/changelog.html"
+      }
+    ],
+    "related": {
+      "lines": [
+        "gsoap-park"
+      ]
+    }
+  },
+  {
+    "id": "cudy-tr3000-cwmp-overflow",
+    "date": "2026-11-16",
+    "kind": "fleet",
+    "title": {
+      "en": "Cudy TR3000: a malicious ACS can crash the CWMP client",
+      "ru": "Cudy TR3000. Вредоносный ACS может обрушить клиент CWMP",
+      "es": "Cudy TR3000: un ACS malicioso puede bloquear el cliente CWMP",
+      "zh": "Cudy TR3000：恶意 ACS 可致 CWMP 客户端崩溃"
+    },
+    "body": {
+      "en": "Cudy fixed CVE-2026-75488 in TR3000 1.0 firmware 2.5.42. Oversized credentials in a Download or Upload request overflow a stack buffer and crash the CWMP process. The attacker must control the ACS.",
+      "ru": "Cudy исправила CVE-2026-75488 в прошивке 2.5.42 для TR3000 1.0. Слишком длинные учётные данные в запросе Download или Upload переполняют буфер в стеке и приводят к падению процесса CWMP. Для атаки нужен контроль над ACS.",
+      "es": "Cudy corrigió CVE-2026-75488 en el firmware 2.5.42 del TR3000 1.0. Unas credenciales demasiado largas en una petición Download o Upload desbordan un búfer de pila y bloquean el proceso CWMP. El atacante debe controlar el ACS.",
+      "zh": "Cudy 在 TR3000 1.0 固件 2.5.42 中修复了 CVE-2026-75488。Download 或 Upload 请求中过长的凭据会造成栈缓冲区溢出，使 CWMP 进程崩溃。攻击者需控制 ACS。"
+    },
+    "links": [
+      {
+        "label": "Cudy · security advisory",
+        "url": "https://www.cudy.com/pages/security-advisory/cudy-sa-26-11-88-d-2-ea"
+      },
+      {
+        "label": "CVE record",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-75488"
+      }
+    ]
+  },
+  {
     "id": "ghidra-research-tools-20261211",
     "date": "2026-12-11",
     "kind": "disclosure",
@@ -95,10 +272,10 @@
       "zh": "EasyCwmp 1.8.6 如何验证 ACS 身份"
     },
     "body": {
-      "en": "The project advisory documents ACS identity checks, Connection Request authentication and local privilege boundaries. It gives operators checks for their own firmware.\n\nOn 22 November we sent the maintainer a final notice. We had received no response or confirmation of a fix. We will publish the technical details on 1 December 2026.",
-      "ru": "В бюллетене разобраны проверка подлинности ACS, авторизация входящих Connection Request и локальное повышение привилегий. Для операторов приведены проверки на собственной прошивке.\n\n22 ноября мы отправили разработчику заключительное уведомление. К этой дате ответ и подтверждение исправлений не поступили. Технические подробности опубликуем 1 декабря 2026 года.",
-      "es": "El aviso describe la verificación del ACS, la autenticación de Connection Request y los privilegios locales. Incluye comprobaciones para el firmware de cada operador.\n\nEl 22 de noviembre enviamos el aviso final al mantenedor. Hasta esa fecha no habíamos recibido respuesta ni confirmación de una corrección. Publicaremos los detalles técnicos el 1 de diciembre de 2026.",
-      "zh": "公告说明 ACS 身份验证、连接请求认证及本地权限问题，并列出供运营商检查自身固件的步骤。\n\n11 月 22 日，我们向维护者发出了最后通知。截至当天，我们尚未收到答复或修复确认。我们将于2026年12月1日公布技术细节。"
+      "en": "The project advisory documents ACS identity checks, Connection Request authentication and local privilege boundaries. It gives operators checks for their own firmware.\n\nOn 22 November we sent the maintainer a final notice. We had received no response or confirmation of a fix. The technical details were added on 26 December 2026.",
+      "ru": "В бюллетене разобраны проверка подлинности ACS, авторизация входящих Connection Request и локальное повышение привилегий. Для операторов приведены проверки на собственной прошивке.\n\n22 ноября мы отправили разработчику заключительное уведомление. К этой дате ответ и подтверждение исправлений не поступили. Технические подробности добавлены 26 декабря 2026 года.",
+      "es": "El aviso describe la verificación del ACS, la autenticación de Connection Request y los privilegios locales. Incluye comprobaciones para el firmware de cada operador.\n\nEl 22 de noviembre enviamos el aviso final al mantenedor. Hasta esa fecha no habíamos recibido respuesta ni confirmación de una corrección. Los detalles técnicos se añadieron el 26 de diciembre de 2026.",
+      "zh": "公告说明 ACS 身份验证、连接请求认证及本地权限问题，并列出供运营商检查自身固件的步骤。\n\n11 月 22 日，我们向维护者发出了最后通知。截至当天，我们尚未收到答复或修复确认。技术细节已于 2026 年 12 月 26 日补充。"
     },
     "evidence": [
       {
