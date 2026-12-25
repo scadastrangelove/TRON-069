@@ -1135,5 +1135,167 @@
     "ru": "Этот запрос — срез tr069 http server. У родительской линии есть опорная прошивка TP-Link и происхождение кода от Works Systems openagent; сам срез не устанавливает модель устройства.",
     "es": "Esta consulta es un subconjunto de tr069 http server. La línea principal tiene un firmware de referencia TP-Link y linaje Works Systems openagent; el subconjunto no identifica por sí solo un modelo de hardware.",
     "zh": "该查询是 tr069 http server 的子集。父级线路有 TP-Link 固件证据及 Works Systems openagent 代码谱系；该子集本身不能确认硬件型号。"
+  },
+  "CWMP-Agent and TR069Agent are two responses from one source file. The two queries describe one code family, so their counts must not be added.": {
+    "en": "CWMP-Agent and TR069Agent are two responses from one source file. The two queries describe one code family, so their counts must not be added.",
+    "ru": "CWMP-Agent и TR069Agent — два ответа из одного исходного файла. Оба запроса описывают одно семейство кода, поэтому складывать их результаты нельзя.",
+    "es": "CWMP-Agent y TR069Agent son dos respuestas de un mismo archivo fuente. Ambas consultas describen una sola familia de código, por lo que sus recuentos no deben sumarse.",
+    "zh": "CWMP-Agent 与 TR069Agent 是同一源文件中的两种响应。两个查询描述的是同一代码家族，计数不能相加。"
+  },
+  "netcwmp-derived agent; device OEM unknown": {
+    "en": "netcwmp-derived agent; device OEM unknown",
+    "ru": "Агент на основе netcwmp; производитель устройств неизвестен",
+    "es": "Agente derivado de netcwmp; OEM del dispositivo desconocido",
+    "zh": "基于 netcwmp 的代理；设备 OEM 未知"
+  },
+  "The realm cwmpd, the Server value TR069Agent and one of the two observed parameter orders match the public netcwmp source. Deployed responses add commas, so these devices run modified builds.": {
+    "en": "The realm cwmpd, the Server value TR069Agent and one of the two observed parameter orders match the public netcwmp source. Deployed responses add commas, so these devices run modified builds.",
+    "ru": "Realm cwmpd, значение Server TR069Agent и один из двух наблюдаемых порядков параметров совпадают с открытым исходником netcwmp. В ответах устройств добавлены запятые, значит, на них работают изменённые сборки.",
+    "es": "El realm cwmpd, el valor TR069Agent de Server y uno de los dos órdenes de parámetros observados coinciden con el código público de netcwmp. Las respuestas desplegadas añaden comas, así que los dispositivos usan compilaciones modificadas.",
+    "zh": "realm cwmpd、Server 值 TR069Agent 以及观测到的两种参数顺序之一与 netcwmp 公开源码一致。实际响应多了逗号，说明设备运行的是修改后的版本。"
+  },
+  "The earlier Intel UGW label had no public evidence and has been withdrawn.": {
+    "en": "The earlier Intel UGW label had no public evidence and has been withdrawn.",
+    "ru": "Прежняя подпись Intel UGW не имела публичного подтверждения и снята.",
+    "es": "La etiqueta anterior, Intel UGW, no tenía respaldo público y se ha retirado.",
+    "zh": "此前的 Intel UGW 标注缺乏公开证据，现已撤回。"
+  },
+  "netcwmp (open source); device OEM unknown": {
+    "en": "netcwmp (open source); device OEM unknown",
+    "ru": "netcwmp (открытый код); производитель устройств неизвестен",
+    "es": "netcwmp (código abierto); OEM del dispositivo desconocido",
+    "zh": "netcwmp（开源）；设备 OEM 未知"
+  },
+  "The status line and headers of the HTTP 400 response, including Server: CWMP-Agent, are identical to the template in the public netcwmp source. This explains the same bytes in unrelated operator networks.": {
+    "en": "The status line and headers of the HTTP 400 response, including Server: CWMP-Agent, are identical to the template in the public netcwmp source. This explains the same bytes in unrelated operator networks.",
+    "ru": "Строка состояния и заголовки ответа HTTP 400, включая Server: CWMP-Agent, полностью совпадают с шаблоном в открытом исходнике netcwmp. Это объясняет одинаковые байты в сетях несвязанных операторов.",
+    "es": "La línea de estado y las cabeceras de la respuesta HTTP 400, incluida Server: CWMP-Agent, son idénticas a la plantilla del código público de netcwmp. Esto explica los mismos bytes en redes de operadores sin relación entre sí.",
+    "zh": "HTTP 400 响应的状态行和响应头（包括 Server: CWMP-Agent）与 netcwmp 公开源码中的模板完全一致，这解释了互不相关的运营商网络为何返回相同字节。"
+  },
+  "Same netcwmp code family": {
+    "en": "Same netcwmp code family",
+    "ru": "Одно семейство кода netcwmp",
+    "es": "Misma familia de código netcwmp",
+    "zh": "同属 netcwmp 代码家族"
+  },
+  "Two inspected Sercomm clients, RV6699 v4-RT and RV6688v2-MTS, build this response: HTTP/1.0, Content-type, Date, Connection: close and a challenge without spaces. The realm is configured separately.": {
+    "en": "Two inspected Sercomm clients, RV6699 v4-RT and RV6688v2-MTS, build this response: HTTP/1.0, Content-type, Date, Connection: close and a challenge without spaces. The realm is configured separately.",
+    "ru": "Такой ответ собирают два изученных клиента Sercomm, RV6699 v4-RT и RV6688v2-MTS: HTTP/1.0, Content-type, Date, Connection: close и параметры Digest без пробелов. Realm задаётся отдельно, в конфигурации.",
+    "es": "Dos clientes Sercomm examinados, RV6699 v4-RT y RV6688v2-MTS, generan esta respuesta: HTTP/1.0, Content-type, Date, Connection: close y un desafío sin espacios. El realm se configura por separado.",
+    "zh": "两个受检的 Sercomm 客户端（RV6699 v4-RT 与 RV6688v2-MTS）会生成此响应：HTTP/1.0、Content-type、Date、Connection: close，以及不含空格的 Digest 参数。realm 由配置单独设定。"
+  },
+  "The response layout matches the inspected Sercomm clients. This links the software; the maker of the TIM devices is not established.": {
+    "en": "The response layout matches the inspected Sercomm clients. This links the software; the maker of the TIM devices is not established.",
+    "ru": "Шаблон ответа совпадает с изученными клиентами Sercomm. Это связь на уровне программного кода; производитель устройств TIM не установлен.",
+    "es": "El formato de respuesta coincide con los clientes Sercomm examinados. Esto vincula el software; el fabricante de los dispositivos de TIM no está establecido.",
+    "zh": "响应格式与受检的 Sercomm 客户端一致。这只说明软件上的关联，TIM 设备的制造商尚未确定。"
+  },
+  "Arris (explicit realm)": {
+    "en": "Arris (explicit realm)",
+    "ru": "Arris (явный realm)",
+    "es": "Arris (realm explícito)",
+    "zh": "Arris（realm 明示）"
+  },
+  "The response layout matches the inspected Sercomm clients. The realm names Arris; the maker of the hardware needs separate evidence.": {
+    "en": "The response layout matches the inspected Sercomm clients. The realm names Arris; the maker of the hardware needs separate evidence.",
+    "ru": "Шаблон ответа совпадает с изученными клиентами Sercomm. В realm указан Arris, но производителя устройства нужно подтверждать отдельно.",
+    "es": "El formato de respuesta coincide con los clientes Sercomm examinados. El realm menciona Arris; el fabricante del hardware requiere pruebas independientes.",
+    "zh": "响应格式与受检的 Sercomm 客户端一致。realm 中写明 Arris，但硬件制造商仍需独立证据。"
+  },
+  "Sercomm response layout; device OEM unresolved": {
+    "en": "Sercomm response layout; device OEM unresolved",
+    "ru": "Шаблон ответа Sercomm; производитель устройств не установлен",
+    "es": "Formato de respuesta Sercomm; OEM sin determinar",
+    "zh": "Sercomm 响应格式；设备 OEM 未确定"
+  },
+  "Eleven responses in a 300-record sample from 8 October 2026 share this layout: eight name Sercomm, two use the realm Authentication in the UAE and one names Arris. The layout matches two inspected Sercomm clients.": {
+    "en": "Eleven responses in a 300-record sample from 8 October 2026 share this layout: eight name Sercomm, two use the realm Authentication in the UAE and one names Arris. The layout matches two inspected Sercomm clients.",
+    "ru": "В выборке из 300 записей от 8 октября 2026 года этот шаблон имеют одиннадцать ответов: в восьми указан Sercomm, в двух из ОАЭ — realm Authentication, в одном — Arris. Шаблон совпадает с двумя изученными клиентами Sercomm.",
+    "es": "En una muestra de 300 registros del 8 de octubre de 2026, once respuestas comparten este formato: ocho mencionan Sercomm, dos de EAU usan el realm Authentication y una menciona Arris. El formato coincide con dos clientes Sercomm examinados.",
+    "zh": "在 2026 年 10 月 8 日的 300 条记录样本中，有 11 条响应采用此格式：8 条标明 Sercomm，2 条来自阿联酋、realm 为 Authentication，1 条标明 Arris。该格式与两个受检的 Sercomm 客户端一致。"
+  },
+  "Same Sercomm response layout": {
+    "en": "Same Sercomm response layout",
+    "ru": "Один шаблон ответа Sercomm",
+    "es": "Mismo formato de respuesta Sercomm",
+    "zh": "相同的 Sercomm 响应格式"
+  },
+  "Vendor unresolved; candidates Sercomm, Technicolor, ADB": {
+    "en": "Vendor unresolved; candidates Sercomm, Technicolor, ADB",
+    "ru": "Производитель не установлен; кандидаты Sercomm, Technicolor, ADB",
+    "es": "Fabricante sin determinar; candidatos Sercomm, Technicolor y ADB",
+    "zh": "厂商未确定；候选为 Sercomm、Technicolor、ADB"
+  },
+  "The response follows the layout of the inspected Sercomm RV6699 client, including the keep-alive header and the trailing Content-length. The HTTP version differs, so the link remains a hypothesis.": {
+    "en": "The response follows the layout of the inspected Sercomm RV6699 client, including the keep-alive header and the trailing Content-length. The HTTP version differs, so the link remains a hypothesis.",
+    "ru": "Ответ повторяет шаблон изученного клиента Sercomm RV6699, включая заголовок keep-alive и Content-length в конце. Версия HTTP отличается, поэтому связь остаётся гипотезой.",
+    "es": "La respuesta sigue el formato del cliente Sercomm RV6699 examinado, incluidas la cabecera keep-alive y Content-length al final. La versión HTTP es distinta, por lo que la relación sigue siendo una hipótesis.",
+    "zh": "该响应沿用受检 Sercomm RV6699 客户端的格式，包括 keep-alive 响应头和末尾的 Content-length。但 HTTP 版本不同，因此两者的关联仍是假设。"
+  },
+  "Korea Telecom networks; realm names a test tool": {
+    "en": "Korea Telecom networks; realm names a test tool",
+    "ru": "Сети Korea Telecom; в realm указан тестовый инструмент",
+    "es": "Redes de Korea Telecom; el realm nombra una herramienta de prueba",
+    "zh": "韩国电信网络；realm 为测试工具名称"
+  },
+  "Saved qacafe and ktcems.com responses share one layout: 401 Authorization Required, Content-Length first and a 16-character hexadecimal nonce. Both lines are concentrated in Korea Telecom networks, so a shared client is the likely explanation.": {
+    "en": "Saved qacafe and ktcems.com responses share one layout: 401 Authorization Required, Content-Length first and a 16-character hexadecimal nonce. Both lines are concentrated in Korea Telecom networks, so a shared client is the likely explanation.",
+    "ru": "Сохранённые ответы qacafe и ktcems.com имеют один шаблон: 401 Authorization Required, первым идёт Content-Length, nonce из 16 шестнадцатеричных символов. Обе линии сосредоточены в сетях Korea Telecom, поэтому вероятное объяснение — общий клиент.",
+    "es": "Las respuestas guardadas de qacafe y ktcems.com comparten formato: 401 Authorization Required, Content-Length en primer lugar y un nonce de 16 caracteres hexadecimales. Ambas líneas se concentran en redes de Korea Telecom, por lo que lo más probable es un cliente común.",
+    "zh": "已保存的 qacafe 与 ktcems.com 响应格式相同：401 Authorization Required、Content-Length 居首、nonce 为 16 个十六进制字符。两条线索都集中在韩国电信网络，因此很可能使用同一客户端。"
+  },
+  "The realm text does not show that CDRouter runs on these devices.": {
+    "en": "The realm text does not show that CDRouter runs on these devices.",
+    "ru": "Текст realm не означает, что на этих устройствах работает CDRouter.",
+    "es": "El texto del realm no demuestra que CDRouter se ejecute en estos dispositivos.",
+    "zh": "realm 文本并不表明这些设备上运行 CDRouter。"
+  },
+  "Same response layout and operator network": {
+    "en": "Same response layout and operator network",
+    "ru": "Один шаблон ответа и сеть одного оператора",
+    "es": "Mismo formato de respuesta y misma red de operador",
+    "zh": "相同的响应格式与运营商网络"
+  },
+  "Public Realtek SDK sources define the realm realtek.com.tw and limit gSOAP’s challenge to qop=\"auth\". Both details match the observed response.": {
+    "en": "Public Realtek SDK sources define the realm realtek.com.tw and limit gSOAP’s challenge to qop=\"auth\". Both details match the observed response.",
+    "ru": "В открытых исходниках Realtek SDK задан realm realtek.com.tw, а в ответе gSOAP оставлен только qop=\"auth\". Обе детали совпадают с наблюдаемым ответом.",
+    "es": "Las fuentes públicas del SDK de Realtek definen el realm realtek.com.tw y limitan el desafío de gSOAP a qop=\"auth\". Ambos detalles coinciden con la respuesta observada.",
+    "zh": "公开的 Realtek SDK 源码定义了 realm realtek.com.tw，并将 gSOAP 质询限定为 qop=\"auth\"。两处细节均与观测到的响应一致。"
+  },
+  "The challenge layout is the one in the gSOAP 2.7 HTTP Digest plugin. The toolkit supplies the format; the realm supplies the Sagemcom attribution.": {
+    "en": "The challenge layout is the one in the gSOAP 2.7 HTTP Digest plugin. The toolkit supplies the format; the realm supplies the Sagemcom attribution.",
+    "ru": "Формат запроса аутентификации взят из плагина HTTP Digest библиотеки gSOAP 2.7. Формат указывает на библиотеку, а на Sagemcom указывает realm.",
+    "es": "El formato del desafío es el del complemento HTTP Digest de gSOAP 2.7. El formato identifica la biblioteca; el realm sustenta la atribución a Sagemcom.",
+    "zh": "该质询格式来自 gSOAP 2.7 的 HTTP Digest 插件。格式说明所用工具库，归属 Sagemcom 则依据 realm。"
+  },
+  "The same fixed opaque value appears with HTTP/1.0 and HTTP/1.1 status lines. Its source text is present in four inspected httpd builds, so the opaque value does not separate ZTE generations.": {
+    "en": "The same fixed opaque value appears with HTTP/1.0 and HTTP/1.1 status lines. Its source text is present in four inspected httpd builds, so the opaque value does not separate ZTE generations.",
+    "ru": "Одно и то же постоянное значение opaque встречается в ответах HTTP/1.0 и HTTP/1.1. Исходная строка есть в четырёх изученных сборках httpd, поэтому по opaque поколения ZTE не различить.",
+    "es": "El mismo valor fijo de opaque aparece con líneas de estado HTTP/1.0 y HTTP/1.1. Su texto de origen está en cuatro compilaciones httpd examinadas, así que opaque no distingue las generaciones de ZTE.",
+    "zh": "同一固定 opaque 值同时出现在 HTTP/1.0 和 HTTP/1.1 状态行的响应中。四个受检的 httpd 版本均包含其源字符串，因此无法用 opaque 区分 ZTE 的代次。"
+  },
+  "The C1000Z and C1100Z builds contain the same challenge format, opaque marker and realm as VMG1312-B10A. Exact revisions, hashes and offsets are in the dossier.": {
+    "en": "The C1000Z and C1100Z builds contain the same challenge format, opaque marker and realm as VMG1312-B10A. Exact revisions, hashes and offsets are in the dossier.",
+    "ru": "В сборках C1000Z и C1100Z те же формат запроса аутентификации, маркер opaque и realm, что и в VMG1312-B10A. Точные ревизии, хеши и смещения приведены в досье.",
+    "es": "Las compilaciones C1000Z y C1100Z contienen el mismo formato de desafío, marcador opaque y realm que VMG1312-B10A. El expediente recoge revisiones, hashes y desplazamientos exactos.",
+    "zh": "C1000Z 与 C1100Z 版本含有与 VMG1312-B10A 相同的质询格式、opaque 标记和 realm。确切版本、哈希及偏移量见档案。"
+  },
+  "On 11 December 2026 Taiwan held 10,181 of 93,693 matches (11%), behind Brazil, Ukraine and South Africa. Results covered 90 countries, which does not support a Taiwanese vendor hypothesis.": {
+    "en": "On 11 December 2026 Taiwan held 10,181 of 93,693 matches (11%), behind Brazil, Ukraine and South Africa. Results covered 90 countries, which does not support a Taiwanese vendor hypothesis.",
+    "ru": "11 декабря 2026 года на Тайвань пришлось 10 181 из 93 693 совпадений (11%), меньше, чем на Бразилию, Украину и ЮАР. Результаты охватывают 90 стран и не подтверждают гипотезу о тайваньском производителе.",
+    "es": "El 11 de diciembre de 2026 Taiwán reunía 10.181 de 93.693 coincidencias (11 %), por detrás de Brasil, Ucrania y Sudáfrica. Los resultados abarcan 90 países y no respaldan la hipótesis de un fabricante taiwanés.",
+    "zh": "2026 年 12 月 11 日，台湾有 10,181 条匹配，占 93,693 条的 11%，少于巴西、乌克兰和南非。结果覆盖 90 个国家和地区，不支持台湾厂商的假设。"
+  },
+  "Port 8085 accounts for 1,956 of the 50,559 Singapore matches on 11 December 2026, so that slice does not represent the whole Singapore population.": {
+    "en": "Port 8085 accounts for 1,956 of the 50,559 Singapore matches on 11 December 2026, so that slice does not represent the whole Singapore population.",
+    "ru": "11 декабря 2026 года на порт 8085 пришлось 1956 из 50 559 совпадений в Сингапуре, поэтому этот срез не описывает всю сингапурскую группу.",
+    "es": "El 11 de diciembre de 2026 el puerto 8085 reunía 1.956 de las 50.559 coincidencias de Singapur, de modo que ese segmento no representa a toda la población del país.",
+    "zh": "2026 年 12 月 11 日，新加坡 50,559 条匹配中只有 1,956 条位于 8085 端口，因此该切片不能代表新加坡的全部结果。"
+  },
+  "The httpd and csmd executables from one Askey RTF3505VW image contain no DSLForum realm. That image’s TR-069 client has not been inspected, so the Askey lead stays open.": {
+    "en": "The httpd and csmd executables from one Askey RTF3505VW image contain no DSLForum realm. That image’s TR-069 client has not been inspected, so the Askey lead stays open.",
+    "ru": "В файлах httpd и csmd из одного образа Askey RTF3505VW нет realm DSLForum. Клиент TR-069 из этого образа ещё не изучен, поэтому версия с Askey остаётся открытой.",
+    "es": "Los ejecutables httpd y csmd de una imagen Askey RTF3505VW no contienen el realm DSLForum. El cliente TR-069 de esa imagen no se ha examinado, por lo que la pista de Askey sigue abierta.",
+    "zh": "一份 Askey RTF3505VW 固件中的 httpd 和 csmd 可执行文件不含 DSLForum realm。该固件的 TR-069 客户端尚未检查，因此 Askey 线索仍未关闭。"
   }
 }

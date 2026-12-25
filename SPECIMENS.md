@@ -4,7 +4,7 @@ Inspected firmware, source trees, bounded negative results and reported leads.
 Related atlas lines identify the research question. Partial, negative and pending
 records do not assign a device to a measured fleet.
 
-Reviewed: **2026-11-21**. 19 records.
+Reviewed: **2026-12-26**. 20 records.
 
 [Browse in the atlas](https://scadastrangelove.github.io/TRON-069/#lang=en&tab=wanted)
 
@@ -21,14 +21,15 @@ Reviewed: **2026-11-21**. 19 records.
 | [ASUS asuswrt · OneAgent TR](#asus-oneagent) | Source code | Match in sample | Artifact checked |
 | [Technicolor TG789vac v2 · MST](#technicolor-tg789vac) | Binary / dump | Scoped negative | Published research note |
 | [ZyXEL VMG1312-B10A](#zyxel-vmg1312) | Binary / dump | Match in sample | Artifact checked |
-| [ZyXEL C1000Z · CenturyLink](#zyxel-c1000z) | Binary / dump | Match in sample | Published research note |
-| [ZyXEL C1100Z · CenturyLink](#zyxel-c1100z) | Binary / dump | Match in sample | Published research note |
+| [ZyXEL C1000Z · CenturyLink](#zyxel-c1000z) | Binary / dump | Match in sample | Artifact checked |
+| [ZyXEL C1100Z · CenturyLink](#zyxel-c1100z) | Binary / dump | Match in sample | Artifact checked |
 | [Sky SR102](#sky-sr102) | Binary / dump | Awaiting verification | Reported lead |
 | [Nokia FastMile 5G Gateway 3.2](#nokia-fastmile-32) | Binary / dump | Match in sample | Artifact checked |
 | [Arcadyan ARV7519RW22 · Orange](#arcadyan-arv7519rw22) | Firmware container | Partial extraction | Reported lead |
 | [Speedport W723V](#speedport-w723v) | Firmware image | Scoped negative | Reported lead |
-| [Sercomm RV6699 v4-RT](#sercomm-rv6699v4rt) | Binary / dump | Scoped negative | Published research note |
-| [ZTE F670L · V9.0.11P1N40](#zte-f670l-p1n40-cspd) | Binary / dump | Scoped negative | Published research note |
+| [Sercomm RV6699 v4-RT](#sercomm-rv6699v4rt) | Binary / dump | Match in sample | Published research note |
+| [Sercomm RV6688v2 · MTS](#sercomm-rv6688v2-mts) | Binary / dump | Match in sample | Published research note |
+| [ZTE F670L · V9.0.11P1N40](#zte-f670l-p1n40-cspd) | Binary / dump | Match in sample | Published research note |
 | [TP-Link Archer VR1600v V1 (AU)](#tplink-vr1600v-v1) | Firmware image | Match in sample | Artifact checked |
 | [TP-Link Archer VR600v V2 (EU)](#tplink-vr600v-v2) | Firmware image | Match in sample | Artifact checked |
 
@@ -77,9 +78,13 @@ Related research: `zte`, `cpe-server-1-0`.
 
 Version: `V1.1.20P3N4D / V9.0.11P1N36`.
 
-Still needed: public artifact source, binary hash.
+- Extracted `V1.1.20P3N4D/httpd` — SHA-256 `3be6b7b52b74f6dfde40349247aa192df80eefad17a95037cf1ebfd601a5438b`.
 
-Research: [NOTES.md](NOTES.md#section-9.31) · [NOTES.md](NOTES.md#section-9.34) · [DEANON-TR069CLIENT.md](DEANON-TR069CLIENT.md).
+- Extracted `V9.0.11P1N36/httpd` — SHA-256 `32c46786a1dcc545a90a828a55483eb88bb9034fe0d9b4185da8b416e6ea4109`.
+
+Still needed: public artifact source.
+
+Research: [FINGERPRINTS.md](FINGERPRINTS.md#zte-status-line) · [NOTES.md](NOTES.md#section-9.31) · [NOTES.md](NOTES.md#section-9.34) · [DEANON-TR069CLIENT.md](DEANON-TR069CLIENT.md).
 
 <a id="huawei-hg8145v5"></a>
 ## Huawei HG8145V5
@@ -174,33 +179,37 @@ Research: [DEANON-IGDAUTH.md](DEANON-IGDAUTH.md#public-evidence).
 <a id="zyxel-c1000z"></a>
 ## ZyXEL C1000Z · CenturyLink
 
-The reviewed tree contains Broadcom CMS tr69c alongside WPS Monitor. The reported identical CR-template comparison still needs exact binary hashes and public revisions.
+The tr69c client from the public C1000Z tree has the same challenge format, opaque marker and realm as VMG1312-B10A. The tree also contains WPS Monitor.
 
-Result: **Match in sample**. Evidence: Published research note.
+Result: **Match in sample**. Evidence: Artifact checked.
 
 Related research: `igdauthentication`.
 
-Still needed: public artifact source, exact release / revision, binary hash, CR-template comparison.
+- [ZyXEL C1000Z · tr69c](https://github.com/pyrovski/zyxel-c1000z-firmware/blob/c791ef191a54965e56e46f03c1f150c2891eb6c8/userspace/private/apps/tr69c/tr69c_963268GW_save) — SHA-256 `3f1419b79cfcef79cbb67c6bb25aaa49b20c24bed37a25c985259549f48a7089`.
 
-Research: [NOTES.md](NOTES.md#section-9.44) · [FINGERPRINTS.md](FINGERPRINTS.md#specimen-review-20261111).
+Still needed: exact release / revision.
+
+Research: [DEANON-IGDAUTH.md](DEANON-IGDAUTH.md#three-build-comparison) · [NOTES.md](NOTES.md#section-9.44) · [FINGERPRINTS.md](FINGERPRINTS.md#specimen-review-20261111).
 
 <a id="zyxel-c1100z"></a>
 ## ZyXEL C1100Z · CenturyLink
 
-The reviewed tree contains Broadcom CMS tr69c alongside WPS Monitor. The reported identical CR-template comparison still needs exact binary hashes and public revisions.
+The tr69c client from the public C1100Z tree has the same challenge format, opaque marker and realm as VMG1312-B10A. The tree also contains WPS Monitor.
 
-Result: **Match in sample**. Evidence: Published research note.
+Result: **Match in sample**. Evidence: Artifact checked.
 
 Related research: `igdauthentication`.
 
-Still needed: public artifact source, exact release / revision, binary hash, CR-template comparison.
+Version: `CZW002-4.12.009.0`.
 
-Research: [NOTES.md](NOTES.md#section-9.44) · [FINGERPRINTS.md](FINGERPRINTS.md#specimen-review-20261111).
+- [ZyXEL C1100Z · tr69c](https://github.com/bwbryant1/CTL_C1100Z/blob/e4accfd59826698ac1c07b8014fb3eaa55474e5c/consumer/CZW002-4.12.009.0/userspace/private/apps/tr69c/tr69c_DSL-491GNU-B1B_CTLK_save) — SHA-256 `0e07eebf88297200aa8e22cd706fc988b3522535e572c929a4ef7aa17bbf5f4f`.
+
+Research: [DEANON-IGDAUTH.md](DEANON-IGDAUTH.md#three-build-comparison) · [NOTES.md](NOTES.md#section-9.44) · [FINGERPRINTS.md](FINGERPRINTS.md#specimen-review-20261111).
 
 <a id="sky-sr102"></a>
 ## Sky SR102
 
-Reported as an additional carrier in the tr69c cross-comparison. The matching binary, revision and response template have not yet been supplied in the public evidence bundle.
+Reported as another tr69c carrier. The tr69c directory in the public repository we checked holds only a short Makefile, so the report cannot be confirmed from it. A client binary is still needed.
 
 Result: **Awaiting verification**. Evidence: Reported lead.
 
@@ -208,7 +217,7 @@ Related research: `igdauthentication`.
 
 Still needed: public artifact source, exact release / revision, binary hash, CR-template comparison.
 
-Research: [FINGERPRINTS.md](FINGERPRINTS.md#specimen-review-20261111).
+Research: [DEANON-IGDAUTH.md](DEANON-IGDAUTH.md#three-build-comparison) · [FINGERPRINTS.md](FINGERPRINTS.md#specimen-review-20261111).
 
 <a id="nokia-fastmile-32"></a>
 ## Nokia FastMile 5G Gateway 3.2
@@ -252,24 +261,41 @@ Research: [FINGERPRINTS.md](FINGERPRINTS.md#specimen-review-20261111).
 <a id="sercomm-rv6699v4rt"></a>
 ## Sercomm RV6699 v4-RT
 
-An exact ASCII search of the 485,132-byte cwmp executable found neither Sercomm CPE Authentication nor TR069 Client. This check covers that file only.
+The cwmp client builds the response layout seen with the Sercomm, TIM and Arris realms. The literals Sercomm CPE Authentication and TR069 Client are absent from this file; the realm comes from configuration.
 
-Result: **Scoped negative**. Evidence: Published research note.
+Result: **Match in sample**. Evidence: Published research note.
 
-Related research: `sercomm-cpe-authentication`, `tr069-client`.
+Related research: `sercomm-cpe-authentication`, `ti-cpe-authentication`, `arris-cpe-authentication`, `gateway-realm`, `tr069-client`.
 
 - Extracted `usr/bin/cwmp` — SHA-256 `1571cb63f796969bbcd3fd954eefff64f1a0dd5359d44a75eb3bf0be816eb175`.
 
 Still needed: public artifact source, exact release / revision.
 
-Research: [FINGERPRINTS.md](FINGERPRINTS.md#sample-literal-checks-20261121).
+Research: [FINGERPRINTS.md](FINGERPRINTS.md#sercomm-response-layout) · [FINGERPRINTS.md](FINGERPRINTS.md#sample-literal-checks-20261121).
+
+<a id="sercomm-rv6688v2-mts"></a>
+## Sercomm RV6688v2 · MTS
+
+The 478,756-byte cwmp client contains the HTTP/1.0 header template and the Digest format used by the Sercomm, TIM and Arris responses. It does not name the maker of the TIM or Charter devices.
+
+Result: **Match in sample**. Evidence: Published research note.
+
+Related research: `sercomm-cpe-authentication`, `ti-cpe-authentication`, `arris-cpe-authentication`.
+
+Version: `RV6688v2-MTS-3346`.
+
+- Extracted `cwmp` — SHA-256 `fed4b53c3089d869f576f773b2f42253edd435a7323725e238068dc6e10fbab3`.
+
+Still needed: public artifact source.
+
+Research: [FINGERPRINTS.md](FINGERPRINTS.md#sercomm-response-layout).
 
 <a id="zte-f670l-p1n40-cspd"></a>
 ## ZTE F670L · V9.0.11P1N40
 
-An exact ASCII search of this build’s ARM cspd executable found neither cpe@zte.com nor CPE-SERVER/1.0. The inventory records the earlier P3N4D and P1N36 images separately.
+The httpd executable of this build contains cpe@zte.com and CPE-SERVER/1.0. Its cspd executable contains neither string; the November search covered cspd only.
 
-Result: **Scoped negative**. Evidence: Published research note.
+Result: **Match in sample**. Evidence: Published research note.
 
 Related research: `zte`, `cpe-server-1-0`.
 
@@ -277,9 +303,11 @@ Version: `V9.0.11P1N40`.
 
 - Extracted `cspd` — SHA-256 `267912935920f3252cc77e431876b39ca29ffa2c871a773fcbdd1f18f4bc2a0d`.
 
+- Extracted `httpd` — SHA-256 `4ebc140ecc3458fb8fc0e1ca7c8165a52e70648c37bff66125949c0ebd820398`.
+
 Still needed: public artifact source.
 
-Research: [FINGERPRINTS.md](FINGERPRINTS.md#sample-literal-checks-20261121).
+Research: [FINGERPRINTS.md](FINGERPRINTS.md#zte-status-line) · [FINGERPRINTS.md](FINGERPRINTS.md#sample-literal-checks-20261121).
 
 <a id="tplink-vr1600v-v1"></a>
 ## TP-Link Archer VR1600v V1 (AU)

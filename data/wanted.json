@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-10-15",
+  "reviewed_at": "2026-12-26",
   "items": [
     {
       "id": "cwmp-server",
@@ -31,10 +31,10 @@
       "line": "gateway-realm",
       "status": "wanted",
       "context": {
-        "en": "The port-7170 slice is associated with TIM. Technicolor and ADB are candidates. The inspected TIM image used port 51007 and lacked the Gateway realm.",
-        "ru": "Срез порта 7170 связан с TIM. Technicolor и ADB — кандидаты. Исследованный TIM-образ использовал порт 51007 и не содержал realm Gateway.",
-        "es": "El segmento del puerto 7170 está asociado con TIM. Technicolor y ADB son candidatos. La imagen TIM examinada usaba el puerto 51007 y no contenía el realm Gateway.",
-        "zh": "7170 端口群体与 TIM 关联。Technicolor 和 ADB 是候选厂商。已检查的 TIM 固件使用 51007 端口，且未包含 Gateway realm。"
+        "en": "The port-7170 slice is associated with TIM. Its response layout resembles an inspected Sercomm client; Technicolor and ADB are also candidates. The inspected Technicolor image used port 51007 and lacked the Gateway realm.",
+        "ru": "Срез порта 7170 связан с TIM. Шаблон ответа похож на изученный клиент Sercomm; среди кандидатов также Technicolor и ADB. Изученный образ Technicolor использовал порт 51007 и не содержал realm Gateway.",
+        "es": "El segmento del puerto 7170 está asociado con TIM. Su formato de respuesta se parece al de un cliente Sercomm examinado; Technicolor y ADB también son candidatos. La imagen Technicolor examinada usaba el puerto 51007 y no contenía el realm Gateway.",
+        "zh": "7170 端口群体与 TIM 关联。其响应格式与一个受检的 Sercomm 客户端相似；Technicolor 和 ADB 也是候选厂商。受检的 Technicolor 固件使用 51007 端口，且不含 Gateway realm。"
       },
       "needed": {
         "en": "An image or component containing realm=\"Gateway\" with evidence connecting it to the TIM port-7170 deployment. Model and firmware version are especially useful.",
@@ -49,6 +49,10 @@
         {
           "file": "FINGERPRINTS.md",
           "anchor": "gateway-port-scopes"
+        },
+        {
+          "file": "FINGERPRINTS.md",
+          "anchor": "sercomm-response-layout"
         }
       ]
     },
@@ -58,10 +62,10 @@
       "line": "dt-speedport-sdk",
       "status": "wanted",
       "context": {
-        "en": "A response class seen in DE:7547, DE:7170, SG:8085 and legacy GB:8085 deployments. The component supplier remains unresolved.",
-        "ru": "Класс ответов в развёртываниях DE:7547, DE:7170, SG:8085 и историческом GB:8085. Поставщик компонента не установлен.",
-        "es": "Clase de respuesta observada en DE:7547, DE:7170, SG:8085 y despliegues históricos GB:8085. El proveedor del componente sigue sin identificarse.",
-        "zh": "在 DE:7547、DE:7170、SG:8085 以及历史 GB:8085 部署中发现的响应类别。组件供应商仍未确定。"
+        "en": "A response class seen mainly in Germany, Singapore, the United Kingdom and the Netherlands. Ports include 7170, 1024, 7547, 30005, 1025 and 8085. The component supplier remains unresolved; two executables from an Askey RTF3505VW image did not contain the realm.",
+        "ru": "Класс ответов, который встречается в основном в Германии, Сингапуре, Великобритании и Нидерландах. Порты: 7170, 1024, 7547, 30005, 1025, 8085 и другие. Поставщик компонента не установлен; в двух файлах из образа Askey RTF3505VW этого realm нет.",
+        "es": "Clase de respuesta observada sobre todo en Alemania, Singapur, Reino Unido y Países Bajos. Entre los puertos figuran 7170, 1024, 7547, 30005, 1025 y 8085. El proveedor sigue sin identificarse; dos ejecutables de una imagen Askey RTF3505VW no contenían el realm.",
+        "zh": "主要见于德国、新加坡、英国和荷兰的响应类别，端口包括 7170、1024、7547、30005、1025 和 8085。组件供应商仍未确定；一份 Askey RTF3505VW 固件中的两个可执行文件不含该 realm。"
       },
       "needed": {
         "en": "Firmware, GPL sources or a component binary matching the DSLForum CPE Management response, with model, version and operator context.",

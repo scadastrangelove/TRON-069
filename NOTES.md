@@ -160,7 +160,7 @@ Detailed implementation analysis is withheld pending disclosure clearance. It is
 <a id="section-9.23"></a>
 ## 9.23. Authentication sample follow-up — October 8
 
-Detailed security conclusions are withheld. The Westell Secure realm remains a separately counted research query; a matching response format does not establish the underlying implementation or exploitability.
+Detailed security conclusions are withheld. The Westell Secure realm remains a separately counted research query; a matching response format does not establish the underlying implementation or exploitability. The [December review](FINGERPRINTS.md#sercomm-response-layout) records a different public template for this realm.
 
 <a id="section-9.24"></a>
 ## 9.24. Explorer redesign — October 8
@@ -412,6 +412,24 @@ Public cards describe software composition and evidence scope. Binary-level
 rule results and operational material remain outside this repository; the
 atlas does not assign vulnerability status to models, operators or map points.
 
+<a id="section-9.48"></a>
+## 9.48. Sampling the anonymous CWMP family — November 12, reviewed December 26
+
+All 100 sampled responses carried `Server: cwmp server` without an
+authentication realm. The leading organization changed across port slices in
+the second search index. Its port 7547 sample contained a large Taiwanese cable
+operator cluster.
+
+The 25 December Shodan snapshot returned 97,118 matches for the registry query
+`"Server: cwmp server"`. Taiwan accounted for 10,403 (10.7%), behind Brazil
+(28,465), Ukraine (20,455) and South Africa (11,191). This establishes an
+operator cluster within a wider distribution. The equipment manufacturer and
+software lineage remain open. See the [December review](ACS-HUNT.md#cwmp-server-december).
+
+A separate 100-response sample of the port 7547 remainder, after excluding one
+large family, matched a known realm or Server string in 72 responses. The other
+28 responses lacked those markers. Those proportions describe the sample.
+
 <a id="section-9.50"></a>
 ## 9.50. Operator profiles inside a firmware image — November 12
 
@@ -462,3 +480,28 @@ CPE initiates the CWMP session to ACS; NAT may obstruct incoming connection
 requests to CPE. ACS reachability is a separate property. Certificate fields add
 discovery evidence for the server side without establishing the service role of
 every match. See [methods and gaps](MANAGEMENT-INFRASTRUCTURE.md).
+
+<a id="section-9.53"></a>
+## 9.53. Review of open fingerprint hypotheses — December 26
+
+We collected the open fingerprint questions from the backlog and research notes
+and tested those that could be checked against saved responses, inspected
+binaries and public source code. The [ranked table](FINGERPRINT-HYPOTHESES.md)
+gives a verdict and the missing evidence for each one.
+
+Four results change the atlas. `CWMP-Agent` and `TR069Agent` come from one
+[netcwmp source file](FINGERPRINTS.md#netcwmp-lineage); the unsupported Intel UGW
+label is withdrawn. The Sercomm, TIM and Arris realms share a
+[response layout](FINGERPRINTS.md#sercomm-response-layout) found in two Sercomm
+clients. The Realtek realm and challenge are pinned to a
+[public SDK](FINGERPRINTS.md#gsoap-digest-layout). The
+[three-build tr69c comparison](DEANON-IGDAUTH.md#three-build-comparison) now has
+public revisions and hashes.
+
+Several ideas did not hold. The ZTE opaque value does not separate generations.
+The 25 December snapshot puts Taiwan at 10.7% of `cwmp server` matches.
+Equipment manufacturer attribution remains open (see [§9.48](#section-9.48)). The checked Sky SR102 repository contains no client. The realm `qacafe`
+does not show that a test tool runs on production devices.
+
+Gateway, DSLForum, cwmp server, YapsieWorld, NettyServer, ACSSimTool and EZpacket
+remain without an identified supplier.

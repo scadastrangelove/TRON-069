@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed": "2026-11-11",
+  "reviewed": "2026-12-26",
   "edition": "public",
   "findings": [
     {
@@ -831,10 +831,72 @@
         "specimens",
         "sources"
       ]
+    },
+    {
+      "id": "netcwmp-lineage-20261226",
+      "status": "included",
+      "lines": [
+        "cwmpd-tr069agent",
+        "cwmp-agent-orange-tunisie"
+      ],
+      "source": "FINGERPRINTS.md",
+      "news_id": "netcwmp-two-signatures-20261226",
+      "summary": "Two response signatures defined in one netcwmp source file; device makers unresolved; Intel UGW label withdrawn.",
+      "atlas": [
+        "news",
+        "findings",
+        "sources"
+      ]
+    },
+    {
+      "id": "sercomm-response-layout-20261226",
+      "status": "included-qualified",
+      "lines": [
+        "sercomm-cpe-authentication",
+        "ti-cpe-authentication",
+        "arris-cpe-authentication",
+        "decimal-nonce-class",
+        "gateway-realm"
+      ],
+      "source": "FINGERPRINTS.md",
+      "news_id": "sercomm-response-layout-20261226",
+      "summary": "Shared response layout found in two Sercomm clients; Gateway remains a hypothesis; no hardware attribution.",
+      "atlas": [
+        "news",
+        "findings",
+        "sources"
+      ]
+    },
+    {
+      "id": "fingerprint-hypotheses-20261226",
+      "status": "included-qualified",
+      "lines": [
+        "realtek-sdk",
+        "igdauthentication",
+        "zte",
+        "cpe-server-1-0",
+        "cwmp-server",
+        "dt-speedport-sdk",
+        "kt-cems",
+        "qacafe-cdrouter-test-realm",
+        "sagemcom"
+      ],
+      "source": "FINGERPRINT-HYPOTHESES.md",
+      "news_id": "fingerprint-hypotheses-20261226",
+      "summary": "Ranked review with verdicts, bounded negatives and the evidence still needed.",
+      "atlas": [
+        "news",
+        "findings",
+        "sources"
+      ]
     }
   ],
   "line_sources": {
     "cpe-server-1-0": [
+      {
+        "file": "FINGERPRINTS.md",
+        "anchor": "zte-status-line"
+      },
       {
         "file": "NOTES.md"
       },
@@ -965,6 +1027,10 @@
     "igdauthentication": [
       {
         "file": "DEANON-IGDAUTH.md",
+        "anchor": "three-build-comparison"
+      },
+      {
+        "file": "DEANON-IGDAUTH.md",
         "anchor": "public-evidence"
       },
       {
@@ -1027,6 +1093,10 @@
     ],
     "sercomm-cpe-authentication": [
       {
+        "file": "FINGERPRINTS.md",
+        "anchor": "sercomm-response-layout"
+      },
+      {
         "file": "NOTES.md"
       },
       {
@@ -1055,6 +1125,10 @@
     ],
     "zte": [
       {
+        "file": "FINGERPRINTS.md",
+        "anchor": "zte-status-line"
+      },
+      {
         "file": "NOTES.md"
       },
       {
@@ -1075,6 +1149,10 @@
     ],
     "sagemcom": [
       {
+        "file": "FINGERPRINTS.md",
+        "anchor": "gsoap-digest-layout"
+      },
+      {
         "file": "NOTES.md"
       },
       {
@@ -1090,6 +1168,10 @@
       }
     ],
     "dt-speedport-sdk": [
+      {
+        "file": "FINGERPRINT-HYPOTHESES.md",
+        "anchor": "ranked-table"
+      },
       {
         "file": "FINGERPRINTS.md",
         "anchor": "dslforum-cpe-management"
@@ -1156,6 +1238,10 @@
     "gateway-realm": [
       {
         "file": "FINGERPRINTS.md",
+        "anchor": "sercomm-response-layout"
+      },
+      {
+        "file": "FINGERPRINTS.md",
         "anchor": "gateway-port-scopes"
       },
       {
@@ -1170,6 +1256,10 @@
       }
     ],
     "ti-cpe-authentication": [
+      {
+        "file": "FINGERPRINTS.md",
+        "anchor": "sercomm-response-layout"
+      },
       {
         "file": "NOTES.md"
       },
@@ -1211,6 +1301,10 @@
     ],
     "realtek-sdk": [
       {
+        "file": "FINGERPRINTS.md",
+        "anchor": "gsoap-digest-layout"
+      },
+      {
         "file": "NOTES.md"
       },
       {
@@ -1226,6 +1320,10 @@
       }
     ],
     "kt-cems": [
+      {
+        "file": "FINGERPRINTS.md",
+        "anchor": "kt-shared-layout"
+      },
       {
         "file": "CROSS-INDEX.md",
         "anchor": "follow-ups"
@@ -1255,6 +1353,10 @@
     ],
     "qacafe-cdrouter-test-realm": [
       {
+        "file": "FINGERPRINTS.md",
+        "anchor": "kt-shared-layout"
+      },
+      {
         "file": "NOTES.md"
       },
       {
@@ -1267,6 +1369,10 @@
     ],
     "cwmpd-tr069agent": [
       {
+        "file": "FINGERPRINTS.md",
+        "anchor": "netcwmp-lineage"
+      },
+      {
         "file": "NOTES.md"
       },
       {
@@ -1278,6 +1384,10 @@
       }
     ],
     "cwmp-agent-orange-tunisie": [
+      {
+        "file": "FINGERPRINTS.md",
+        "anchor": "netcwmp-lineage"
+      },
       {
         "file": "NOTES.md"
       },
@@ -1306,6 +1416,10 @@
       }
     ],
     "arris-cpe-authentication": [
+      {
+        "file": "FINGERPRINTS.md",
+        "anchor": "sercomm-response-layout"
+      },
       {
         "file": "NOTES.md"
       },
@@ -1523,6 +1637,10 @@
     ],
     "decimal-nonce-class": [
       {
+        "file": "FINGERPRINTS.md",
+        "anchor": "sercomm-response-layout"
+      },
+      {
         "file": "NOTES.md"
       },
       {
@@ -1546,6 +1664,10 @@
       }
     ],
     "cwmp-server": [
+      {
+        "file": "ACS-HUNT.md",
+        "anchor": "cwmp-server-december"
+      },
       {
         "file": "ACS-HUNT.md"
       },

@@ -22,6 +22,21 @@ Operator facets include Lanet, Hsin Yeong An Cable, VIPTURBO, Cool Ideas and A1.
 An operator equipment catalog suggests candidates, including TOTOLINK, but a
 catalog listing does not prove which implementation produces this response.
 
+<a id="cwmp-server-december"></a>
+### December review: distribution and header layout
+
+Reviewed 26 December 2026. An earlier sample from the second index found a
+concentration at a Taiwanese cable operator. In the 25 December Shodan snapshot,
+Taiwan accounts for 10,403 of 97,118 matches (10.7%), after Brazil (28,465),
+Ukraine (20,455) and South Africa (11,191). The country facet contains 93
+countries and territories. Equipment manufacturer attribution remains open.
+
+The `text/plain; charset=ISO-8859-1` body type and the `Date`, `Server`,
+`Connection` and `Content-Length` headers also occur in the reply template of the
+inspected TP-Link client from the Works Systems openagent family. The header
+order, the uppercase date and the body length differ. This is a lead for the
+next firmware check, not an attribution. The atlas keeps the line anonymous.
+
 ## telefonica-cwmpweb
 
 The `/cwmpWeb` path and `main.acs.telefonica.net` cookie domain support attribution
@@ -91,6 +106,12 @@ gives the SHA-256 recorded in that review. The
 [firmware index](https://hack-technicolor.readthedocs.io/en/stable/Repository/#tg789vac-v2-vant-6)
 lists MST as a TG789vac v2 firmware branch. The sample's operator provenance
 remains open.
+
+Review of 26 December: Sercomm joins the candidates. The saved Gateway responses
+follow the layout of an inspected Sercomm RV6699 client, including `keep-alive`
+and a trailing `Content-length: 0`. The client writes HTTP/1.0 and the observed
+responses announce HTTP/1.1, so the question stays open. See the
+[layout comparison](FINGERPRINTS.md#sercomm-response-layout).
 
 ## Airties port 9080: CPE web interface, not ACS
 

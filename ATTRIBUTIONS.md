@@ -90,7 +90,7 @@ Research: [DEANON-TR069CLIENT.md](DEANON-TR069CLIENT.md#public-evidence)
 
 The public ZyXEL VMG1312-B10A binary matches the realm, challenge parameter order and fixed opaque marker. This anchors the shared software component.
 
-Reviewed: **2026-10-16**.
+Reviewed: **2026-12-26**.
 
 Atlas lines: `igdauthentication`.
 
@@ -106,7 +106,29 @@ Commit: `9ae84bc248340f0cb3fb349afffd95a9939a0f02`.
 
 SHA-256: `dc327b502d6077638c1c2d46a71a17ba35101104f1068fe79c513e6375f02602`.
 
-Research: [DEANON-IGDAUTH.md](DEANON-IGDAUTH.md#public-evidence)
+### [ZyXEL C1000Z · tr69c](https://github.com/pyrovski/zyxel-c1000z-firmware/blob/c791ef191a54965e56e46f03c1f150c2891eb6c8/userspace/private/apps/tr69c/tr69c_963268GW_save)
+
+Type: firmware binary.
+
+Fingerprint: `opaque marker @ 0x3928c; challenge @ 0x392ac; IgdAuthentication @ 0x395f8`.
+
+Commit: `c791ef191a54965e56e46f03c1f150c2891eb6c8`.
+
+SHA-256: `3f1419b79cfcef79cbb67c6bb25aaa49b20c24bed37a25c985259549f48a7089`.
+
+### [ZyXEL C1100Z · tr69c](https://github.com/bwbryant1/CTL_C1100Z/blob/e4accfd59826698ac1c07b8014fb3eaa55474e5c/consumer/CZW002-4.12.009.0/userspace/private/apps/tr69c/tr69c_DSL-491GNU-B1B_CTLK_save)
+
+Type: firmware binary.
+
+Fingerprint: `opaque marker @ 0x3d1a8; challenge @ 0x3d1c8; IgdAuthentication @ 0x3d558`.
+
+Version: `CZW002-4.12.009.0`.
+
+Commit: `e4accfd59826698ac1c07b8014fb3eaa55474e5c`.
+
+SHA-256: `0e07eebf88297200aa8e22cd706fc988b3522535e572c929a4ef7aa17bbf5f4f`.
+
+Research: [DEANON-IGDAUTH.md](DEANON-IGDAUTH.md#public-evidence) · [DEANON-IGDAUTH.md](DEANON-IGDAUTH.md#three-build-comparison)
 
 <a id="easycwmp"></a>
 ## Piva Software easycwmp
@@ -228,3 +250,55 @@ Version: `1.2.0 Build 220112`.
 SHA-256: `20989d127a9bccfeea3adecfa2b939a84141d192cb248483faa550c1d4a8e107`.
 
 Research: [FINGERPRINTS.md](FINGERPRINTS.md#tplink-works-lineage) · [NOTES.md](NOTES.md#section-9.34) · [FINGERPRINTS.md](FINGERPRINTS.md#archer-vr-three-builds)
+
+<a id="netcwmp"></a>
+## netcwmp (open-source CWMP client)
+
+One public source file contains the CWMP-Agent 400 response, the TR069Agent 401 response and the default realm cwmpd. The 400 headers are identical on deployed devices; the 401 has been modified there.
+
+Reviewed: **2026-12-26**.
+
+Atlas lines: `cwmpd-tr069agent`, `cwmp-agent-orange-tunisie`.
+
+### [netcwmp · cwmpd/src/httpd.c](https://github.com/netcwmp/netcwmp/blob/c0f7cb0d9ebf7178f96c705741ac137d6c9ba16f/cwmpd/src/httpd.c#L35-L42)
+
+Type: source code.
+
+Fingerprint: `AuthRealm = "cwmpd"; Server: CWMP-Agent; Server: TR069Agent`.
+
+Commit: `c0f7cb0d9ebf7178f96c705741ac137d6c9ba16f`.
+
+SHA-256: `6c56ed4959007e142277c1e7d212e093e0b07cb5f8ca90da4eca1a88d50d8ad1`.
+
+Research: [FINGERPRINTS.md](FINGERPRINTS.md#netcwmp-lineage)
+
+<a id="realtek-sdk-cwmp"></a>
+## Realtek SDK · CWMP client on gSOAP
+
+Public Realtek SDK trees define the realm realtek.com.tw and contain a gSOAP Digest plugin changed to qop="auth". The observed response has both.
+
+Reviewed: **2026-12-26**.
+
+Atlas lines: `realtek-sdk`.
+
+### [Realtek rtl819x SDK · porting.c](https://github.com/vankel/rtl819x-SDK/blob/09d81d0b4aeb089064563a9457f356ecddb6f3b9/rtl819x/users/cwmp-tr069_v2/cwmpClient/porting.c#L30)
+
+Type: source code.
+
+Fingerprint: `CWMP_HTTP_REALM "realtek.com.tw"`.
+
+Commit: `09d81d0b4aeb089064563a9457f356ecddb6f3b9`.
+
+SHA-256: `6e337517a964a3d53114398d53bd6591e38e4b83d1303b3710da2b4f64a45676`.
+
+### [Realtek rtl819x SDK · gSOAP httpda.c](https://github.com/vankel/rtl819x-SDK/blob/09d81d0b4aeb089064563a9457f356ecddb6f3b9/rtl819x/users/cwmp-tr069_v2/gsoaplib/soapcpp2/plugin/httpda.c#L282)
+
+Type: source code.
+
+Fingerprint: `Digest realm="%s", qop="auth", nonce="%s", opaque="%s"`.
+
+Commit: `09d81d0b4aeb089064563a9457f356ecddb6f3b9`.
+
+SHA-256: `4842682c23417d58f9dadbc49ae4321eb842767409975efa5d8fa508979e6bd0`.
+
+Research: [FINGERPRINTS.md](FINGERPRINTS.md#gsoap-digest-layout)

@@ -1,7 +1,7 @@
 {
   "_meta": {
     "edition": "public",
-    "reviewed": "2026-10-12"
+    "reviewed": "2026-12-26"
   },
   "lines": {
     "cpe-server-1-0": {
@@ -12,7 +12,8 @@
         "CPE-SERVER and cpe@zte.com markers were found in the inspected ZTE H108N image; they can describe related endpoints.",
         "Operator and port associations support research slices, not hardware-model attribution.",
         "Two inspected ZTE F670L firmware generations contain the cpe@zte.com realm and a default connection-request port of 58000. Operator NAT can hide such listeners from public indexing.",
-        "The inspected older and newer ZTE handlers share a response-template code lineage. This connects the sampled generations; the two query totals may overlap."
+        "The inspected older and newer ZTE handlers share a response-template code lineage. This connects the sampled generations; the two query totals may overlap.",
+        "The same fixed opaque value appears with HTTP/1.0 and HTTP/1.1 status lines. Its source text is present in four inspected httpd builds, so the opaque value does not separate ZTE generations."
       ],
       "anomalies": [
         "A second line at Three UK: unusual outside Italy and Asia"
@@ -24,6 +25,10 @@
         }
       ],
       "sources": [
+        {
+          "file": "FINGERPRINTS.md",
+          "anchor": "zte-status-line"
+        },
         {
           "file": "NOTES.md"
         },
@@ -284,10 +289,15 @@
       "findings": [
         "Realm, challenge parameter order and fixed opaque marker match the public VMG1312-B10A tr69c binary. Pinned source, SHA-256 and offsets are in the dossier.",
         "The attribution identifies a software component. The same response does not identify every device manufacturer or model.",
-        "Inspected ZyXEL C1000Z/C1100Z firmware trees contain both Broadcom CMS tr69c and Broadcom WPS Monitor: management and Wi-Fi components on the same sampled platform."
+        "Inspected ZyXEL C1000Z/C1100Z firmware trees contain both Broadcom CMS tr69c and Broadcom WPS Monitor: management and Wi-Fi components on the same sampled platform.",
+        "The C1000Z and C1100Z builds contain the same challenge format, opaque marker and realm as VMG1312-B10A. Exact revisions, hashes and offsets are in the dossier."
       ],
       "anomalies": [],
       "sources": [
+        {
+          "file": "DEANON-IGDAUTH.md",
+          "anchor": "three-build-comparison"
+        },
         {
           "file": "DEANON-IGDAUTH.md",
           "anchor": "public-evidence"
@@ -398,10 +408,15 @@
       "role": "CPE CR",
       "findings": [
         "Identified by the named authentication realm; counts describe the exact registry query.",
-        "Operator and port associations support research slices, not hardware-model attribution."
+        "Operator and port associations support research slices, not hardware-model attribution.",
+        "Two inspected Sercomm clients, RV6699 v4-RT and RV6688v2-MTS, build this response: HTTP/1.0, Content-type, Date, Connection: close and a challenge without spaces. The realm is configured separately."
       ],
       "anomalies": [],
       "sources": [
+        {
+          "file": "FINGERPRINTS.md",
+          "anchor": "sercomm-response-layout"
+        },
         {
           "file": "NOTES.md"
         },
@@ -455,12 +470,17 @@
       "findings": [
         "CPE-SERVER and cpe@zte.com markers were found in the inspected ZTE H108N image; they can describe related endpoints.",
         "Two inspected ZTE F670L firmware generations contain the cpe@zte.com realm and a default connection-request port of 58000. Operator NAT can hide such listeners from public indexing.",
-        "The inspected older and newer ZTE handlers share a response-template code lineage. This connects the sampled generations; the two query totals may overlap."
+        "The inspected older and newer ZTE handlers share a response-template code lineage. This connects the sampled generations; the two query totals may overlap.",
+        "The same fixed opaque value appears with HTTP/1.0 and HTTP/1.1 status lines. Its source text is present in four inspected httpd builds, so the opaque value does not separate ZTE generations."
       ],
       "anomalies": [
         "Thailand: both TOT and AIS Fibre"
       ],
       "sources": [
+        {
+          "file": "FINGERPRINTS.md",
+          "anchor": "zte-status-line"
+        },
         {
           "file": "NOTES.md"
         },
@@ -489,7 +509,8 @@
       "findings": [
         "Per-device opaque, not a family marker",
         "Charter/Spectrum 211k + BT 6k + Superonline",
-        "When a response matches both, prefer the specific realm as its primary label and retain gSOAP as toolkit evidence; aggregate query counts still overlap."
+        "When a response matches both, prefer the specific realm as its primary label and retain gSOAP as toolkit evidence; aggregate query counts still overlap.",
+        "The challenge layout is the one in the gSOAP 2.7 HTTP Digest plugin. The toolkit supplies the format; the realm supplies the Sagemcom attribution."
       ],
       "overlaps": [
         {
@@ -498,6 +519,10 @@
         }
       ],
       "sources": [
+        {
+          "file": "FINGERPRINTS.md",
+          "anchor": "gsoap-digest-layout"
+        },
         {
           "file": "NOTES.md"
         },
@@ -524,7 +549,9 @@
         "Observed contexts span DE:7547, DE:7170, SG:8085 and legacy GB:8085. Operator and port scopes have separate collection queries.",
         "The name no longer implies a Deutsche Telekom SDK. The stable ID and historical query counts are preserved.",
         "Askey is a firmware research lead from the public WPSplinter model/operator catalog. The DSLForum supplier remains unresolved until the exact CR response template is matched.",
-        "Apache-branded HTTP 401 responses have a separate all-port query. Saved DSLForum samples include templates with and without Date; this variation does not resolve the supplier."
+        "Apache-branded HTTP 401 responses have a separate all-port query. Saved DSLForum samples include templates with and without Date; this variation does not resolve the supplier.",
+        "Port 8085 accounts for 1,956 of the 50,559 Singapore matches on 11 December 2026, so that slice does not represent the whole Singapore population.",
+        "The httpd and csmd executables from one Askey RTF3505VW image contain no DSLForum realm. That image’s TR-069 client has not been inspected, so the Askey lead stays open."
       ],
       "overlaps": [
         {
@@ -533,6 +560,10 @@
         }
       ],
       "sources": [
+        {
+          "file": "FINGERPRINT-HYPOTHESES.md",
+          "anchor": "ranked-table"
+        },
         {
           "file": "FINGERPRINTS.md",
           "anchor": "dslforum-cpe-management"
@@ -636,16 +667,21 @@
     },
     "gateway-realm": {
       "badge": "anonymous",
-      "vendor": "Vendor unknown; candidates Technicolor / ADB",
+      "vendor": "Vendor unresolved; candidates Sercomm, Technicolor, ADB",
       "role": "CPE CR",
       "findings": [
         "The port-7170 slice is associated with TIM. Technicolor and ADB remain candidates; the inspected image does not close attribution.",
-        "UK:1024 and Canada:10001 research populations share the realm. They are separate query scopes; TIM:7170 component attribution remains open."
+        "UK:1024 and Canada:10001 research populations share the realm. They are separate query scopes; TIM:7170 component attribution remains open.",
+        "The response follows the layout of the inspected Sercomm RV6699 client, including the keep-alive header and the trailing Content-length. The HTTP version differs, so the link remains a hypothesis."
       ],
       "anomalies": [
         "Response evidence does not establish a hardware model or exploitability."
       ],
       "sources": [
+        {
+          "file": "FINGERPRINTS.md",
+          "anchor": "sercomm-response-layout"
+        },
         {
           "file": "FINGERPRINTS.md",
           "anchor": "gateway-port-scopes"
@@ -668,10 +704,15 @@
       "vendor": "Telecom Italia (operator)",
       "role": "CPE CR",
       "findings": [
-        "Identified by the named authentication realm; counts describe the exact registry query."
+        "Identified by the named authentication realm; counts describe the exact registry query.",
+        "The response layout matches the inspected Sercomm clients. This links the software; the maker of the TIM devices is not established."
       ],
       "anomalies": [],
       "sources": [
+        {
+          "file": "FINGERPRINTS.md",
+          "anchor": "sercomm-response-layout"
+        },
         {
           "file": "NOTES.md"
         },
@@ -683,7 +724,13 @@
           "file": "METHOD.md"
         }
       ],
-      "query_kind": "signature"
+      "query_kind": "signature",
+      "overlaps": [
+        {
+          "with": "sercomm-cpe-authentication",
+          "kind": "Same Sercomm response layout"
+        }
+      ]
     },
     "nettyserver": {
       "badge": "hypothesis",
@@ -740,9 +787,14 @@
       "role": "CPE CR",
       "findings": [
         "opaque per-device",
-        "When a response matches both, prefer the specific realm as its primary label and retain gSOAP as toolkit evidence; aggregate query counts still overlap."
+        "When a response matches both, prefer the specific realm as its primary label and retain gSOAP as toolkit evidence; aggregate query counts still overlap.",
+        "Public Realtek SDK sources define the realm realtek.com.tw and limit gSOAP’s challenge to qop=\"auth\". Both details match the observed response."
       ],
       "sources": [
+        {
+          "file": "FINGERPRINTS.md",
+          "anchor": "gsoap-digest-layout"
+        },
         {
           "file": "NOTES.md"
         },
@@ -765,9 +817,14 @@
       "vendor": "Korea Telecom",
       "role": "CPE CR",
       "findings": [
-        "Korean port-7547 totals greatly exceed named signature counts. Missing indexed authentication headers do not establish silence, filtering or a device implementation."
+        "Korean port-7547 totals greatly exceed named signature counts. Missing indexed authentication headers do not establish silence, filtering or a device implementation.",
+        "Saved qacafe and ktcems.com responses share one layout: 401 Authorization Required, Content-Length first and a 16-character hexadecimal nonce. Both lines are concentrated in Korea Telecom networks, so a shared client is the likely explanation."
       ],
       "sources": [
+        {
+          "file": "FINGERPRINTS.md",
+          "anchor": "kt-shared-layout"
+        },
         {
           "file": "CROSS-INDEX.md",
           "anchor": "follow-ups"
@@ -808,13 +865,17 @@
       "query_parent": "gsoap-park"
     },
     "qacafe-cdrouter-test-realm": {
-      "badge": "proven",
-      "vendor": "QA Cafe CDRouter",
-      "role": "Test tool in production",
+      "badge": "class",
+      "vendor": "Korea Telecom networks; realm names a test tool",
+      "role": "CPE CR",
       "anomalies": [
         "Test-tool realm on production CPE in KR"
       ],
       "sources": [
+        {
+          "file": "FINGERPRINTS.md",
+          "anchor": "kt-shared-layout"
+        },
         {
           "file": "NOTES.md"
         },
@@ -827,17 +888,33 @@
         }
       ],
       "query_kind": "signature",
-      "findings": []
+      "findings": [
+        "Saved qacafe and ktcems.com responses share one layout: 401 Authorization Required, Content-Length first and a 16-character hexadecimal nonce. Both lines are concentrated in Korea Telecom networks, so a shared client is the likely explanation.",
+        "The realm text does not show that CDRouter runs on these devices."
+      ],
+      "overlaps": [
+        {
+          "with": "kt-cems",
+          "kind": "Same response layout and operator network"
+        }
+      ]
     },
     "cwmpd-tr069agent": {
       "badge": "proven",
-      "vendor": "Intel UGW",
+      "vendor": "netcwmp-derived agent; device OEM unknown",
       "role": "CPE CR",
       "findings": [
-        "Identified by the named authentication realm; counts describe the exact registry query."
+        "Identified by the named authentication realm; counts describe the exact registry query.",
+        "The realm cwmpd, the Server value TR069Agent and one of the two observed parameter orders match the public netcwmp source. Deployed responses add commas, so these devices run modified builds.",
+        "CWMP-Agent and TR069Agent are two responses from one source file. The two queries describe one code family, so their counts must not be added.",
+        "The earlier Intel UGW label had no public evidence and has been withdrawn."
       ],
       "anomalies": [],
       "sources": [
+        {
+          "file": "FINGERPRINTS.md",
+          "anchor": "netcwmp-lineage"
+        },
         {
           "file": "NOTES.md"
         },
@@ -849,11 +926,17 @@
           "file": "METHOD.md"
         }
       ],
-      "query_kind": "signature"
+      "query_kind": "signature",
+      "overlaps": [
+        {
+          "with": "cwmp-agent-orange-tunisie",
+          "kind": "Same netcwmp code family"
+        }
+      ]
     },
     "cwmp-agent-orange-tunisie": {
       "badge": "proven",
-      "vendor": "Orange Tunisie (operator)",
+      "vendor": "netcwmp (open source); device OEM unknown",
       "role": "CPE CR",
       "anomalies": [
         "49-country profile: TN 13.6k, HK 2k, US 0.5k and UG; not limited to Tunisia",
@@ -861,6 +944,10 @@
         "HKT/PCCW HK: 1.7k on port 5400 with byte-identical banners; shared OEM component across unrelated operators"
       ],
       "sources": [
+        {
+          "file": "FINGERPRINTS.md",
+          "anchor": "netcwmp-lineage"
+        },
         {
           "file": "NOTES.md"
         },
@@ -873,7 +960,10 @@
         }
       ],
       "query_kind": "signature",
-      "findings": []
+      "findings": [
+        "The status line and headers of the HTTP 400 response, including Server: CWMP-Agent, are identical to the template in the public netcwmp source. This explains the same bytes in unrelated operator networks.",
+        "CWMP-Agent and TR069Agent are two responses from one source file. The two queries describe one code family, so their counts must not be added."
+      ]
     },
     "acssimtool": {
       "badge": "class",
@@ -904,12 +994,17 @@
     },
     "arris-cpe-authentication": {
       "badge": "proven",
-      "vendor": "Arris",
+      "vendor": "Arris (explicit realm)",
       "role": "CPE CR",
       "findings": [
-        "Third Charter platform"
+        "Third Charter platform",
+        "The response layout matches the inspected Sercomm clients. The realm names Arris; the maker of the hardware needs separate evidence."
       ],
       "sources": [
+        {
+          "file": "FINGERPRINTS.md",
+          "anchor": "sercomm-response-layout"
+        },
         {
           "file": "NOTES.md"
         },
@@ -921,7 +1016,13 @@
           "file": "METHOD.md"
         }
       ],
-      "query_kind": "signature"
+      "query_kind": "signature",
+      "overlaps": [
+        {
+          "with": "sercomm-cpe-authentication",
+          "kind": "Same Sercomm response layout"
+        }
+      ]
     },
     "gsoap-service-realm": {
       "badge": "class",
@@ -1294,13 +1395,18 @@
     },
     "decimal-nonce-class": {
       "badge": "class",
-      "vendor": "—",
+      "vendor": "Sercomm response layout; device OEM unresolved",
       "role": "Authentication response class",
       "findings": [
-        "Decimal authentication-response pattern; a response class, not a vendor attribution."
+        "Decimal authentication-response pattern; a response class, not a vendor attribution.",
+        "Eleven responses in a 300-record sample from 8 October 2026 share this layout: eight name Sercomm, two use the realm Authentication in the UAE and one names Arris. The layout matches two inspected Sercomm clients."
       ],
       "anomalies": [],
       "sources": [
+        {
+          "file": "FINGERPRINTS.md",
+          "anchor": "sercomm-response-layout"
+        },
         {
           "file": "NOTES.md"
         },
@@ -1312,7 +1418,13 @@
           "file": "METHOD.md"
         }
       ],
-      "query_kind": "signature"
+      "query_kind": "signature",
+      "overlaps": [
+        {
+          "with": "sercomm-cpe-authentication",
+          "kind": "Same Sercomm response layout"
+        }
+      ]
     },
     "mini-web-server-1-0-zte-corp": {
       "badge": "proven",
@@ -1343,12 +1455,17 @@
       "findings": [
         "Unattributed lowercase Server header with an uppercase date; observed on ports 7547, 7548 and 8069.",
         "Research dated 2026-10-10: Lanet (UA), Hsin Yeong An Cable (TW), VIPTURBO (BR), Cool Ideas (ZA), A1 (BY). Operator distribution does not identify the manufacturer.",
-        "No web interface was found in 12 inspected host records; a separate check of 25 records found no Ruijie markers. These negative results are sample-limited; the inspected RDK/HoneyThing matches do not establish attribution. Source: ACS-HUNT.md, round 3."
+        "No web interface was found in 12 inspected host records; a separate check of 25 records found no Ruijie markers. These negative results are sample-limited; the inspected RDK/HoneyThing matches do not establish attribution. Source: ACS-HUNT.md, round 3.",
+        "On 11 December 2026 Taiwan held 10,181 of 93,693 matches (11%), behind Brazil, Ukraine and South Africa. Results covered 90 countries, which does not support a Taiwanese vendor hypothesis."
       ],
       "anomalies": [
         "The service role is not confirmed; a 404 response alone does not distinguish CPE from ACS."
       ],
       "sources": [
+        {
+          "file": "ACS-HUNT.md",
+          "anchor": "cwmp-server-december"
+        },
         {
           "file": "ACS-HUNT.md"
         },

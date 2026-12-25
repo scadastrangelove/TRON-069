@@ -93,7 +93,7 @@
       "lines": [
         "igdauthentication"
       ],
-      "reviewed_at": "2026-10-16",
+      "reviewed_at": "2026-12-26",
       "summary": {
         "en": "The public ZyXEL VMG1312-B10A binary matches the realm, challenge parameter order and fixed opaque marker. This anchors the shared software component.",
         "ru": "Публичный бинарник ZyXEL VMG1312-B10A совпадает по realm, порядку параметров challenge и фиксированному opaque-маркеру. Это опорный образец общего программного компонента.",
@@ -104,6 +104,10 @@
         {
           "file": "DEANON-IGDAUTH.md",
           "anchor": "public-evidence"
+        },
+        {
+          "file": "DEANON-IGDAUTH.md",
+          "anchor": "three-build-comparison"
         }
       ],
       "artifacts": [
@@ -115,6 +119,23 @@
           "marker": "IgdAuthentication @ 0x40550; opaque @ 0x4018c; challenge @ 0x401ac",
           "sha256": "dc327b502d6077638c1c2d46a71a17ba35101104f1068fe79c513e6375f02602",
           "version": "1.00(AAJZ.14)C0"
+        },
+        {
+          "title": "ZyXEL C1000Z · tr69c",
+          "kind": "firmware",
+          "url": "https://github.com/pyrovski/zyxel-c1000z-firmware/blob/c791ef191a54965e56e46f03c1f150c2891eb6c8/userspace/private/apps/tr69c/tr69c_963268GW_save",
+          "commit": "c791ef191a54965e56e46f03c1f150c2891eb6c8",
+          "marker": "opaque marker @ 0x3928c; challenge @ 0x392ac; IgdAuthentication @ 0x395f8",
+          "sha256": "3f1419b79cfcef79cbb67c6bb25aaa49b20c24bed37a25c985259549f48a7089"
+        },
+        {
+          "title": "ZyXEL C1100Z · tr69c",
+          "kind": "firmware",
+          "url": "https://github.com/bwbryant1/CTL_C1100Z/blob/e4accfd59826698ac1c07b8014fb3eaa55474e5c/consumer/CZW002-4.12.009.0/userspace/private/apps/tr69c/tr69c_DSL-491GNU-B1B_CTLK_save",
+          "commit": "e4accfd59826698ac1c07b8014fb3eaa55474e5c",
+          "version": "CZW002-4.12.009.0",
+          "marker": "opaque marker @ 0x3d1a8; challenge @ 0x3d1c8; IgdAuthentication @ 0x3d558",
+          "sha256": "0e07eebf88297200aa8e22cd706fc988b3522535e572c929a4ef7aa17bbf5f4f"
         }
       ]
     },
@@ -255,6 +276,75 @@
           "version": "1.2.0 Build 220112",
           "marker": "tr069 http server @ 0x17e48; Vary: accept-language @ 0x17ef4; Accept-Ranges: bytes @ 0x17f0b",
           "sha256": "20989d127a9bccfeea3adecfa2b939a84141d192cb248483faa550c1d4a8e107"
+        }
+      ]
+    },
+    {
+      "id": "netcwmp",
+      "title": "netcwmp (open-source CWMP client)",
+      "lines": [
+        "cwmpd-tr069agent",
+        "cwmp-agent-orange-tunisie"
+      ],
+      "reviewed_at": "2026-12-26",
+      "summary": {
+        "en": "One public source file contains the CWMP-Agent 400 response, the TR069Agent 401 response and the default realm cwmpd. The 400 headers are identical on deployed devices; the 401 has been modified there.",
+        "ru": "В одном открытом исходном файле находятся ответ 400 с CWMP-Agent, ответ 401 с TR069Agent и realm cwmpd по умолчанию. Заголовки ответа 400 на устройствах полностью совпадают, ответ 401 там изменён.",
+        "es": "Un único archivo fuente público contiene la respuesta 400 con CWMP-Agent, la 401 con TR069Agent y el realm predeterminado cwmpd. Las cabeceras 400 son idénticas en los dispositivos desplegados; la respuesta 401 se modificó.",
+        "zh": "同一公开源文件包含 CWMP-Agent 的 400 响应、TR069Agent 的 401 响应和默认 realm cwmpd。实际设备的 400 响应头完全一致，401 响应则经过修改。"
+      },
+      "sources": [
+        {
+          "file": "FINGERPRINTS.md",
+          "anchor": "netcwmp-lineage"
+        }
+      ],
+      "artifacts": [
+        {
+          "title": "netcwmp · cwmpd/src/httpd.c",
+          "kind": "code",
+          "url": "https://github.com/netcwmp/netcwmp/blob/c0f7cb0d9ebf7178f96c705741ac137d6c9ba16f/cwmpd/src/httpd.c#L35-L42",
+          "commit": "c0f7cb0d9ebf7178f96c705741ac137d6c9ba16f",
+          "marker": "AuthRealm = \"cwmpd\"; Server: CWMP-Agent; Server: TR069Agent",
+          "sha256": "6c56ed4959007e142277c1e7d212e093e0b07cb5f8ca90da4eca1a88d50d8ad1"
+        }
+      ]
+    },
+    {
+      "id": "realtek-sdk-cwmp",
+      "title": "Realtek SDK · CWMP client on gSOAP",
+      "lines": [
+        "realtek-sdk"
+      ],
+      "reviewed_at": "2026-12-26",
+      "summary": {
+        "en": "Public Realtek SDK trees define the realm realtek.com.tw and contain a gSOAP Digest plugin changed to qop=\"auth\". The observed response has both.",
+        "ru": "В открытых деревьях Realtek SDK задан realm realtek.com.tw, а плагин Digest из gSOAP изменён на qop=\"auth\". В наблюдаемом ответе есть и то и другое.",
+        "es": "Los árboles públicos del SDK de Realtek definen el realm realtek.com.tw e incluyen un complemento Digest de gSOAP modificado a qop=\"auth\". La respuesta observada tiene ambos rasgos.",
+        "zh": "公开的 Realtek SDK 源码树定义了 realm realtek.com.tw，并包含改为 qop=\"auth\" 的 gSOAP Digest 插件。观测到的响应同时具备这两个特征。"
+      },
+      "sources": [
+        {
+          "file": "FINGERPRINTS.md",
+          "anchor": "gsoap-digest-layout"
+        }
+      ],
+      "artifacts": [
+        {
+          "title": "Realtek rtl819x SDK · porting.c",
+          "kind": "code",
+          "url": "https://github.com/vankel/rtl819x-SDK/blob/09d81d0b4aeb089064563a9457f356ecddb6f3b9/rtl819x/users/cwmp-tr069_v2/cwmpClient/porting.c#L30",
+          "commit": "09d81d0b4aeb089064563a9457f356ecddb6f3b9",
+          "marker": "CWMP_HTTP_REALM \"realtek.com.tw\"",
+          "sha256": "6e337517a964a3d53114398d53bd6591e38e4b83d1303b3710da2b4f64a45676"
+        },
+        {
+          "title": "Realtek rtl819x SDK · gSOAP httpda.c",
+          "kind": "code",
+          "url": "https://github.com/vankel/rtl819x-SDK/blob/09d81d0b4aeb089064563a9457f356ecddb6f3b9/rtl819x/users/cwmp-tr069_v2/gsoaplib/soapcpp2/plugin/httpda.c#L282",
+          "commit": "09d81d0b4aeb089064563a9457f356ecddb6f3b9",
+          "marker": "Digest realm=\"%s\", qop=\"auth\", nonce=\"%s\", opaque=\"%s\"",
+          "sha256": "4842682c23417d58f9dadbc49ae4321eb842767409975efa5d8fa508979e6bd0"
         }
       ]
     }

@@ -40,6 +40,29 @@ The binary also references `cmsLog_init` and the CMS libraries
 `libcms_msg.so`, `libcms_util.so`, `libcms_boardctl.so` and `libcms_core.so`,
 consistent with its placement in the Broadcom CMS client tree.
 
+<a id="three-build-comparison"></a>
+## Three ZyXEL builds compared
+
+Reviewed 26 December 2026. Two more public trees contain a `tr69c` build with
+the same challenge format, fixed opaque marker and realm. The hashes and
+offsets below were computed from local copies whose Git object IDs match the
+linked files.
+
+| Build | Public file | Size | SHA-256 | Opaque / challenge / realm offset |
+| --- | --- | ---: | --- | --- |
+| VMG1312-B10A | [Olipro/VMG1312-B10A](https://github.com/Olipro/VMG1312-B10A/blob/9ae84bc248340f0cb3fb349afffd95a9939a0f02/userspace/private/apps/tr69c/tr69c_VMG1312-B10A_save) | 682,572 | `dc327b502d6077638c1c2d46a71a17ba35101104f1068fe79c513e6375f02602` | `0x4018c` / `0x401ac` / `0x40550` |
+| C1000Z | [pyrovski/zyxel-c1000z-firmware](https://github.com/pyrovski/zyxel-c1000z-firmware/blob/c791ef191a54965e56e46f03c1f150c2891eb6c8/userspace/private/apps/tr69c/tr69c_963268GW_save) | 597,920 | `3f1419b79cfcef79cbb67c6bb25aaa49b20c24bed37a25c985259549f48a7089` | `0x3928c` / `0x392ac` / `0x395f8` |
+| C1100Z | [bwbryant1/CTL_C1100Z](https://github.com/bwbryant1/CTL_C1100Z/blob/e4accfd59826698ac1c07b8014fb3eaa55474e5c/consumer/CZW002-4.12.009.0/userspace/private/apps/tr69c/tr69c_DSL-491GNU-B1B_CTLK_save) | 679,184 | `0e07eebf88297200aa8e22cd706fc988b3522535e572c929a4ef7aa17bbf5f4f` | `0x3d1a8` / `0x3d1c8` / `0x3d558` |
+
+These are three different files with one response template. All three devices
+are ZyXEL models on a Broadcom platform, so the comparison strengthens the
+component link and says nothing about other manufacturers.
+
+Sky SR102 had been reported as a fourth carrier. The `tr69c` directory of the
+[public repository](https://github.com/mattmattandmatt/sky-sr102-router/tree/b5c1ccff1cb99b48fed3e75d2a674a656a224375)
+we checked contains only a 25-byte Makefile. It neither confirms nor excludes
+the report.
+
 ## Atlas interpretation
 
 The [13 October Shodan record](data/mapdata/snapshot-20261013-160503/igdauthentication.json)

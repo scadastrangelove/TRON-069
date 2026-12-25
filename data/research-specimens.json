@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-11-21",
+  "reviewed_at": "2026-12-26",
   "items": [
     {
       "id": "tplink-vr1600v-v2",
@@ -85,7 +85,7 @@
         "cpe-server-1-0"
       ],
       "version": "V1.1.20P3N4D / V9.0.11P1N36",
-      "reviewed_at": "2026-11-11",
+      "reviewed_at": "2026-12-26",
       "summary": {
         "en": "Two inspected generations contain cpe@zte.com and default CR port 58000. The separate search for the TR069 Client brand was negative in these artifacts. Both results can hold for the same firmware.",
         "ru": "В двух изученных поколениях найдены cpe@zte.com и порт CR 58000 по умолчанию. Отдельный поиск бренда TR069 Client в этих файлах дал отрицательный результат. Оба результата относятся к одним образцам.",
@@ -93,6 +93,10 @@
         "zh": "两代受检固件包含 cpe@zte.com 及默认 CR 端口 58000。在这些文件中另行搜索 TR069 Client 品牌未找到匹配。同一固件可同时具有这两种结果。"
       },
       "sources": [
+        {
+          "file": "FINGERPRINTS.md",
+          "anchor": "zte-status-line"
+        },
         {
           "file": "NOTES.md",
           "anchor": "section-9.31"
@@ -106,11 +110,19 @@
         }
       ],
       "missing": [
-        "source",
-        "hash"
+        "source"
       ],
       "artifact_refs": [],
-      "files": []
+      "files": [
+        {
+          "name": "V1.1.20P3N4D/httpd",
+          "sha256": "3be6b7b52b74f6dfde40349247aa192df80eefad17a95037cf1ebfd601a5438b"
+        },
+        {
+          "name": "V9.0.11P1N36/httpd",
+          "sha256": "32c46786a1dcc545a90a828a55483eb88bb9034fe0d9b4185da8b416e6ea4109"
+        }
+      ]
     },
     {
       "id": "huawei-hg8145v5",
@@ -326,19 +338,23 @@
       "title": "ZyXEL C1000Z · CenturyLink",
       "kind": "binary",
       "status": "matched",
-      "verification": "documented",
+      "verification": "reproduced",
       "lines": [
         "igdauthentication"
       ],
       "version": null,
-      "reviewed_at": "2026-11-11",
+      "reviewed_at": "2026-12-26",
       "summary": {
-        "en": "The reviewed tree contains Broadcom CMS tr69c alongside WPS Monitor. The reported identical CR-template comparison still needs exact binary hashes and public revisions.",
-        "ru": "В изученном дереве присутствуют Broadcom CMS tr69c и WPS Monitor. Для сообщения об идентичном CR-шаблоне ещё нужны точные хеши бинарников и публичные ревизии.",
-        "es": "El árbol revisado contiene Broadcom CMS tr69c y WPS Monitor. La comparación informada de plantillas CR idénticas aún necesita hashes binarios y revisiones públicas exactos.",
-        "zh": "所检查的固件树同时含有 Broadcom CMS tr69c 与 WPS Monitor。已报告的相同 CR 模板对比仍需确切二进制哈希及公开版本。"
+        "en": "The tr69c client from the public C1000Z tree has the same challenge format, opaque marker and realm as VMG1312-B10A. The tree also contains WPS Monitor.",
+        "ru": "В клиенте tr69c из открытого дерева C1000Z те же формат запроса аутентификации, маркер opaque и realm, что и в VMG1312-B10A. В дереве также есть WPS Monitor.",
+        "es": "El cliente tr69c del árbol público de C1000Z tiene el mismo formato de desafío, marcador opaque y realm que VMG1312-B10A. El árbol contiene además WPS Monitor.",
+        "zh": "公开的 C1000Z 源码树中的 tr69c 客户端，其质询格式、opaque 标记和 realm 均与 VMG1312-B10A 相同。该源码树还包含 WPS Monitor。"
       },
       "sources": [
+        {
+          "file": "DEANON-IGDAUTH.md",
+          "anchor": "three-build-comparison"
+        },
         {
           "file": "NOTES.md",
           "anchor": "section-9.44"
@@ -349,12 +365,14 @@
         }
       ],
       "missing": [
-        "source",
-        "version",
-        "hash",
-        "template"
+        "version"
       ],
-      "artifact_refs": [],
+      "artifact_refs": [
+        {
+          "attribution": "broadcom-cms-tr69c",
+          "title": "ZyXEL C1000Z · tr69c"
+        }
+      ],
       "files": []
     },
     {
@@ -362,19 +380,23 @@
       "title": "ZyXEL C1100Z · CenturyLink",
       "kind": "binary",
       "status": "matched",
-      "verification": "documented",
+      "verification": "reproduced",
       "lines": [
         "igdauthentication"
       ],
-      "version": null,
-      "reviewed_at": "2026-11-11",
+      "version": "CZW002-4.12.009.0",
+      "reviewed_at": "2026-12-26",
       "summary": {
-        "en": "The reviewed tree contains Broadcom CMS tr69c alongside WPS Monitor. The reported identical CR-template comparison still needs exact binary hashes and public revisions.",
-        "ru": "В изученном дереве присутствуют Broadcom CMS tr69c и WPS Monitor. Для сообщения об идентичном CR-шаблоне ещё нужны точные хеши бинарников и публичные ревизии.",
-        "es": "El árbol revisado contiene Broadcom CMS tr69c y WPS Monitor. La comparación informada de plantillas CR idénticas aún necesita hashes binarios y revisiones públicas exactos.",
-        "zh": "所检查的固件树同时含有 Broadcom CMS tr69c 与 WPS Monitor。已报告的相同 CR 模板对比仍需确切二进制哈希及公开版本。"
+        "en": "The tr69c client from the public C1100Z tree has the same challenge format, opaque marker and realm as VMG1312-B10A. The tree also contains WPS Monitor.",
+        "ru": "В клиенте tr69c из открытого дерева C1100Z те же формат запроса аутентификации, маркер opaque и realm, что и в VMG1312-B10A. В дереве также есть WPS Monitor.",
+        "es": "El cliente tr69c del árbol público de C1100Z tiene el mismo formato de desafío, marcador opaque y realm que VMG1312-B10A. El árbol contiene además WPS Monitor.",
+        "zh": "公开的 C1100Z 源码树中的 tr69c 客户端，其质询格式、opaque 标记和 realm 均与 VMG1312-B10A 相同。该源码树还包含 WPS Monitor。"
       },
       "sources": [
+        {
+          "file": "DEANON-IGDAUTH.md",
+          "anchor": "three-build-comparison"
+        },
         {
           "file": "NOTES.md",
           "anchor": "section-9.44"
@@ -384,13 +406,13 @@
           "anchor": "specimen-review-20261111"
         }
       ],
-      "missing": [
-        "source",
-        "version",
-        "hash",
-        "template"
+      "missing": [],
+      "artifact_refs": [
+        {
+          "attribution": "broadcom-cms-tr69c",
+          "title": "ZyXEL C1100Z · tr69c"
+        }
       ],
-      "artifact_refs": [],
       "files": []
     },
     {
@@ -403,14 +425,18 @@
         "igdauthentication"
       ],
       "version": null,
-      "reviewed_at": "2026-11-11",
+      "reviewed_at": "2026-12-26",
       "summary": {
-        "en": "Reported as an additional carrier in the tr69c cross-comparison. The matching binary, revision and response template have not yet been supplied in the public evidence bundle.",
-        "ru": "Заявлен как дополнительный носитель в кросс-сверке tr69c. Совпавший бинарник, ревизия и шаблон ответа пока не представлены в публичном наборе доказательств.",
-        "es": "Se informó como portador adicional en la comparación de tr69c. El binario coincidente, la revisión y la plantilla de respuesta aún no figuran en la evidencia pública.",
-        "zh": "报告称其是 tr69c 交叉对比中的另一载体。对应二进制、版本及响应模板尚未纳入公开证据包。"
+        "en": "Reported as another tr69c carrier. The tr69c directory in the public repository we checked holds only a short Makefile, so the report cannot be confirmed from it. A client binary is still needed.",
+        "ru": "Заявлен как ещё один носитель tr69c. В проверенном открытом репозитории каталог tr69c содержит только короткий Makefile, поэтому подтвердить это по нему нельзя. Нужен бинарник клиента.",
+        "es": "Se informó como otro portador de tr69c. En el repositorio público revisado, el directorio tr69c solo contiene un Makefile breve, por lo que no permite confirmarlo. Aún falta un binario del cliente.",
+        "zh": "曾有报告称其也使用 tr69c。我们检查的公开仓库中，tr69c 目录只有一个简短的 Makefile，无法据此确认。仍需客户端二进制文件。"
       },
       "sources": [
+        {
+          "file": "DEANON-IGDAUTH.md",
+          "anchor": "three-build-comparison"
+        },
         {
           "file": "FINGERPRINTS.md",
           "anchor": "specimen-review-20261111"
@@ -529,20 +555,27 @@
       "title": "Sercomm RV6699 v4-RT",
       "version": null,
       "kind": "binary",
-      "status": "negative",
+      "status": "matched",
       "verification": "documented",
       "lines": [
         "sercomm-cpe-authentication",
+        "ti-cpe-authentication",
+        "arris-cpe-authentication",
+        "gateway-realm",
         "tr069-client"
       ],
-      "reviewed_at": "2026-11-21",
+      "reviewed_at": "2026-12-26",
       "summary": {
-        "ru": "В извлечённом cwmp (485 132 байта) поиск точных ASCII-строк Sercomm CPE Authentication и TR069 Client дал ноль совпадений. Проверен только этот исполняемый файл.",
-        "en": "An exact ASCII search of the 485,132-byte cwmp executable found neither Sercomm CPE Authentication nor TR069 Client. This check covers that file only.",
-        "es": "La búsqueda literal en ASCII en el ejecutable cwmp de 485 132 bytes no encontró Sercomm CPE Authentication ni TR069 Client. La comprobación abarca solo este archivo.",
-        "zh": "在 485,132 字节的 cwmp 可执行文件中，按 ASCII 精确检索未发现 Sercomm CPE Authentication 或 TR069 Client。本次检查仅涵盖该文件。"
+        "en": "The cwmp client builds the response layout seen with the Sercomm, TIM and Arris realms. The literals Sercomm CPE Authentication and TR069 Client are absent from this file; the realm comes from configuration.",
+        "ru": "Клиент cwmp собирает ответ по шаблону, который наблюдается с realm Sercomm, TIM и Arris. Строк Sercomm CPE Authentication и TR069 Client в этом файле нет, realm берётся из конфигурации.",
+        "es": "El cliente cwmp genera el formato de respuesta observado con los realms de Sercomm, TIM y Arris. El archivo no contiene los literales Sercomm CPE Authentication ni TR069 Client; el realm procede de la configuración.",
+        "zh": "该 cwmp 客户端生成的响应格式，与 Sercomm、TIM 和 Arris realm 的响应一致。文件中没有 Sercomm CPE Authentication 或 TR069 Client 字符串，realm 来自配置。"
       },
       "sources": [
+        {
+          "file": "FINGERPRINTS.md",
+          "anchor": "sercomm-response-layout"
+        },
         {
           "file": "FINGERPRINTS.md",
           "anchor": "sample-literal-checks-20261121"
@@ -561,24 +594,64 @@
       ]
     },
     {
+      "id": "sercomm-rv6688v2-mts",
+      "title": "Sercomm RV6688v2 · MTS",
+      "version": "RV6688v2-MTS-3346",
+      "kind": "binary",
+      "status": "matched",
+      "verification": "documented",
+      "lines": [
+        "sercomm-cpe-authentication",
+        "ti-cpe-authentication",
+        "arris-cpe-authentication"
+      ],
+      "reviewed_at": "2026-12-26",
+      "summary": {
+        "en": "The 478,756-byte cwmp client contains the HTTP/1.0 header template and the Digest format used by the Sercomm, TIM and Arris responses. It does not name the maker of the TIM or Charter devices.",
+        "ru": "В клиенте cwmp (478 756 байт) есть шаблон заголовков HTTP/1.0 и формат Digest, которые видны в ответах Sercomm, TIM и Arris. Производителя устройств TIM и Charter этот файл не устанавливает.",
+        "es": "El cliente cwmp de 478.756 bytes contiene la plantilla de cabeceras HTTP/1.0 y el formato Digest de las respuestas Sercomm, TIM y Arris. No identifica al fabricante de los dispositivos de TIM o Charter.",
+        "zh": "478,756 字节的 cwmp 客户端包含 Sercomm、TIM 和 Arris 响应所用的 HTTP/1.0 响应头模板及 Digest 格式。它不能说明 TIM 或 Charter 设备由谁制造。"
+      },
+      "sources": [
+        {
+          "file": "FINGERPRINTS.md",
+          "anchor": "sercomm-response-layout"
+        }
+      ],
+      "missing": [
+        "source"
+      ],
+      "artifact_refs": [],
+      "files": [
+        {
+          "name": "cwmp",
+          "sha256": "fed4b53c3089d869f576f773b2f42253edd435a7323725e238068dc6e10fbab3"
+        }
+      ]
+    },
+    {
       "id": "zte-f670l-p1n40-cspd",
       "title": "ZTE F670L · V9.0.11P1N40",
       "version": "V9.0.11P1N40",
       "kind": "binary",
-      "status": "negative",
+      "status": "matched",
       "verification": "documented",
       "lines": [
         "zte",
         "cpe-server-1-0"
       ],
-      "reviewed_at": "2026-11-21",
+      "reviewed_at": "2026-12-26",
       "summary": {
-        "ru": "В ARM-бинарнике cspd этой сборки точный поиск ASCII-строк cpe@zte.com и CPE-SERVER/1.0 дал ноль совпадений. Ранее проверенные образы P3N4D и P1N36 описаны отдельно.",
-        "en": "An exact ASCII search of this build’s ARM cspd executable found neither cpe@zte.com nor CPE-SERVER/1.0. The inventory records the earlier P3N4D and P1N36 images separately.",
-        "es": "La búsqueda literal en ASCII en el ejecutable ARM cspd de esta versión no encontró cpe@zte.com ni CPE-SERVER/1.0. Las imágenes P3N4D y P1N36 tienen una ficha aparte.",
-        "zh": "在此版本的 ARM cspd 可执行文件中，按 ASCII 精确检索未发现 cpe@zte.com 或 CPE-SERVER/1.0。之前检查的 P3N4D 和 P1N36 镜像单独记录。"
+        "en": "The httpd executable of this build contains cpe@zte.com and CPE-SERVER/1.0. Its cspd executable contains neither string; the November search covered cspd only.",
+        "ru": "В файле httpd этой сборки есть cpe@zte.com и CPE-SERVER/1.0. В cspd нет ни одной из этих строк; ноябрьский поиск охватывал только cspd.",
+        "es": "El ejecutable httpd de esta compilación contiene cpe@zte.com y CPE-SERVER/1.0. El ejecutable cspd no contiene ninguna de las dos cadenas; la búsqueda de noviembre solo abarcó cspd.",
+        "zh": "此版本的 httpd 可执行文件包含 cpe@zte.com 和 CPE-SERVER/1.0。cspd 中两者均不存在；11 月的检索仅涵盖 cspd。"
       },
       "sources": [
+        {
+          "file": "FINGERPRINTS.md",
+          "anchor": "zte-status-line"
+        },
         {
           "file": "FINGERPRINTS.md",
           "anchor": "sample-literal-checks-20261121"
@@ -592,6 +665,10 @@
         {
           "name": "cspd",
           "sha256": "267912935920f3252cc77e431876b39ca29ffa2c871a773fcbdd1f18f4bc2a0d"
+        },
+        {
+          "name": "httpd",
+          "sha256": "4ebc140ecc3458fb8fc0e1ca7c8165a52e70648c37bff66125949c0ebd820398"
         }
       ]
     },

@@ -266,6 +266,7 @@ exports, operational logs and restricted probe packages are not distributed.
 - [DEANON-IGDAUTH.md](DEANON-IGDAUTH.md): Broadcom CMS tr69c attribution, pinned binary evidence and hash.
 - [CROSS-INDEX.md](CROSS-INDEX.md): separately dated FOFA/Shodan comparison and query scopes.
 - [FINGERPRINTS.md](FINGERPRINTS.md): passive markers and authorized active research results.
+- [FINGERPRINT-HYPOTHESES.md](FINGERPRINT-HYPOTHESES.md): ranked review of open attribution questions.
 - [NOTES.md](NOTES.md): public research chronology and corrections.
 - [DEANON-TR069CLIENT.md](DEANON-TR069CLIENT.md): component lineage and attribution limits.
 - [DEANON-HUAWEI-CR.md](DEANON-HUAWEI-CR.md): authentication and port/operator slices.

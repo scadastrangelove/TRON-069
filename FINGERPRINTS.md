@@ -1,6 +1,6 @@
 # Passive and active fingerprinting
 
-Public research edition, updated 15 October 2026. Fingerprints describe response behavior
+Public research edition, updated 26 December 2026. Fingerprints describe response behavior
 and implementation families. They are not vulnerability tests or affected-device
 counts. The shipped collector reads Shodan Count; it does not perform these active
 experiments. The separate probe implementation is not included.
@@ -243,6 +243,8 @@ processes and configuration files can supply the strings seen on the wire.
 
 The [specimen inventory](SPECIMENS.md) records the SHA-256 for each file.
 The P1N40 check concerns a different build from the earlier F670L P1N36 image.
+Later results: the [Sercomm response template](#sercomm-response-layout) and the
+[P1N40 `httpd` check](#zte-status-line), both added on 26 December.
 
 <a id="archer-vr-three-builds"></a>
 ## Works Systems HTTP markers in three Archer VR builds
@@ -262,3 +264,167 @@ to the exact archives and record the SHA-256 of the extracted executable.
 The GPL distribution can include other TR-069 clients from the chipset SDK.
 Attribution here follows the executable extracted from the distributed firmware.
 The three builds share a single registry query.
+
+<a id="netcwmp-lineage"></a>
+## CWMP-Agent and TR069Agent: one netcwmp source file
+
+Reviewed 26 December 2026. The `CWMP-Agent` and `cwmpd / TR069Agent` lines were
+separate, and the second was labelled Intel UGW. Both responses are defined in
+one file of the open-source CWMP client netcwmp,
+[`cwmpd/src/httpd.c`](https://github.com/netcwmp/netcwmp/blob/c0f7cb0d9ebf7178f96c705741ac137d6c9ba16f/cwmpd/src/httpd.c#L35-L42)
+(SHA-256 `6c56ed4959007e142277c1e7d212e093e0b07cb5f8ca90da4eca1a88d50d8ad1`).
+
+| Source element | Observed response | Result |
+| --- | --- | --- |
+| Line 35: default realm `cwmpd` | `realm="cwmpd"` | Same |
+| Line 41: 400 response with `Server: CWMP-Agent`, `Connection: close`, `Content-Length: 5` | Orange Tunisie and HKT responses | Status line and headers identical |
+| Line 42: 401 response with `Server: TR069Agent`; order `qop`, `nonce`, `opaque`, `realm` | First observed 401 variant | Same order; deployed responses add commas |
+| Not in this revision | Second 401 variant: `realm`, `qop`, `nonce`, `opaque`, `algorithm` | Modified build |
+
+This connects two lines to one code family. It also explains why unrelated
+operators return the same 400 response. The device makers remain unknown. We
+found no public evidence for the Intel UGW label and removed it.
+
+On 11 December the two queries returned 29,600 and 27,524 matches. They catch
+different responses of the same client, so the numbers must not be added.
+
+<a id="sercomm-response-layout"></a>
+## One response layout behind Sercomm, TIM and Arris realms
+
+Reviewed 26 December 2026. Two inspected Sercomm clients contain the header
+template and Digest format that appear under several differently named realms:
+
+```http
+HTTP/1.0 401 Unauthorized
+Content-type: text/html
+Date: <date>
+Connection: close
+WWW-Authenticate: Digest realm="<name>",nonce="<decimal>",algorithm="MD5",qop="auth"
+```
+
+The lowercase `type` in `Content-type`, the missing `Server` header, and a
+challenge without spaces after commas make the combination recognizable.
+
+| Inspected file | Size | SHA-256 | Header template | Digest format |
+| --- | ---: | --- | --- | --- |
+| Sercomm RV6699 v4-RT, `usr/bin/cwmp` | 485,132 | `1571cb63f796969bbcd3fd954eefff64f1a0dd5359d44a75eb3bf0be816eb175` | `0x67a00` | `0x67a50` |
+| Sercomm RV6688v2-MTS-3346, `cwmp` | 478,756 | `fed4b53c3089d869f576f773b2f42253edd435a7323725e238068dc6e10fbab3` | `0x65f90` | `0x65fd0` |
+
+| Observed realm | Main context | Layout |
+| --- | --- | --- |
+| `Sercomm CPE Authentication`, `SERCOMM CPE Authentication` | Panama, South Africa, Chile, Jamaica, Puerto Rico | Matches RV6688v2 |
+| `TI CPE Authentication` | Telecom Italia, port 7170 | Matches RV6688v2 |
+| `Arris CPE Authentication` | Charter, United States | Matches RV6688v2 |
+| `Authentication` | Two UAE records in the 8 October sample | Matches RV6688v2 |
+| `Gateway` | Telecom Italia, port 7170 | Close to RV6699; see below |
+
+The realm is a configured value in the inspected client. That explains why the
+RV6699 file contains no `Sercomm CPE Authentication` string. A shared layout
+links the software. It does not show who made a TIM or Charter device.
+
+The `decimal-nonce class` line catches the same layout on port 7547. In the
+300-record sample of 8 October 2026, eleven responses used it: eight with a
+Sercomm realm, two with `Authentication` and one with the Arris realm. The
+sample was not random, so these numbers are not fleet shares. The operator
+profiles of this line and the Sercomm line are also close (cosine similarity
+0.90 on square-root counts, 11 December snapshot).
+
+**Gateway remains a hypothesis.** The RV6699 file can replace `close` with
+`keep-alive` and add a lowercase `Content-length: 0` after the challenge. The
+saved Gateway responses have both features. They announce HTTP/1.1, while the
+inspected file writes HTTP/1.0. Gateway and TI CPE Authentication also share an
+operator profile (0.985), which is expected for two TIM lines and adds little.
+A Sercomm image from TIM with the `Gateway` realm would settle the question.
+
+**Westell Secure is not part of this group on current evidence.** Public
+[service fingerprints](https://github.com/0x727/FingerprintHub/blob/43c34187ad83546fb766c6234772cce7acc673b9/service-fingerprint/get-request/http/2030433574.yaml)
+describe a different header block for that realm: `401 Not Authorized` and
+`Server: WSTL CPE 1.0`. The atlas has no saved response from the 2,305 current
+matches, mostly at Telstra, so the present build still needs a check.
+
+<a id="gsoap-digest-layout"></a>
+## Realtek and Sagemcom: the gSOAP Digest plugin
+
+Reviewed 26 December 2026. Both lines use a challenge generated by the HTTP
+Digest plugin of gSOAP: `realm`, `qop`, `nonce`, `opaque`, with a 20-character
+nonce and an 8-character opaque value.
+
+| Source or line | `qop` | Other details |
+| --- | --- | --- |
+| [gSOAP 2.7 `httpda.c`](https://github.com/larrylart/Unimap/blob/503c045dc3584e57ef95357ae97878828d343357/lib/gsoap-2.7/gsoap/plugin/httpda.c#L272) | `auth,auth-int` | No `algorithm` |
+| Sagemcom line | `auth,auth-int` | No `algorithm`; `Server: gSOAP/2.7` |
+| [Realtek SDK `httpda.c`](https://github.com/vankel/rtl819x-SDK/blob/09d81d0b4aeb089064563a9457f356ecddb6f3b9/rtl819x/users/cwmp-tr069_v2/gsoaplib/soapcpp2/plugin/httpda.c#L282) | `auth` | No `algorithm` |
+| Realtek line | `auth` | No `algorithm`; `Server: gSOAP/2.7` |
+| gSOAP 2.8.144 | `auth,auth-int` | Starts with `algorithm=MD5` |
+
+The Realtek SDK also defines the realm itself:
+[`CWMP_HTTP_REALM "realtek.com.tw"`](https://github.com/vankel/rtl819x-SDK/blob/09d81d0b4aeb089064563a9457f356ecddb6f3b9/rtl819x/users/cwmp-tr069_v2/cwmpClient/porting.c#L30).
+The realm and the changed `qop` together tie this line to the SDK. For Sagemcom,
+the layout identifies the toolkit and only the realm names the company. The
+`algorithm` field separates newer gSOAP builds from the 2.7 layout.
+
+<a id="kt-shared-layout"></a>
+## Korea Telecom: ktcems.com and qacafe
+
+Reviewed 26 December 2026. Saved responses from the two lines differ only in
+the realm:
+
+```http
+HTTP/1.1 401 Authorization Required
+Content-Length: 0
+WWW-Authenticate: Digest realm="<name>", nonce="<16 hex characters>", qop="auth"
+```
+
+In the 11 December snapshot Korea Telecom accounts for 25,604 of the 25,766
+Korean `ktcems.com` matches and 21,576 of the 21,904 Korean `qacafe` matches.
+A shared client with two configured realms is the likely explanation. The word
+`qacafe` is the name of a test-tool company; it does not show that CDRouter runs
+on these devices. No client binary has been inspected.
+
+<a id="zte-status-line"></a>
+## ZTE: the opaque value does not separate generations
+
+Reviewed 26 December 2026. The backlog asked whether the ZTE matcher should
+split by generation on the fixed opaque value. It should not.
+
+| Inspected `httpd` | SHA-256 | Status line in the 401 template | Opaque source text |
+| --- | --- | --- | --- |
+| H108N, FV251T6TR1 | `ed2d28b7557ce5f4ced8d4ba46574e188953d383a075dd9e373da915160bfb91` | HTTP/1.0 | Present |
+| F670L, V1.1.20P3N4D | `3be6b7b52b74f6dfde40349247aa192df80eefad17a95037cf1ebfd601a5438b` | HTTP/1.0 | Present |
+| F670L, V9.0.11P1N36 | `32c46786a1dcc545a90a828a55483eb88bb9034fe0d9b4185da8b416e6ea4109` | HTTP/1.1 | Present |
+| F670L, V9.0.11P1N40 | `4ebc140ecc3458fb8fc0e1ca7c8165a52e70648c37bff66125949c0ebd820398` | HTTP/1.1 | Present |
+
+The source text is `Opaque string for ACS Authentication`. Its Base64 form is
+the opaque value on the wire. The 8 October sample contains it in three HTTP/1.0
+responses and one HTTP/1.1 response with the `cpe@zte.com` realm. The status
+line can describe the handler, but it is not a clean generation marker: the
+`cspd` process of the older H108N image contains an HTTP/1.1 template.
+
+This also completes the 21 November result for V9.0.11P1N40. That search covered
+`cspd` and found neither ZTE marker. The `httpd` file of the same build contains
+both `CPE-SERVER/1.0` and `cpe@zte.com`. No response from an F670L on port 58000
+has been checked yet.
+
+<a id="challenge-layouts"></a>
+## Challenge layouts side by side
+
+Parameter order, spacing and field length help to group responses. None of them
+identifies a family alone. Use the full row, and prefer a distinctive realm when
+one is present.
+
+| Family | Status line | Parameter order | Nonce format | Opaque |
+| --- | --- | --- | --- | --- |
+| Sercomm layout | HTTP/1.0 401 Unauthorized | realm, nonce, algorithm, qop; no spaces | Decimal | None |
+| Gateway realm | HTTP/1.1 401 Unauthorized | realm, nonce, algorithm, qop; no spaces | Decimal | None |
+| KT layout | HTTP/1.1 401 Authorization Required | realm, nonce, qop | 16 hex | None |
+| gSOAP 2.7 plugin | HTTP/1.1 401 Unauthorized | realm, qop, nonce, opaque | 20 hex | 8 hex |
+| ZTE | HTTP/1.0 or HTTP/1.1 | realm, qop, nonce, opaque, Algorithm | 32 hex | Fixed Base64 text |
+| netcwmp-derived, first variant | HTTP/1.1 401 Unauthorized | qop, nonce, opaque, realm | 32 hex | Empty |
+| netcwmp-derived, second variant | HTTP/1.1 401 Unauthorized | realm, qop, nonce, opaque, algorithm | 32 hex | 8 hex |
+| YapsieWorld | HTTP/1.1 401 Unauthorized | realm, qop, nonce, opaque | 32 hex | 32 hex |
+| DSLForum | HTTP/1.1 401 Unauthorized | realm, algorithm, qop, stale, nonce, opaque | 32 hex | 32 hex |
+| Broadcom tr69c | HTTP/1.1 401 Unauthorized | realm, domain, nonce, qop, algorithm, opaque | Base64 | Fixed 31 characters; one saved variant omits it |
+
+The rows describe saved responses reviewed between October and December 2026.
+They cover format only. See the [ranked hypothesis table](FINGERPRINT-HYPOTHESES.md)
+for the questions behind them and the evidence still missing.

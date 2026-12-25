@@ -62,6 +62,113 @@
     }
   },
   {
+    "id": "netcwmp-two-signatures-20261226",
+    "date": "2026-12-26",
+    "kind": "research",
+    "title": {
+      "en": "Two TR-069 signatures lead to one open-source client",
+      "ru": "Две сигнатуры TR-069 ведут к одному открытому клиенту",
+      "es": "Dos firmas TR-069 conducen a un mismo cliente de código abierto",
+      "zh": "两个 TR-069 指纹指向同一开源客户端"
+    },
+    "body": {
+      "en": "CWMP-Agent and TR069Agent responses are defined in one source file of the netcwmp project. The CWMP-Agent headers match it exactly, which explains identical answers from operators in Tunisia and Hong Kong. We have withdrawn the unsupported Intel UGW label.\n\nWho made the devices is still unknown. The two queries describe one code family, so their counts must not be added.",
+      "ru": "Ответы CWMP-Agent и TR069Agent заданы в одном исходном файле проекта netcwmp. Заголовки CWMP-Agent совпадают с ним полностью, и это объясняет одинаковые ответы у операторов Туниса и Гонконга. Подпись Intel UGW, у которой не было подтверждения, снята.\n\nКто выпустил устройства, пока неизвестно. Оба запроса описывают одно семейство кода, поэтому складывать их результаты нельзя.",
+      "es": "Las respuestas CWMP-Agent y TR069Agent están definidas en un mismo archivo fuente del proyecto netcwmp. Las cabeceras de CWMP-Agent coinciden por completo, lo que explica las respuestas idénticas de operadores de Túnez y Hong Kong. Hemos retirado la etiqueta Intel UGW, que no tenía respaldo.\n\nAún no se sabe quién fabricó los dispositivos. Ambas consultas describen una sola familia de código, por lo que sus recuentos no deben sumarse.",
+      "zh": "CWMP-Agent 与 TR069Agent 响应均定义在 netcwmp 项目的同一源文件中。CWMP-Agent 的响应头与其完全一致，这解释了突尼斯和香港的运营商为何返回相同响应。缺乏依据的 Intel UGW 标注已撤回。\n\n设备由谁制造仍不清楚。两个查询描述的是同一代码家族，计数不能相加。"
+    },
+    "evidence": [
+      {
+        "file": "FINGERPRINTS.md",
+        "anchor": "netcwmp-lineage"
+      }
+    ],
+    "links": [
+      {
+        "label": "netcwmp · httpd.c",
+        "url": "https://github.com/netcwmp/netcwmp/blob/c0f7cb0d9ebf7178f96c705741ac137d6c9ba16f/cwmpd/src/httpd.c#L35-L42"
+      }
+    ],
+    "related": {
+      "lines": [
+        "cwmpd-tr069agent",
+        "cwmp-agent-orange-tunisie"
+      ]
+    }
+  },
+  {
+    "id": "sercomm-response-layout-20261226",
+    "date": "2026-12-26",
+    "kind": "research",
+    "title": {
+      "en": "Sercomm, TIM and Arris realms share one response layout",
+      "ru": "У realm Sercomm, TIM и Arris один шаблон ответа",
+      "es": "Los realms de Sercomm, TIM y Arris comparten formato de respuesta",
+      "zh": "Sercomm、TIM 与 Arris 的 realm 采用同一响应格式"
+    },
+    "body": {
+      "en": "Two inspected Sercomm clients contain the header template and Digest format seen behind the Sercomm, TI and Arris CPE Authentication realms. It also explains the unnamed decimal-nonce class. The link concerns software; the hardware makers for TIM and Charter need separate evidence.\n\nThe TIM Gateway responses are similar but use another HTTP version. Sercomm is now a candidate there, alongside Technicolor and ADB.",
+      "ru": "В двух изученных клиентах Sercomm есть шаблон заголовков и формат Digest, которые видны в ответах с realm Sercomm, TI и Arris CPE Authentication. Он же объясняет безымянный класс с десятичным nonce. Речь о родстве кода; производителей устройств TIM и Charter нужно подтверждать отдельно.\n\nОтветы Gateway в сети TIM похожи, но используют другую версию HTTP. Sercomm добавлен там в кандидаты наряду с Technicolor и ADB.",
+      "es": "Dos clientes Sercomm examinados contienen la plantilla de cabeceras y el formato Digest que aparecen con los realms Sercomm, TI y Arris CPE Authentication. También explica la clase sin nombre con nonce decimal. El vínculo es de software; los fabricantes del hardware de TIM y Charter requieren pruebas independientes.\n\nLas respuestas Gateway de TIM son parecidas, pero usan otra versión de HTTP. Sercomm pasa a ser candidato, junto con Technicolor y ADB.",
+      "zh": "两个受检的 Sercomm 客户端包含同一响应头模板和 Digest 格式，它们也出现在 Sercomm、TI 和 Arris CPE Authentication 的响应中。这也解释了此前未命名的十进制 nonce 类别。该关联仅涉及软件；TIM 和 Charter 的硬件制造商仍需独立证据。\n\nTIM 的 Gateway 响应与之相似，但 HTTP 版本不同。Sercomm 现与 Technicolor、ADB 一同列为候选。"
+    },
+    "evidence": [
+      {
+        "file": "FINGERPRINTS.md",
+        "anchor": "sercomm-response-layout"
+      }
+    ],
+    "related": {
+      "lines": [
+        "sercomm-cpe-authentication",
+        "ti-cpe-authentication",
+        "arris-cpe-authentication",
+        "decimal-nonce-class",
+        "gateway-realm"
+      ],
+      "operators": [
+        "tim",
+        "charter"
+      ]
+    }
+  },
+  {
+    "id": "fingerprint-hypotheses-20261226",
+    "date": "2026-12-26",
+    "kind": "research",
+    "title": {
+      "en": "24 fingerprint hypotheses reviewed",
+      "ru": "Проверены 24 гипотезы о сигнатурах",
+      "es": "Revisión de 24 hipótesis sobre firmas",
+      "zh": "复核 24 个指纹假设"
+    },
+    "body": {
+      "en": "A ranked table now shows what is confirmed, what failed and which evidence would settle the rest. The Realtek line is tied to public SDK source, and three ZyXEL builds of tr69c are compared with hashes and offsets.\n\nThe opaque value does not separate ZTE generations. The Taiwanese-vendor idea for cwmp server has no support in the 11 December snapshot. Gateway, DSLForum and cwmp server still need firmware.",
+      "ru": "В новой таблице видно, что подтвердилось, что нет и какие данные нужны для остального. Линия Realtek привязана к открытому исходнику SDK, а три сборки tr69c для ZyXEL сопоставлены с хешами и смещениями.\n\nЗначение opaque не различает поколения ZTE. Версия о тайваньском производителе cwmp server снимком от 11 декабря не подтверждается. Для Gateway, DSLForum и cwmp server по-прежнему нужны прошивки.",
+      "es": "Una tabla ordenada muestra qué se confirmó, qué se descartó y qué pruebas resolverían el resto. La línea Realtek queda vinculada al código público del SDK, y se comparan tres compilaciones de tr69c para ZyXEL con hashes y desplazamientos.\n\nEl valor opaque no distingue las generaciones de ZTE. La captura del 11 de diciembre no respalda la idea de un fabricante taiwanés para cwmp server. Gateway, DSLForum y cwmp server siguen necesitando firmware.",
+      "zh": "新的排序表列出了已证实和已否定的假设，以及解决其余问题所需的证据。Realtek 线索已与公开 SDK 源码对应；三个 ZyXEL 的 tr69c 版本也按哈希和偏移量完成比对。\n\nopaque 值不能区分 ZTE 的代次。12 月 11 日的快照不支持 cwmp server 来自台湾厂商的说法。Gateway、DSLForum 和 cwmp server 仍需固件样本。"
+    },
+    "evidence": [
+      {
+        "file": "FINGERPRINT-HYPOTHESES.md",
+        "anchor": "ranked-table"
+      }
+    ],
+    "related": {
+      "lines": [
+        "realtek-sdk",
+        "igdauthentication",
+        "zte",
+        "cpe-server-1-0",
+        "cwmp-server",
+        "dt-speedport-sdk",
+        "kt-cems",
+        "qacafe-cdrouter-test-realm",
+        "sagemcom"
+      ]
+    }
+  },
+  {
     "id": "dlink-dir-882-stun-cr",
     "date": "2026-12-22",
     "kind": "fleet",

@@ -1,6 +1,6 @@
 # Public project backlog
 
-Reviewed 11 November 2026. This file records status, not instructions to run scans.
+Reviewed 26 December 2026. This file records status, not instructions to run scans.
 
 ## Integrated
 
@@ -26,6 +26,8 @@ Reviewed 11 November 2026. This file records status, not instructions to run sca
 
 - [ ] Establish the vendor and service role of cwmp server with independent evidence.
   Lanet's equipment catalog suggests candidates; none is a confirmed attribution.
+  December 26: the country distribution does not support the Taiwanese-vendor
+  idea; see [the review](ACS-HUNT.md#cwmp-server-december).
 - [ ] Resolve Gateway/TIM component attribution. Technicolor and ADB remain
   candidates; the inspected TIM image used port 51007 and lacked the observed
   realm, so the disassembly does not yet tie the 7170 Gateway slice to that
@@ -33,11 +35,15 @@ Reviewed 11 November 2026. This file records status, not instructions to run sca
   realm: the 7170 slice is a single-operator monoculture while auxiliary-port
   populations in the UK and Canada share the realm string under a different
   port ecology. Keep separate query scopes; the component relationship remains
-  unproven.
+  unproven. December 26: the 7170 response follows the layout of an inspected
+  Sercomm client, with a different HTTP version. A TIM Sercomm image with the
+  Gateway realm is needed ([comparison](FINGERPRINTS.md#sercomm-response-layout)).
 - [x] Identify the software family of the main TR069 Client component: binary-proven as Works Systems OneAgent TR (October 13). Device OEM carriers are not derivable from the response and remain unlabeled.
 - [x] Close RAC2V1K, F609/F612 and Arcadyan BRN acquisition hunts for component attribution; retain bounded results in the dossier.
 - [ ] Verify the EZpacket Agent4.0 distribution link with a response template or binary; object-name similarity remains a hypothesis.
 - [ ] Validate any hardware-model interpretation of Huawei operator slices.
+  One inspected image carries many operator profiles and at least five port
+  values, so a port indicates a profile and cannot identify a model by itself.
 - [ ] Expand evaluation using a labeled holdout independent of discovery samples.
 - [ ] Investigate transport-level signatures for obuspa without claiming absence.
 - [x] Collect the DSLForum realm + Apache brand + 401 subset across all ports,
@@ -52,6 +58,8 @@ Reviewed 11 November 2026. This file records status, not instructions to run sca
   references in [NOTES §9.44](NOTES.md#section-9.44). Record a public firmware
   source, version and binary hash; compare the exact CR realm and response
   template. A model listing or WPS component match does not close attribution.
+  December 26: `httpd` and `csmd` from one RTF3505VW image lack the realm. Its
+  TR-069 client still has to be inspected.
 - [x] Add all-port RomPager and mini_httpd lines, version/port slices and
   possible sensor-contamination context (see LEGACY-HTTP.md).
 - [x] Record the Airties port-9080 CPE-management correction in ACS-HUNT.md;
@@ -75,18 +83,29 @@ part of the public repository. Daily collection is supported but not scheduled.
 - [x] Align the TR069 Client component-lineage badge and publish the sub-family fingerprint guide without a separate population count.
 - [x] Publish the USP transport fingerprint note; distinguish protocol identification from obuspa implementation attribution.
 - [ ] Test candidate vendor attributions for cwmp server against public
-  firmware and source evidence. Cross-engine data (October 13): ~621k there,
-  dominated by a Taiwanese cable operator and a large Indian carrier — a
-  Taiwanese-vendor hypothesis is the current lead.
+  firmware and source evidence. The 25 December Shodan snapshot puts Taiwan at
+  10.7% of matches. The manufacturer remains unknown. A similar reply template
+  in the Works Systems openagent family is a weak lead.
 - [x] Publish TP-Link handler software-lineage evidence; retain only fingerprint
   attribution in the public edition. On 11 November, add the lineage to the
   card, source catalog and four-language news, with the official image hash.
 - [x] Bring the ZTE handler-generation relationship and OpenACS query-quality
   correction into the cards and news.
-- [ ] Record exact public revisions and binary hashes for the three-build
-  IgdAuthentication template comparison before extending its evidence card.
-- [ ] Check a WAN-exposed F670L banner (port 58000) for the opaque stub to
-  decide whether the ZTE matcher should split by generation.
+- [x] Record exact public revisions and binary hashes for the three-build
+  IgdAuthentication template comparison
+  ([DEANON-IGDAUTH.md](DEANON-IGDAUTH.md#three-build-comparison)).
+- [x] Decide whether the ZTE matcher should split by generation on the opaque
+  value: no, all four inspected `httpd` builds contain it
+  ([comparison](FINGERPRINTS.md#zte-status-line)).
+- [ ] Check a WAN-exposed F670L banner (port 58000) against those templates.
+- [x] Identify the code behind CWMP-Agent and cwmpd / TR069Agent: netcwmp
+  ([source comparison](FINGERPRINTS.md#netcwmp-lineage)). Device makers remain open.
+- [x] Compare the Sercomm, TIM and Arris realm responses with inspected Sercomm
+  clients ([layout](FINGERPRINTS.md#sercomm-response-layout)).
+- [ ] Obtain a response sample for `Westell Secure`; its public template differs
+  from the Sercomm layout.
+- [ ] Inspect a Korea Telecom client to confirm the shared `ktcems.com` / `qacafe`
+  implementation, and classify Korean 401 responses that carry no challenge.
 - [x] Expand the passive IgdAuth sample and compare the marker format with SDK
   sources (resolved October 14: the family is the Broadcom tr69c client,
   binary-proven via a public ZyXEL device tree; the marker is a hardcoded

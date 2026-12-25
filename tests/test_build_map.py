@@ -51,7 +51,8 @@ class BuildTests(unittest.TestCase):
         self.assertEqual({line for item in catalog['items'] for line in item['lines']},
                          {'tr069-client', 'digauth', 'fake-apache-openagent',
                           'igdauthentication', 'easycwmp-vanilla', 'rdk-b-ccsptr069pa',
-                          'tr069-http-server'})
+                          'tr069-http-server', 'cwmpd-tr069agent',
+                      'cwmp-agent-orange-tunisie', 'realtek-sdk'})
         changes = [lambda d: d['items'].append(d['items'][0]),
                    lambda d: d['items'][0]['summary'].pop('zh'),
                    lambda d: d['items'][0].update(lines=['unknown-line']),
