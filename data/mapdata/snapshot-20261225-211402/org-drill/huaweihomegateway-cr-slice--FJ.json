@@ -1,0 +1,57 @@
+{
+ "dork": "port:7547 \"HuaweiHomeGateway\" country:FJ",
+ "total": 1221,
+ "taken": "2026-12-25T21:21:37+00:00",
+ "run_id": "f6f25d4d-5c71-4798-b2af-551fb2357f39",
+ "collection_status": "ok",
+ "requested_facets": "org:100,asn:100",
+ "facet_meta": {
+  "org": {
+   "values_returned": 6,
+   "covered": 1221,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 1,
+   "covered": 1221,
+   "remainder": 0
+  }
+ },
+ "countries": [],
+ "asn": [
+  {
+   "count": 1221,
+   "value": "as4638"
+  }
+ ],
+ "ports": [],
+ "orgs": [
+  {
+   "count": 811,
+   "value": "Broadband dynamic ip assignment"
+  },
+  {
+   "count": 267,
+   "value": "Broadband dynamic pool assignment"
+  },
+  {
+   "count": 124,
+   "value": "ISP network assignment"
+  },
+  {
+   "count": 15,
+   "value": "Connect Internet Services"
+  },
+  {
+   "count": 3,
+   "value": "Broadband static ip assignment"
+  },
+  {
+   "count": 1,
+   "value": "Broadband static pool assignment"
+  }
+ ],
+ "line": "HuaweiHomeGateway CR slice",
+ "line_id": "huaweihomegateway-cr-slice",
+ "cc": "FJ"
+}

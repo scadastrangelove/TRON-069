@@ -1,0 +1,100 @@
+{
+ "dork": "realm=\"Gateway\" country:GB port:1024",
+ "total": 12735,
+ "taken": "2026-12-25T22:09:52+00:00",
+ "run_id": "f6f25d4d-5c71-4798-b2af-551fb2357f39",
+ "collection_status": "ok",
+ "requested_facets": "country:250,org:100,asn:100,port:100",
+ "facet_meta": {
+  "country": {
+   "values_returned": 1,
+   "covered": 12735,
+   "remainder": 0
+  },
+  "org": {
+   "values_returned": 7,
+   "covered": 12735,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 3,
+   "covered": 12735,
+   "remainder": 0
+  },
+  "port": {
+   "values_returned": 1,
+   "covered": 12735,
+   "remainder": 0
+  }
+ },
+ "countries": [
+  {
+   "count": 12735,
+   "value": "GB"
+  }
+ ],
+ "asn": [
+  {
+   "count": 12689,
+   "value": "as5378"
+  },
+  {
+   "count": 44,
+   "value": "as25310"
+  },
+  {
+   "count": 2,
+   "value": "as5607"
+  }
+ ],
+ "ports": [
+  {
+   "count": 12735,
+   "value": 1024
+  }
+ ],
+ "orgs": [
+  {
+   "count": 11515,
+   "value": "Dynamic IP Addresses"
+  },
+  {
+   "count": 1066,
+   "value": "Vodafone Limited"
+  },
+  {
+   "count": 67,
+   "value": "Vodafone Wholesale Broadband"
+  },
+  {
+   "count": 65,
+   "value": "Fixed IP (Static)"
+  },
+  {
+   "count": 15,
+   "value": "Dynamic IP pool"
+  },
+  {
+   "count": 5,
+   "value": "City Fibre"
+  },
+  {
+   "count": 2,
+   "value": "Sky UK Limited"
+  }
+ ],
+ "id": "gateway-gb-1024",
+ "parent": "gateway-realm",
+ "group": "fingerprint-followup",
+ "label": {
+  "en": "Gateway · GB:1024",
+  "ru": "Gateway · GB:1024",
+  "es": "Gateway · GB:1024",
+  "zh": "Gateway · GB:1024"
+ },
+ "source": {
+  "file": "FINGERPRINTS.md",
+  "anchor": "gateway-port-scopes"
+ },
+ "denominator": null
+}

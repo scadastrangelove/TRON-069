@@ -1,0 +1,45 @@
+{
+ "dork": "port:7547 \"algorithm=\\\"MD5\\\",qop=\\\"auth\\\"\" \"nonce=\\\"17\" country:CW",
+ "total": 826,
+ "taken": "2026-12-25T21:56:04+00:00",
+ "run_id": "f6f25d4d-5c71-4798-b2af-551fb2357f39",
+ "collection_status": "ok",
+ "requested_facets": "org:100,asn:100",
+ "facet_meta": {
+  "org": {
+   "values_returned": 2,
+   "covered": 826,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 2,
+   "covered": 826,
+   "remainder": 0
+  }
+ },
+ "countries": [],
+ "asn": [
+  {
+   "count": 825,
+   "value": "as11081"
+  },
+  {
+   "count": 1,
+   "value": "as11139"
+  }
+ ],
+ "ports": [],
+ "orgs": [
+  {
+   "count": 825,
+   "value": "United Telecommunication Services (UTS)"
+  },
+  {
+   "count": 1,
+   "value": "Cable & Wireless Antigua and Barbuda Ltd"
+  }
+ ],
+ "line": "decimal-nonce class",
+ "line_id": "decimal-nonce-class",
+ "cc": "CW"
+}

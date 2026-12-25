@@ -1,0 +1,41 @@
+{
+ "dork": "port:7547 \"algorithm=\\\"MD5\\\",qop=\\\"auth\\\"\" \"nonce=\\\"17\" country:SZ",
+ "total": 10,
+ "taken": "2026-12-25T21:56:40+00:00",
+ "run_id": "f6f25d4d-5c71-4798-b2af-551fb2357f39",
+ "collection_status": "ok",
+ "requested_facets": "org:100,asn:100",
+ "facet_meta": {
+  "org": {
+   "values_returned": 2,
+   "covered": 10,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 1,
+   "covered": 10,
+   "remainder": 0
+  }
+ },
+ "countries": [],
+ "asn": [
+  {
+   "count": 10,
+   "value": "as19711"
+  }
+ ],
+ "ports": [],
+ "orgs": [
+  {
+   "count": 7,
+   "value": "SWAZILAND PTC - SWAZILAND PTC"
+  },
+  {
+   "count": 3,
+   "value": "SWAZILAND PTC"
+  }
+ ],
+ "line": "decimal-nonce class",
+ "line_id": "decimal-nonce-class",
+ "cc": "SZ"
+}

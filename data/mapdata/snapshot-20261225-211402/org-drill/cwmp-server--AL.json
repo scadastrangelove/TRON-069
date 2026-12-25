@@ -1,0 +1,45 @@
+{
+ "dork": "\"Server: cwmp server\" country:AL",
+ "total": 643,
+ "taken": "2026-12-25T21:53:52+00:00",
+ "run_id": "f6f25d4d-5c71-4798-b2af-551fb2357f39",
+ "collection_status": "ok",
+ "requested_facets": "org:100,asn:100",
+ "facet_meta": {
+  "org": {
+   "values_returned": 3,
+   "covered": 643,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 1,
+   "covered": 643,
+   "remainder": 0
+  }
+ },
+ "countries": [],
+ "asn": [
+  {
+   "count": 643,
+   "value": "as35047"
+  }
+ ],
+ "ports": [],
+ "orgs": [
+  {
+   "count": 479,
+   "value": "Abissnet PPPoE Pool"
+  },
+  {
+   "count": 129,
+   "value": "Business Static Pool"
+  },
+  {
+   "count": 35,
+   "value": "Business Customers"
+  }
+ ],
+ "line": "cwmp server",
+ "line_id": "cwmp-server",
+ "cc": "AL"
+}

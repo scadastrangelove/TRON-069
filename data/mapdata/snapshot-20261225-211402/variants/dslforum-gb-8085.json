@@ -1,0 +1,144 @@
+{
+ "dork": "\"DSLForum CPE Management\" country:GB port:8085",
+ "total": 441,
+ "taken": "2026-12-25T22:09:51+00:00",
+ "run_id": "f6f25d4d-5c71-4798-b2af-551fb2357f39",
+ "collection_status": "ok",
+ "requested_facets": "country:250,org:100,asn:100,port:100",
+ "facet_meta": {
+  "country": {
+   "values_returned": 1,
+   "covered": 441,
+   "remainder": 0
+  },
+  "org": {
+   "values_returned": 17,
+   "covered": 441,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 4,
+   "covered": 441,
+   "remainder": 0
+  },
+  "port": {
+   "values_returned": 1,
+   "covered": 441,
+   "remainder": 0
+  }
+ },
+ "countries": [
+  {
+   "count": 441,
+   "value": "GB"
+  }
+ ],
+ "asn": [
+  {
+   "count": 423,
+   "value": "as2856"
+  },
+  {
+   "count": 14,
+   "value": "as13285"
+  },
+  {
+   "count": 3,
+   "value": "as6871"
+  },
+  {
+   "count": 1,
+   "value": "as5089"
+  }
+ ],
+ "ports": [
+  {
+   "count": 441,
+   "value": 8085
+  }
+ ],
+ "orgs": [
+  {
+   "count": 232,
+   "value": "IP pools"
+  },
+  {
+   "count": 72,
+   "value": "BT-Central-Plus"
+  },
+  {
+   "count": 39,
+   "value": "IP Pools"
+  },
+  {
+   "count": 21,
+   "value": "Central + migration to 21CN"
+  },
+  {
+   "count": 15,
+   "value": "BT-CENTRAL-PLUS"
+  },
+  {
+   "count": 15,
+   "value": "British Telecommunications Limited"
+  },
+  {
+   "count": 10,
+   "value": "BT Infrastructure Layer"
+  },
+  {
+   "count": 9,
+   "value": "EE Limited"
+  },
+  {
+   "count": 8,
+   "value": "Customer Dynamic IPs"
+  },
+  {
+   "count": 7,
+   "value": "BT Group Broadband"
+  },
+  {
+   "count": 4,
+   "value": "TalkTalk Communications Limited"
+  },
+  {
+   "count": 2,
+   "value": "INFONET Services Corporation"
+  },
+  {
+   "count": 2,
+   "value": "Orange GPRS Service"
+  },
+  {
+   "count": 2,
+   "value": "Orange PCS GPRS Services"
+  },
+  {
+   "count": 1,
+   "value": "Customer Static IPs"
+  },
+  {
+   "count": 1,
+   "value": "Telecomms Remainco Limited"
+  },
+  {
+   "count": 1,
+   "value": "Virgin Media Limited"
+  }
+ ],
+ "id": "dslforum-gb-8085",
+ "parent": "dt-speedport-sdk",
+ "group": "fingerprint-followup",
+ "label": {
+  "en": "DSLForum · GB:8085",
+  "ru": "DSLForum · GB:8085",
+  "es": "DSLForum · GB:8085",
+  "zh": "DSLForum · GB:8085"
+ },
+ "source": {
+  "file": "FINGERPRINTS.md",
+  "anchor": "dslforum-cpe-management"
+ },
+ "denominator": null
+}

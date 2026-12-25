@@ -1,0 +1,61 @@
+{
+ "dork": "port:7547 \"algorithm=\\\"MD5\\\",qop=\\\"auth\\\"\" \"nonce=\\\"17\" country:ES",
+ "total": 144,
+ "taken": "2026-12-25T21:56:23+00:00",
+ "run_id": "f6f25d4d-5c71-4798-b2af-551fb2357f39",
+ "collection_status": "ok",
+ "requested_facets": "org:100,asn:100",
+ "facet_meta": {
+  "org": {
+   "values_returned": 5,
+   "covered": 144,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 3,
+   "covered": 144,
+   "remainder": 0
+  }
+ },
+ "countries": [],
+ "asn": [
+  {
+   "count": 127,
+   "value": "as205715"
+  },
+  {
+   "count": 12,
+   "value": "as12946"
+  },
+  {
+   "count": 5,
+   "value": "as35394"
+  }
+ ],
+ "ports": [],
+ "orgs": [
+  {
+   "count": 127,
+   "value": "Fitel Network S.L."
+  },
+  {
+   "count": 12,
+   "value": "TeleCable"
+  },
+  {
+   "count": 3,
+   "value": "Televideo Novelda, S.A.U."
+  },
+  {
+   "count": 1,
+   "value": "CREVISION SA"
+  },
+  {
+   "count": 1,
+   "value": "Cable Aireworld S.A.U."
+  }
+ ],
+ "line": "decimal-nonce class",
+ "line_id": "decimal-nonce-class",
+ "cc": "ES"
+}

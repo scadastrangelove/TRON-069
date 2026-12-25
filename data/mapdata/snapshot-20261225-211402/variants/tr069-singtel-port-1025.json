@@ -1,0 +1,115 @@
+{
+ "dork": "\"TR069 client TCP connection request Server\" country:SG port:1025",
+ "total": 36081,
+ "taken": "2026-12-25T22:09:32+00:00",
+ "run_id": "f6f25d4d-5c71-4798-b2af-551fb2357f39",
+ "collection_status": "ok",
+ "requested_facets": "country:250,org:100,asn:100,port:100",
+ "facet_meta": {
+  "country": {
+   "values_returned": 1,
+   "covered": 36081,
+   "remainder": 0
+  },
+  "org": {
+   "values_returned": 9,
+   "covered": 36081,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 5,
+   "covered": 36081,
+   "remainder": 0
+  },
+  "port": {
+   "values_returned": 1,
+   "covered": 36081,
+   "remainder": 0
+  }
+ },
+ "countries": [
+  {
+   "count": 36081,
+   "value": "SG"
+  }
+ ],
+ "asn": [
+  {
+   "count": 33900,
+   "value": "as9506"
+  },
+  {
+   "count": 2065,
+   "value": "as3758"
+  },
+  {
+   "count": 114,
+   "value": "as135600"
+  },
+  {
+   "count": 1,
+   "value": "as55430"
+  },
+  {
+   "count": 1,
+   "value": "as9009"
+  }
+ ],
+ "ports": [
+  {
+   "count": 36081,
+   "value": 1025
+  }
+ ],
+ "orgs": [
+  {
+   "count": 31543,
+   "value": "SingNET Broadband"
+  },
+  {
+   "count": 3077,
+   "value": "SINGTEL BUSINESS INTERNET"
+  },
+  {
+   "count": 1231,
+   "value": "SingNet Pte Ltd"
+  },
+  {
+   "count": 97,
+   "value": "Singapore Telecommunications Ltd, Magix Services"
+  },
+  {
+   "count": 77,
+   "value": "Whiz Communications Pte Ltd"
+  },
+  {
+   "count": 37,
+   "value": "Cogent Communications, LLC"
+  },
+  {
+   "count": 17,
+   "value": "SingNET EVOLVE Broadband"
+  },
+  {
+   "count": 1,
+   "value": "EDIS GmbH"
+  },
+  {
+   "count": 1,
+   "value": "StarHub Cable Vision Ltd"
+  }
+ ],
+ "id": "tr069-singtel-port-1025",
+ "parent": "tr069-client",
+ "group": "writeup-followups",
+ "label": {
+  "ru": "TR069 Client · Singtel / SG · 1025",
+  "en": "TR069 Client · Singtel / SG · 1025",
+  "es": "TR069 Client · Singtel / SG · 1025",
+  "zh": "TR069 Client · Singtel / SG · 1025"
+ },
+ "source": {
+  "file": "DEANON-TR069CLIENT.md"
+ },
+ "denominator": null
+}
