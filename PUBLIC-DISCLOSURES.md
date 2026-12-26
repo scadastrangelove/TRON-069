@@ -195,13 +195,17 @@ Its fingerprint does not reveal the provisioning component version, build
 options or operator patch status. Sources checked on 11 November 2026.
 
 <a id="genieacs-20261020"></a>
-## GenieACS — seven advisories published 20 October 2026
+## GenieACS — six advisories published 20 October 2026
 
-On 20 October we published seven security advisories and opened
+On 20 October we published six security advisories and opened
 [upstream PR #423](https://github.com/genieacs/genieacs/pull/423) following
-CERT/CC's recommendation. On 22 November, six of the seven were publicly
-accessible in the [advisory index](https://github.com/scadastrangelove/genieacs/security/advisories).
-The table links those six reports.
+CERT/CC's recommendation. All six are in the
+[advisory index](https://github.com/scadastrangelove/genieacs/security/advisories).
+
+Correction, 26 December 2026: earlier versions of this page counted seven
+advisories. The seventh item is a low-severity finding on `cwmp:ID` encoding. It
+is described only in PR #423, and the maintainer
+[does not consider it a vulnerability](https://github.com/genieacs/genieacs/pull/423).
 
 | Advisory | Finding |
 | --- | --- |
