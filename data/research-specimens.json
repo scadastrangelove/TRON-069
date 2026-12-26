@@ -416,6 +416,40 @@
       "files": []
     },
     {
+      "id": "askey-rtf3505vw",
+      "title": "Askey RTF3505VW",
+      "kind": "binary",
+      "status": "matched",
+      "verification": "reproduced",
+      "lines": [
+        "igdauthentication"
+      ],
+      "version": null,
+      "reviewed_at": "2026-12-26",
+      "summary": {
+        "en": "The tr69c client from a public flash dump has the same challenge format, opaque marker and realm as the ZyXEL builds. It contains no DSLForum realm.",
+        "ru": "В клиенте tr69c из публичного дампа памяти те же формат запроса аутентификации, маркер opaque и realm, что и в сборках ZyXEL. Realm DSLForum в нём нет.",
+        "es": "El cliente tr69c de un volcado público de la memoria flash tiene el mismo formato de desafío, marcador opaque y realm que las compilaciones de ZyXEL. No contiene el realm DSLForum.",
+        "zh": "公开闪存转储中的 tr69c 客户端，其质询格式、opaque 标记和 realm 均与 ZyXEL 版本相同，且不含 DSLForum realm。"
+      },
+      "sources": [
+        {
+          "file": "DEANON-IGDAUTH.md",
+          "anchor": "askey-rtf3505vw"
+        }
+      ],
+      "missing": [
+        "version"
+      ],
+      "artifact_refs": [
+        {
+          "attribution": "broadcom-cms-tr69c",
+          "title": "Askey RTF3505VW · tr69c"
+        }
+      ],
+      "files": []
+    },
+    {
       "id": "sky-sr102",
       "title": "Sky SR102",
       "kind": "binary",
@@ -732,6 +766,105 @@
         {
           "attribution": "tplink-works-openagent",
           "title": "Archer VR600v V2 (EU) · /usr/bin/cwmp"
+        }
+      ],
+      "files": []
+    },
+    {
+      "id": "tplink-xx800v-windtre",
+      "title": "TP-Link XX800v (WindTre)",
+      "kind": "image",
+      "status": "matched",
+      "verification": "reproduced",
+      "lines": [
+        "tr069-http-server",
+        "windtre-tr069-http-server"
+      ],
+      "version": "1.0 WI 20231031",
+      "reviewed_at": "2026-12-26",
+      "summary": {
+        "en": "The unpacked official image contains /bin/cwmp with the tr069 http server response template and its 15-byte body. Platform: Broadcom BCM963xx.",
+        "ru": "В распакованном официальном образе есть /bin/cwmp с шаблоном ответа tr069 http server и телом из 15 байт. Платформа: Broadcom BCM963xx.",
+        "es": "La imagen oficial extraída contiene /bin/cwmp con la plantilla de respuesta tr069 http server y su cuerpo de 15 bytes. Plataforma: Broadcom BCM963xx.",
+        "zh": "解包后的官方固件含有 /bin/cwmp，其中包括 tr069 http server 响应模板和 15 字节正文。平台：Broadcom BCM963xx。"
+      },
+      "sources": [
+        {
+          "file": "FINGERPRINTS.md",
+          "anchor": "windtre-tplink-images"
+        }
+      ],
+      "missing": [],
+      "artifact_refs": [
+        {
+          "attribution": "tplink-windtre-images",
+          "title": "XX800v (WindTre) · /bin/cwmp"
+        }
+      ],
+      "files": []
+    },
+    {
+      "id": "tplink-vx830v-windtre",
+      "title": "TP-Link VX830v (WindTre)",
+      "kind": "image",
+      "status": "matched",
+      "verification": "reproduced",
+      "lines": [
+        "tr069-http-server",
+        "windtre-tr069-http-server"
+      ],
+      "version": "1.0 WI 20250703",
+      "reviewed_at": "2026-12-26",
+      "summary": {
+        "en": "The unpacked official image contains /bin/cwmp with the tr069 http server response template and its 15-byte body. Platform: MediaTek MT7986.",
+        "ru": "В распакованном официальном образе есть /bin/cwmp с шаблоном ответа tr069 http server и телом из 15 байт. Платформа: MediaTek MT7986.",
+        "es": "La imagen oficial extraída contiene /bin/cwmp con la plantilla de respuesta tr069 http server y su cuerpo de 15 bytes. Plataforma: MediaTek MT7986.",
+        "zh": "解包后的官方固件含有 /bin/cwmp，其中包括 tr069 http server 响应模板和 15 字节正文。平台：MediaTek MT7986。"
+      },
+      "sources": [
+        {
+          "file": "FINGERPRINTS.md",
+          "anchor": "windtre-tplink-images"
+        }
+      ],
+      "missing": [],
+      "artifact_refs": [
+        {
+          "attribution": "tplink-windtre-images",
+          "title": "VX830v (WindTre) · /bin/cwmp"
+        }
+      ],
+      "files": []
+    },
+    {
+      "id": "tplink-xb432v-windtre",
+      "title": "TP-Link XB432v (WindTre)",
+      "kind": "image",
+      "status": "matched",
+      "verification": "reproduced",
+      "lines": [
+        "tr069-http-server",
+        "windtre-tr069-http-server"
+      ],
+      "version": "1.0 WI 20250919",
+      "reviewed_at": "2026-12-26",
+      "summary": {
+        "en": "The unpacked official image contains /bin/cwmp with the tr069 http server response template and its 15-byte body. Platform: Airoha AN7551.",
+        "ru": "В распакованном официальном образе есть /bin/cwmp с шаблоном ответа tr069 http server и телом из 15 байт. Платформа: Airoha AN7551.",
+        "es": "La imagen oficial extraída contiene /bin/cwmp con la plantilla de respuesta tr069 http server y su cuerpo de 15 bytes. Plataforma: Airoha AN7551.",
+        "zh": "解包后的官方固件含有 /bin/cwmp，其中包括 tr069 http server 响应模板和 15 字节正文。平台：Airoha AN7551。"
+      },
+      "sources": [
+        {
+          "file": "FINGERPRINTS.md",
+          "anchor": "windtre-tplink-images"
+        }
+      ],
+      "missing": [],
+      "artifact_refs": [
+        {
+          "attribution": "tplink-windtre-images",
+          "title": "XB432v (WindTre) · /bin/cwmp"
         }
       ],
       "files": []

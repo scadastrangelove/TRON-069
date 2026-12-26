@@ -505,3 +505,25 @@ does not show that a test tool runs on production devices.
 
 Gateway, DSLForum, cwmp server, YapsieWorld, NettyServer, ACSSimTool and EZpacket
 remain without an identified supplier.
+
+<a id="section-9.54"></a>
+## 9.54. Follow-up on the fingerprint hypotheses — December 26
+
+We checked the cheapest open rows of the [ranked table](FINGERPRINT-HYPOTHESES.md)
+with public firmware and Shodan Count queries.
+
+- The Askey RTF3505VW `tr69c` belongs to the
+  [IgdAuthentication line](DEANON-IGDAUTH.md#askey-rtf3505vw), which now has two
+  manufacturers. This makes Askey an unlikely source of the DSLForum response.
+- About a quarter of IgdAuthentication matches
+  [omit `opaque`](DEANON-IGDAUTH.md#responses-without-opaque). The inspected
+  clients do not explain that form.
+- Korea Telecom has a [class of 2.56 million matches](FINGERPRINTS.md#kt-plain-401)
+  that answer 401 without a challenge. Its protocol is not confirmed.
+- The [`Authentication` realm](FINGERPRINTS.md#authentication-realm-count) is not
+  a UAE line. The first query was too broad and also matched three known realms.
+- Three TP-Link images for WindTre contain the
+  [`tr069 http server` client](FINGERPRINTS.md#windtre-tplink-images) with the
+  response template and body seen on the network. The WindTre slice now has a
+  direct firmware anchor. We found no image from another brand.
+- The same three images do not contain the `cwmp server` string.

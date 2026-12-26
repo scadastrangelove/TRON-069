@@ -265,6 +265,67 @@ The GPL distribution can include other TR-069 clients from the chipset SDK.
 Attribution here follows the executable extracted from the distributed firmware.
 The three builds share a single registry query.
 
+<a id="tplink-reply-uniformity"></a>
+### One reply form, and what is still missing
+
+On 25 December 2026 (UTC) all 2,387,470 matches for `"tr069 http server"` also
+contained `Content-Length: 15`; excluding that text returned none. The same form
+appears at TPG, WindTre, Sky, SFR and StarHub, so no operator stands out as a
+carrier of different code. The nmap-derived
+[FingerprintHub rule](https://github.com/0x727/FingerprintHub/blob/43c34187ad83546fb766c6234772cce7acc673b9/service-fingerprint/get-request/http/4088900625.yaml)
+also labels this reply TP-Link. This supports one implementation. It does not
+prove that every device is a TP-Link product.
+
+An unpacked public
+[SFR NB6VAC image](https://github.com/nflatrea/neufbox-nb6/tree/e73d189032ce04f39b7ad5fe158eda827308d476)
+lists no file named after TR-069 or CWMP. We have not inspected a TP-Link image
+for SFR, Sky, TPG or StarHub.
+
+<a id="windtre-tplink-images"></a>
+### WindTre images contain the same client
+
+Reviewed 26 December 2026. TP-Link publishes images reserved for WindTre for
+[XX800v](https://www.tp-link.com/it/support/download/xx800v/),
+[VX830v](https://www.tp-link.com/it/support/download/vx830v/) and
+[XB432v](https://www.tp-link.com/it/support/download/xb432v/). All three contain
+`/bin/cwmp` with the `tr069 http server` response:
+
+| Official image | Build | Platform | Executable size | Archive SHA-256 |
+| --- | --- | --- | ---: | --- |
+| [XX800v](https://static.tp-link.com/upload/firmware/2026/202604/20260408/XX800v_1.0_WI_20231031.zip) | 20231031 | Broadcom BCM963xx, 32-bit ARM | 319,116 bytes | `54bbbcc2161c6d4edae20ddeb8ef16aa60960a5dcf79ab248e16866ac61fc360` |
+| [VX830v](https://static.tp-link.com/upload/firmware/2026/202603/20260324/VX830v_1.0_WI_20250703.zip) | 20250703 | MediaTek MT7986, 64-bit ARM | 1,218,256 bytes | `388922c282b67bbfe4498dbbba5c57e2bb63cbf9e0ebbe51f102193ecea25ccc` |
+| [XB432v](https://static.tp-link.com/upload/firmware/2026/202604/20260408/XB432v_1.0_WI_20250919.zip) | 20250919 | Airoha AN7551, 64-bit ARM | 1,185,392 bytes | `7830cebca382f12fb572a057c4e97e45433fffcf95ca0fff2bf51f8e0e3de0a9` |
+
+The response format is the same in all three executables:
+
+```http
+HTTP/1.1 %d %s
+Date: %s
+Server: %s
+Content-Length: %zu
+Connection: close
+Content-Type: text/plain; charset=ISO-8859-1
+```
+
+Each file also contains the 15-byte body `File not found` with a line feed. This
+matches the 404 reply seen on the network, including header order and body
+length. All 17 replies of this line in the 8 October sample have that form;
+four of them came from the WindTre network.
+
+The functions `parseFirstLine`, `parseAuthorizationLine` and `verifyConnReq`, and
+the `Vary` and `Accept-Ranges` headers in the 401 template, are also present. They
+connect these builds to the [openagent handler](#tplink-works-lineage) found in
+the Archer VR images.
+
+The images are encrypted. Their container format is
+[publicly documented](https://github.com/hitech95/openwrt_tplink_vx830v_rbctrl-dsl/blob/6f7792ee56260987f23999dcf188b6255a301e98/docs/firmware_encryption.md), and we unpacked them offline with that method. The
+TP-Link signature on each image verified against a public key from TP-Link's
+unencrypted VX230v firmware. We do not redistribute firmware or keys.
+
+This anchors the WindTre slice to TP-Link firmware. It does not show which model
+answers at a given address, and other suppliers' devices with the same client
+remain possible.
+
 <a id="netcwmp-lineage"></a>
 ## CWMP-Agent and TR069Agent: one netcwmp source file
 
@@ -336,6 +397,18 @@ inspected file writes HTTP/1.0. Gateway and TI CPE Authentication also share an
 operator profile (0.985), which is expected for two TIM lines and adds little.
 A Sercomm image from TIM with the `Gateway` realm would settle the question.
 
+On 25 December 2026 (UTC), `port:7170 "Gateway" "keep-alive"` returned 61,932
+matches and the same query without `keep-alive` returned 27. The option is
+therefore a stable part of the response and not a feature of the saved sample.
+
+<a id="authentication-realm-count"></a>
+**The `Authentication` realm is not a UAE line.** The query
+`"Digest realm=\"Authentication\",nonce="` returned 411,836 matches, because it
+also finds the longer Sercomm, TI and Arris realms. With
+`-"Sercomm CPE" -"TI CPE" -"Arris CPE"` added it returned 6,724, led by the
+Netherlands (2,658), Germany (2,239) and the United Kingdom (1,142). This is an upper bound: other longer realms may remain. The two
+UAE responses match the layout but do not form a national population.
+
 **Westell Secure is not part of this group on current evidence.** Public
 [service fingerprints](https://github.com/0x727/FingerprintHub/blob/43c34187ad83546fb766c6234772cce7acc673b9/service-fingerprint/get-request/http/2030433574.yaml)
 describe a different header block for that realm: `401 Not Authorized` and
@@ -381,6 +454,29 @@ A shared client with two configured realms is the likely explanation. The word
 `qacafe` is the name of a test-tool company; it does not show that CDRouter runs
 on these devices. No client binary has been inspected.
 
+<a id="kt-plain-401"></a>
+### A larger class: 401 without a challenge
+
+Most Korean HTTP responses on port 7547 carry no challenge at all:
+
+```http
+HTTP/1.1 401 Unauthorized
+Date: <date>
+Content-length: 0
+```
+
+The query `port:7547 country:KR "HTTP/1.1 401" "Content-length: 0"
+-"WWW-Authenticate"` returned 2,556,001 matches on 25 December 2026 (UTC), of
+which 2,555,968 were in the Korea Telecom network. Another 61,627 Korean 401
+responses did carry a challenge. All 35 Korean records in the 8 October sample
+have the form shown above and differ only in the date.
+
+This is one response class at one operator. A 401 without a challenge does not
+follow the HTTP specification and names neither a protocol nor a product. Port
+7547 suggests connection-request handling, but no client has been inspected. The
+class is documented here and is not added to the map as a TR-069 line. The same
+query outside Korea returned 14,354 matches with no comparable concentration.
+
 <a id="zte-status-line"></a>
 ## ZTE: the opaque value does not separate generations
 
@@ -417,13 +513,14 @@ one is present.
 | Sercomm layout | HTTP/1.0 401 Unauthorized | realm, nonce, algorithm, qop; no spaces | Decimal | None |
 | Gateway realm | HTTP/1.1 401 Unauthorized | realm, nonce, algorithm, qop; no spaces | Decimal | None |
 | KT layout | HTTP/1.1 401 Authorization Required | realm, nonce, qop | 16 hex | None |
+| KT class without a challenge | HTTP/1.1 401 Unauthorized | No challenge | None | None |
 | gSOAP 2.7 plugin | HTTP/1.1 401 Unauthorized | realm, qop, nonce, opaque | 20 hex | 8 hex |
 | ZTE | HTTP/1.0 or HTTP/1.1 | realm, qop, nonce, opaque, Algorithm | 32 hex | Fixed Base64 text |
 | netcwmp-derived, first variant | HTTP/1.1 401 Unauthorized | qop, nonce, opaque, realm | 32 hex | Empty |
 | netcwmp-derived, second variant | HTTP/1.1 401 Unauthorized | realm, qop, nonce, opaque, algorithm | 32 hex | 8 hex |
 | YapsieWorld | HTTP/1.1 401 Unauthorized | realm, qop, nonce, opaque | 32 hex | 32 hex |
 | DSLForum | HTTP/1.1 401 Unauthorized | realm, algorithm, qop, stale, nonce, opaque | 32 hex | 32 hex |
-| Broadcom tr69c | HTTP/1.1 401 Unauthorized | realm, domain, nonce, qop, algorithm, opaque | Base64 | Fixed 31 characters; one saved variant omits it |
+| Broadcom tr69c | HTTP/1.1 401 Unauthorized | realm, domain, nonce, qop, algorithm, opaque | Base64 | Fixed 31 characters; [a second form omits it](DEANON-IGDAUTH.md#responses-without-opaque) |
 
 The rows describe saved responses reviewed between October and December 2026.
 They cover format only. See the [ranked hypothesis table](FINGERPRINT-HYPOTHESES.md)

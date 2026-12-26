@@ -848,12 +848,6 @@
     "es": "La atribución del componente a Works Systems OneAgent TR queda confirmada por plantillas binarias públicas, metadatos de compilación y avisos de autoría. Identificar al OEM del dispositivo requiere evidencia adicional.",
     "zh": "公开的二进制模板、构建元数据和源码版权声明确认组件属于 Works Systems OneAgent TR。确定设备 OEM 需要另行取证。"
   },
-  "Broadcom CMS tr69c; public ZyXEL binary anchor": {
-    "en": "Broadcom CMS tr69c; public ZyXEL binary anchor",
-    "ru": "Broadcom CMS tr69c; подтверждён публичным бинарником ZyXEL",
-    "es": "Broadcom CMS tr69c; referencia binaria pública ZyXEL",
-    "zh": "Broadcom CMS tr69c；公开 ZyXEL 二进制证据"
-  },
   "Realm, challenge parameter order and fixed opaque marker match the public VMG1312-B10A tr69c binary. Pinned source, SHA-256 and offsets are in the dossier.": {
     "en": "Realm, challenge parameter order and fixed opaque marker match the public VMG1312-B10A tr69c binary. Pinned source, SHA-256 and offsets are in the dossier.",
     "ru": "Realm, порядок параметров challenge и фиксированный opaque совпадают с публичным tr69c из VMG1312-B10A. В досье — исходный файл, SHA-256 и смещения.",
@@ -1292,10 +1286,58 @@
     "es": "El 11 de diciembre de 2026 el puerto 8085 reunía 1.956 de las 50.559 coincidencias de Singapur, de modo que ese segmento no representa a toda la población del país.",
     "zh": "2026 年 12 月 11 日，新加坡 50,559 条匹配中只有 1,956 条位于 8085 端口，因此该切片不能代表新加坡的全部结果。"
   },
-  "The httpd and csmd executables from one Askey RTF3505VW image contain no DSLForum realm. That image’s TR-069 client has not been inspected, so the Askey lead stays open.": {
-    "en": "The httpd and csmd executables from one Askey RTF3505VW image contain no DSLForum realm. That image’s TR-069 client has not been inspected, so the Askey lead stays open.",
-    "ru": "В файлах httpd и csmd из одного образа Askey RTF3505VW нет realm DSLForum. Клиент TR-069 из этого образа ещё не изучен, поэтому версия с Askey остаётся открытой.",
-    "es": "Los ejecutables httpd y csmd de una imagen Askey RTF3505VW no contienen el realm DSLForum. El cliente TR-069 de esa imagen no se ha examinado, por lo que la pista de Askey sigue abierta.",
-    "zh": "一份 Askey RTF3505VW 固件中的 httpd 和 csmd 可执行文件不含 DSLForum realm。该固件的 TR-069 客户端尚未检查，因此 Askey 线索仍未关闭。"
+  "Broadcom CMS tr69c; public ZyXEL and Askey binary anchors": {
+    "en": "Broadcom CMS tr69c; public ZyXEL and Askey binary anchors",
+    "ru": "Broadcom CMS tr69c; подтверждён публичными бинарниками ZyXEL и Askey",
+    "es": "Broadcom CMS tr69c; referencias binarias públicas ZyXEL y Askey",
+    "zh": "Broadcom CMS tr69c；公开 ZyXEL 与 Askey 二进制证据"
+  },
+  "An Askey RTF3505VW client contains the same challenge format, opaque marker and realm. The component is therefore used by at least two manufacturers.": {
+    "en": "An Askey RTF3505VW client contains the same challenge format, opaque marker and realm. The component is therefore used by at least two manufacturers.",
+    "ru": "В клиенте Askey RTF3505VW те же формат запроса аутентификации, маркер opaque и realm. Значит, этот компонент используют как минимум два производителя.",
+    "es": "Un cliente de Askey RTF3505VW contiene el mismo formato de desafío, marcador opaque y realm. Por tanto, al menos dos fabricantes usan el componente.",
+    "zh": "Askey RTF3505VW 的客户端含有相同的质询格式、opaque 标记和 realm，说明至少有两家制造商使用该组件。"
+  },
+  "About a quarter of the matches omit opaque, including the whole Polish port-49501 slice. The four inspected clients all contain it, so the build behind this form is unknown.": {
+    "en": "About a quarter of the matches omit opaque, including the whole Polish port-49501 slice. The four inspected clients all contain it, so the build behind this form is unknown.",
+    "ru": "Примерно в четверти совпадений нет opaque, в том числе во всём польском срезе порта 49501. Во всех четырёх изученных клиентах он есть, поэтому сборка с таким ответом неизвестна.",
+    "es": "Cerca de una cuarta parte de las coincidencias omite opaque, incluido todo el segmento polaco del puerto 49501. Los cuatro clientes examinados lo contienen, así que se desconoce qué compilación produce esta forma.",
+    "zh": "约四分之一的匹配结果不含 opaque，其中包括波兰 49501 端口的全部结果。四个受检客户端均含有该参数，因此产生这种响应的版本尚不清楚。"
+  },
+  "The httpd, csmd and tr69c executables from Askey RTF3505VW images contain no DSLForum realm. The tr69c client belongs to the IgdAuthentication line, so this model is an unlikely source.": {
+    "en": "The httpd, csmd and tr69c executables from Askey RTF3505VW images contain no DSLForum realm. The tr69c client belongs to the IgdAuthentication line, so this model is an unlikely source.",
+    "ru": "В файлах httpd, csmd и tr69c из образов Askey RTF3505VW нет realm DSLForum. Клиент tr69c относится к линии IgdAuthentication, поэтому эта модель вряд ли даёт такой ответ.",
+    "es": "Los ejecutables httpd, csmd y tr69c de imágenes Askey RTF3505VW no contienen el realm DSLForum. El cliente tr69c pertenece a la línea IgdAuthentication, por lo que este modelo es un origen poco probable.",
+    "zh": "Askey RTF3505VW 固件中的 httpd、csmd 和 tr69c 可执行文件均不含 DSLForum realm。其 tr69c 客户端属于 IgdAuthentication 系列，因此该型号不太可能是来源。"
+  },
+  "A separate class of 2,556,001 matches on Korean port 7547 returns 401 without a challenge, nearly all in the Korea Telecom network. Its protocol is not confirmed, and it is not included in this line.": {
+    "en": "A separate class of 2,556,001 matches on Korean port 7547 returns 401 without a challenge, nearly all in the Korea Telecom network. Its protocol is not confirmed, and it is not included in this line.",
+    "ru": "Отдельный класс на корейском порту 7547, 2 556 001 совпадение, отвечает 401 без запроса аутентификации. Почти все они в сети Korea Telecom. Протокол не подтверждён, в эту линию класс не входит.",
+    "es": "Una clase aparte de 2.556.001 coincidencias en el puerto 7547 de Corea devuelve 401 sin desafío, casi todas en la red de Korea Telecom. Su protocolo no está confirmado y no se incluye en esta línea.",
+    "zh": "韩国 7547 端口上另有一类响应，共 2,556,001 条匹配，返回 401 但不含认证质询，几乎全部位于 Korea Telecom 网络。其协议尚未确认，未计入本系列。"
+  },
+  "On 25 December 2026, 61,932 port-7170 matches contained keep-alive and 27 did not. The option is a stable part of this response.": {
+    "en": "On 25 December 2026, 61,932 port-7170 matches contained keep-alive and 27 did not. The option is a stable part of this response.",
+    "ru": "25 декабря 2026 года на порту 7170 keep-alive был в 61 932 совпадениях и отсутствовал в 27. Это постоянная часть ответа.",
+    "es": "El 25 de diciembre de 2026, 61.932 coincidencias del puerto 7170 contenían keep-alive y 27 no. La opción es una parte estable de esta respuesta.",
+    "zh": "2026 年 12 月 25 日，7170 端口有 61,932 条匹配含 keep-alive，27 条不含。该选项是此响应的稳定组成部分。"
+  },
+  "All matches on 25 December 2026 share one reply form across operators. Three TP-Link images for WindTre contain a client with that reply template and body. No image for SFR, Sky, TPG or StarHub has been inspected.": {
+    "en": "All matches on 25 December 2026 share one reply form across operators. Three TP-Link images for WindTre contain a client with that reply template and body. No image for SFR, Sky, TPG or StarHub has been inspected.",
+    "ru": "Все совпадения на 25 декабря 2026 года имеют одну форму ответа у разных операторов. Три образа TP-Link для WindTre содержат клиент с тем же шаблоном и телом ответа. Образы для SFR, Sky, TPG и StarHub не изучались.",
+    "es": "Todas las coincidencias del 25 de diciembre de 2026 comparten una misma forma de respuesta entre operadores. Tres imágenes de TP-Link para WindTre contienen un cliente con esa plantilla y ese cuerpo de respuesta. No se ha examinado ninguna imagen para SFR, Sky, TPG o StarHub.",
+    "zh": "2026 年 12 月 25 日的所有匹配在各运营商网络中均使用同一种响应形式。三份供 WindTre 使用的 TP-Link 固件含有具备相同响应模板和正文的客户端。SFR、Sky、TPG 和 StarHub 的固件尚未检查。"
+  },
+  "TP-Link images for the WindTre XX800v, VX830v and XB432v contain this client. Header order and the 15-byte body match replies from the WindTre network.": {
+    "en": "TP-Link images for the WindTre XX800v, VX830v and XB432v contain this client. Header order and the 15-byte body match replies from the WindTre network.",
+    "ru": "Образы TP-Link для моделей WindTre XX800v, VX830v и XB432v содержат этот клиент. Порядок заголовков и тело из 15 байт совпадают с ответами из сети WindTre.",
+    "es": "Las imágenes de TP-Link para los modelos XX800v, VX830v y XB432v de WindTre contienen este cliente. El orden de las cabeceras y el cuerpo de 15 bytes coinciden con las respuestas de la red de WindTre.",
+    "zh": "WindTre 的 XX800v、VX830v 和 XB432v 所用 TP-Link 固件含有该客户端，其响应头顺序和 15 字节正文与 WindTre 网络中的响应一致。"
+  },
+  "TP-Link firmware anchor: XX800v, VX830v, XB432v": {
+    "en": "TP-Link firmware anchor: XX800v, VX830v, XB432v",
+    "ru": "Подтверждено прошивками TP-Link: XX800v, VX830v, XB432v",
+    "es": "Confirmado en firmware de TP-Link: XX800v, VX830v, XB432v",
+    "zh": "TP-Link 固件证据：XX800v、VX830v、XB432v"
   }
 }

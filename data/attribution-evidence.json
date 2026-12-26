@@ -95,10 +95,10 @@
       ],
       "reviewed_at": "2026-12-26",
       "summary": {
-        "en": "The public ZyXEL VMG1312-B10A binary matches the realm, challenge parameter order and fixed opaque marker. This anchors the shared software component.",
-        "ru": "Публичный бинарник ZyXEL VMG1312-B10A совпадает по realm, порядку параметров challenge и фиксированному opaque-маркеру. Это опорный образец общего программного компонента.",
-        "es": "El binario público de ZyXEL VMG1312-B10A coincide en realm, orden de parámetros del challenge y marcador opaque fijo. Sirve como referencia del componente compartido.",
-        "zh": "公开的 ZyXEL VMG1312-B10A 二进制在 realm、认证质询参数顺序和固定 opaque 标记上匹配，为共享软件组件提供可核验样本。"
+        "en": "Public ZyXEL and Askey binaries match the realm, challenge parameter order and fixed opaque marker. This anchors the shared software component in devices of two manufacturers.",
+        "ru": "Публичные бинарники ZyXEL и Askey совпадают по realm, порядку параметров challenge и фиксированному opaque-маркеру. Это подтверждает общий программный компонент в устройствах двух производителей.",
+        "es": "Los binarios públicos de ZyXEL y Askey coinciden en realm, orden de parámetros del challenge y marcador opaque fijo. Esto confirma el componente compartido en dispositivos de dos fabricantes.",
+        "zh": "公开的 ZyXEL 与 Askey 二进制在 realm、认证质询参数顺序和固定 opaque 标记上匹配，证实两家制造商的设备使用同一软件组件。"
       },
       "sources": [
         {
@@ -108,6 +108,10 @@
         {
           "file": "DEANON-IGDAUTH.md",
           "anchor": "three-build-comparison"
+        },
+        {
+          "file": "DEANON-IGDAUTH.md",
+          "anchor": "askey-rtf3505vw"
         }
       ],
       "artifacts": [
@@ -136,6 +140,14 @@
           "version": "CZW002-4.12.009.0",
           "marker": "opaque marker @ 0x3d1a8; challenge @ 0x3d1c8; IgdAuthentication @ 0x3d558",
           "sha256": "0e07eebf88297200aa8e22cd706fc988b3522535e572c929a4ef7aa17bbf5f4f"
+        },
+        {
+          "title": "Askey RTF3505VW · tr69c",
+          "kind": "firmware",
+          "url": "https://github.com/R4to0/Askey-RTF3505VW-dump/blob/096df9a2e845def5fbc3a51c8dc089637e48e090/mtd0_dump/bin/tr69c",
+          "commit": "096df9a2e845def5fbc3a51c8dc089637e48e090",
+          "marker": "opaque marker @ 0x2ec38; challenge @ 0x2ec58; IgdAuthentication @ 0x2f074",
+          "sha256": "2f904ee1b50dc6494a0140ca7f5cafa91d0f927ac6696d30919cc5d15606d9a0"
         }
       ]
     },
@@ -276,6 +288,52 @@
           "version": "1.2.0 Build 220112",
           "marker": "tr069 http server @ 0x17e48; Vary: accept-language @ 0x17ef4; Accept-Ranges: bytes @ 0x17f0b",
           "sha256": "20989d127a9bccfeea3adecfa2b939a84141d192cb248483faa550c1d4a8e107"
+        }
+      ]
+    },
+    {
+      "id": "tplink-windtre-images",
+      "title": "TP-Link for WindTre · tr069 http server",
+      "lines": [
+        "windtre-tr069-http-server"
+      ],
+      "reviewed_at": "2026-12-26",
+      "summary": {
+        "en": "Three official TP-Link images for WindTre contain /bin/cwmp with the response template and body seen in the WindTre network. The images are encrypted; the hashes identify the unpacked executables.",
+        "ru": "Три официальных образа TP-Link для WindTre содержат /bin/cwmp с тем же шаблоном и телом ответа, что видны в сети WindTre. Образы зашифрованы; хеши относятся к распакованным исполняемым файлам.",
+        "es": "Tres imágenes oficiales de TP-Link para WindTre contienen /bin/cwmp con la plantilla y el cuerpo de respuesta observados en la red de WindTre. Las imágenes están cifradas; los hashes identifican los ejecutables extraídos.",
+        "zh": "三份供 WindTre 使用的 TP-Link 官方固件均含 /bin/cwmp，其响应模板和正文与 WindTre 网络中的响应一致。固件已加密；所列哈希对应解包后的可执行文件。"
+      },
+      "sources": [
+        {
+          "file": "FINGERPRINTS.md",
+          "anchor": "windtre-tplink-images"
+        }
+      ],
+      "artifacts": [
+        {
+          "title": "XX800v (WindTre) · /bin/cwmp",
+          "kind": "firmware",
+          "url": "https://static.tp-link.com/upload/firmware/2026/202604/20260408/XX800v_1.0_WI_20231031.zip",
+          "version": "1.0 WI 20231031",
+          "marker": "tr069 http server @ 0x30339; response template @ 0x302bc; Vary: accept-language @ 0x303e3; Accept-Ranges: bytes @ 0x303fa",
+          "sha256": "e57edbfa3e58b7de06282e3600d1129bc8dc03681f83a008c3027219c4eb8ddd"
+        },
+        {
+          "title": "VX830v (WindTre) · /bin/cwmp",
+          "kind": "firmware",
+          "url": "https://static.tp-link.com/upload/firmware/2026/202603/20260324/VX830v_1.0_WI_20250703.zip",
+          "version": "1.0 WI 20250703",
+          "marker": "tr069 http server @ 0x616c8; response template @ 0x616e0; Vary: accept-language @ 0x617f8; Accept-Ranges: bytes @ 0x6180f",
+          "sha256": "ff9bdd4addbbe818175315f31fcada643de3af1f3eba564bbe1d9482128093a0"
+        },
+        {
+          "title": "XB432v (WindTre) · /bin/cwmp",
+          "kind": "firmware",
+          "url": "https://static.tp-link.com/upload/firmware/2026/202604/20260408/XB432v_1.0_WI_20250919.zip",
+          "version": "1.0 WI 20250919",
+          "marker": "tr069 http server @ 0x5c380; response template @ 0x5c398; Vary: accept-language @ 0x5c4b0; Accept-Ranges: bytes @ 0x5c4c7",
+          "sha256": "fbbadfd9d001028988fdba9768671a03bd97fe5b7a10d5ee1cbf0d0dfa9569fb"
         }
       ]
     },

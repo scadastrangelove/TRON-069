@@ -54,12 +54,21 @@ Reviewed 26 December 2026. This file records status, not instructions to run sca
   result; track multi-product concatenated banners separately as likely
   sensor markers. Public phrasing: "Apache in the banner: different
   implementations and response profiles."
-- [ ] Test the Askey lead for the DSLForum response class using the model
+- [x] Test the Askey lead for the DSLForum response class using the model
   references in [NOTES §9.44](NOTES.md#section-9.44). Record a public firmware
   source, version and binary hash; compare the exact CR realm and response
   template. A model listing or WPS component match does not close attribution.
-  December 26: `httpd` and `csmd` from one RTF3505VW image lack the realm. Its
-  TR-069 client still has to be inspected.
+  December 26: `httpd`, `csmd` and `tr69c` from RTF3505VW images lack the realm.
+  The client belongs to the IgdAuthentication line
+  ([comparison](DEANON-IGDAUTH.md#askey-rtf3505vw)).
+- [ ] Find a DSLForum client in an O2 or Deutsche Telekom image.
+- [ ] Obtain an IgdAuthentication client that omits `opaque`, for example from a
+  Play or Telecom Argentina device
+  ([split](DEANON-IGDAUTH.md#responses-without-opaque)).
+- [x] Inspect the TR-069 client in the WindTre XX800v, VX830v and XB432v images.
+  All three contain `tr069 http server`
+  ([comparison](FINGERPRINTS.md#windtre-tplink-images)).
+- [ ] Find a TP-Link image for SFR, Sky, TPG or StarHub with the same client.
 - [x] Add all-port RomPager and mini_httpd lines, version/port slices and
   possible sensor-contamination context (see LEGACY-HTTP.md).
 - [x] Record the Airties port-9080 CPE-management correction in ACS-HUNT.md;
@@ -105,7 +114,8 @@ part of the public repository. Daily collection is supported but not scheduled.
 - [ ] Obtain a response sample for `Westell Secure`; its public template differs
   from the Sercomm layout.
 - [ ] Inspect a Korea Telecom client to confirm the shared `ktcems.com` / `qacafe`
-  implementation, and classify Korean 401 responses that carry no challenge.
+  implementation and to show whether the 401 class without a challenge is a
+  TR-069 listener ([class](FINGERPRINTS.md#kt-plain-401)).
 - [x] Expand the passive IgdAuth sample and compare the marker format with SDK
   sources (resolved October 14: the family is the Broadcom tr69c client,
   binary-proven via a public ZyXEL device tree; the marker is a hardcoded

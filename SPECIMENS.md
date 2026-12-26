@@ -4,7 +4,7 @@ Inspected firmware, source trees, bounded negative results and reported leads.
 Related atlas lines identify the research question. Partial, negative and pending
 records do not assign a device to a measured fleet.
 
-Reviewed: **2026-12-26**. 20 records.
+Reviewed: **2026-12-26**. 24 records.
 
 [Browse in the atlas](https://scadastrangelove.github.io/TRON-069/#lang=en&tab=wanted)
 
@@ -23,6 +23,7 @@ Reviewed: **2026-12-26**. 20 records.
 | [ZyXEL VMG1312-B10A](#zyxel-vmg1312) | Binary / dump | Match in sample | Artifact checked |
 | [ZyXEL C1000Z · CenturyLink](#zyxel-c1000z) | Binary / dump | Match in sample | Artifact checked |
 | [ZyXEL C1100Z · CenturyLink](#zyxel-c1100z) | Binary / dump | Match in sample | Artifact checked |
+| [Askey RTF3505VW](#askey-rtf3505vw) | Binary / dump | Match in sample | Artifact checked |
 | [Sky SR102](#sky-sr102) | Binary / dump | Awaiting verification | Reported lead |
 | [Nokia FastMile 5G Gateway 3.2](#nokia-fastmile-32) | Binary / dump | Match in sample | Artifact checked |
 | [Arcadyan ARV7519RW22 · Orange](#arcadyan-arv7519rw22) | Firmware container | Partial extraction | Reported lead |
@@ -32,6 +33,9 @@ Reviewed: **2026-12-26**. 20 records.
 | [ZTE F670L · V9.0.11P1N40](#zte-f670l-p1n40-cspd) | Binary / dump | Match in sample | Published research note |
 | [TP-Link Archer VR1600v V1 (AU)](#tplink-vr1600v-v1) | Firmware image | Match in sample | Artifact checked |
 | [TP-Link Archer VR600v V2 (EU)](#tplink-vr600v-v2) | Firmware image | Match in sample | Artifact checked |
+| [TP-Link XX800v (WindTre)](#tplink-xx800v-windtre) | Firmware image | Match in sample | Artifact checked |
+| [TP-Link VX830v (WindTre)](#tplink-vx830v-windtre) | Firmware image | Match in sample | Artifact checked |
+| [TP-Link XB432v (WindTre)](#tplink-xb432v-windtre) | Firmware image | Match in sample | Artifact checked |
 
 <a id="tplink-vr1600v-v2"></a>
 ## TP-Link Archer VR1600v V2
@@ -206,6 +210,21 @@ Version: `CZW002-4.12.009.0`.
 
 Research: [DEANON-IGDAUTH.md](DEANON-IGDAUTH.md#three-build-comparison) · [NOTES.md](NOTES.md#section-9.44) · [FINGERPRINTS.md](FINGERPRINTS.md#specimen-review-20261111).
 
+<a id="askey-rtf3505vw"></a>
+## Askey RTF3505VW
+
+The tr69c client from a public flash dump has the same challenge format, opaque marker and realm as the ZyXEL builds. It contains no DSLForum realm.
+
+Result: **Match in sample**. Evidence: Artifact checked.
+
+Related research: `igdauthentication`.
+
+- [Askey RTF3505VW · tr69c](https://github.com/R4to0/Askey-RTF3505VW-dump/blob/096df9a2e845def5fbc3a51c8dc089637e48e090/mtd0_dump/bin/tr69c) — SHA-256 `2f904ee1b50dc6494a0140ca7f5cafa91d0f927ac6696d30919cc5d15606d9a0`.
+
+Still needed: exact release / revision.
+
+Research: [DEANON-IGDAUTH.md](DEANON-IGDAUTH.md#askey-rtf3505vw).
+
 <a id="sky-sr102"></a>
 ## Sky SR102
 
@@ -338,3 +357,48 @@ Version: `1.2.0 Build 220112`.
 - [Archer VR600v V2 (EU) · /usr/bin/cwmp](https://static.tp-link.com/upload/firmware/2022/202201/20220113/Archer_VR600v%28EU%29_v2_220112.zip) — SHA-256 `20989d127a9bccfeea3adecfa2b939a84141d192cb248483faa550c1d4a8e107`.
 
 Research: [FINGERPRINTS.md](FINGERPRINTS.md#archer-vr-three-builds).
+
+<a id="tplink-xx800v-windtre"></a>
+## TP-Link XX800v (WindTre)
+
+The unpacked official image contains /bin/cwmp with the tr069 http server response template and its 15-byte body. Platform: Broadcom BCM963xx.
+
+Result: **Match in sample**. Evidence: Artifact checked.
+
+Related research: `tr069-http-server`, `windtre-tr069-http-server`.
+
+Version: `1.0 WI 20231031`.
+
+- [XX800v (WindTre) · /bin/cwmp](https://static.tp-link.com/upload/firmware/2026/202604/20260408/XX800v_1.0_WI_20231031.zip) — SHA-256 `e57edbfa3e58b7de06282e3600d1129bc8dc03681f83a008c3027219c4eb8ddd`.
+
+Research: [FINGERPRINTS.md](FINGERPRINTS.md#windtre-tplink-images).
+
+<a id="tplink-vx830v-windtre"></a>
+## TP-Link VX830v (WindTre)
+
+The unpacked official image contains /bin/cwmp with the tr069 http server response template and its 15-byte body. Platform: MediaTek MT7986.
+
+Result: **Match in sample**. Evidence: Artifact checked.
+
+Related research: `tr069-http-server`, `windtre-tr069-http-server`.
+
+Version: `1.0 WI 20250703`.
+
+- [VX830v (WindTre) · /bin/cwmp](https://static.tp-link.com/upload/firmware/2026/202603/20260324/VX830v_1.0_WI_20250703.zip) — SHA-256 `ff9bdd4addbbe818175315f31fcada643de3af1f3eba564bbe1d9482128093a0`.
+
+Research: [FINGERPRINTS.md](FINGERPRINTS.md#windtre-tplink-images).
+
+<a id="tplink-xb432v-windtre"></a>
+## TP-Link XB432v (WindTre)
+
+The unpacked official image contains /bin/cwmp with the tr069 http server response template and its 15-byte body. Platform: Airoha AN7551.
+
+Result: **Match in sample**. Evidence: Artifact checked.
+
+Related research: `tr069-http-server`, `windtre-tr069-http-server`.
+
+Version: `1.0 WI 20250919`.
+
+- [XB432v (WindTre) · /bin/cwmp](https://static.tp-link.com/upload/firmware/2026/202604/20260408/XB432v_1.0_WI_20250919.zip) — SHA-256 `fbbadfd9d001028988fdba9768671a03bd97fe5b7a10d5ee1cbf0d0dfa9569fb`.
+
+Research: [FINGERPRINTS.md](FINGERPRINTS.md#windtre-tplink-images).

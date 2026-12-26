@@ -88,7 +88,7 @@ Research: [DEANON-TR069CLIENT.md](DEANON-TR069CLIENT.md#public-evidence)
 <a id="broadcom-cms-tr69c"></a>
 ## Broadcom CMS tr69c
 
-The public ZyXEL VMG1312-B10A binary matches the realm, challenge parameter order and fixed opaque marker. This anchors the shared software component.
+Public ZyXEL and Askey binaries match the realm, challenge parameter order and fixed opaque marker. This anchors the shared software component in devices of two manufacturers.
 
 Reviewed: **2026-12-26**.
 
@@ -128,7 +128,17 @@ Commit: `e4accfd59826698ac1c07b8014fb3eaa55474e5c`.
 
 SHA-256: `0e07eebf88297200aa8e22cd706fc988b3522535e572c929a4ef7aa17bbf5f4f`.
 
-Research: [DEANON-IGDAUTH.md](DEANON-IGDAUTH.md#public-evidence) · [DEANON-IGDAUTH.md](DEANON-IGDAUTH.md#three-build-comparison)
+### [Askey RTF3505VW · tr69c](https://github.com/R4to0/Askey-RTF3505VW-dump/blob/096df9a2e845def5fbc3a51c8dc089637e48e090/mtd0_dump/bin/tr69c)
+
+Type: firmware binary.
+
+Fingerprint: `opaque marker @ 0x2ec38; challenge @ 0x2ec58; IgdAuthentication @ 0x2f074`.
+
+Commit: `096df9a2e845def5fbc3a51c8dc089637e48e090`.
+
+SHA-256: `2f904ee1b50dc6494a0140ca7f5cafa91d0f927ac6696d30919cc5d15606d9a0`.
+
+Research: [DEANON-IGDAUTH.md](DEANON-IGDAUTH.md#public-evidence) · [DEANON-IGDAUTH.md](DEANON-IGDAUTH.md#three-build-comparison) · [DEANON-IGDAUTH.md](DEANON-IGDAUTH.md#askey-rtf3505vw)
 
 <a id="easycwmp"></a>
 ## Piva Software easycwmp
@@ -250,6 +260,47 @@ Version: `1.2.0 Build 220112`.
 SHA-256: `20989d127a9bccfeea3adecfa2b939a84141d192cb248483faa550c1d4a8e107`.
 
 Research: [FINGERPRINTS.md](FINGERPRINTS.md#tplink-works-lineage) · [NOTES.md](NOTES.md#section-9.34) · [FINGERPRINTS.md](FINGERPRINTS.md#archer-vr-three-builds)
+
+<a id="tplink-windtre-images"></a>
+## TP-Link for WindTre · tr069 http server
+
+Three official TP-Link images for WindTre contain /bin/cwmp with the response template and body seen in the WindTre network. The images are encrypted; the hashes identify the unpacked executables.
+
+Reviewed: **2026-12-26**.
+
+Atlas lines: `windtre-tr069-http-server`.
+
+### [XX800v (WindTre) · /bin/cwmp](https://static.tp-link.com/upload/firmware/2026/202604/20260408/XX800v_1.0_WI_20231031.zip)
+
+Type: firmware binary.
+
+Fingerprint: `tr069 http server @ 0x30339; response template @ 0x302bc; Vary: accept-language @ 0x303e3; Accept-Ranges: bytes @ 0x303fa`.
+
+Version: `1.0 WI 20231031`.
+
+SHA-256: `e57edbfa3e58b7de06282e3600d1129bc8dc03681f83a008c3027219c4eb8ddd`.
+
+### [VX830v (WindTre) · /bin/cwmp](https://static.tp-link.com/upload/firmware/2026/202603/20260324/VX830v_1.0_WI_20250703.zip)
+
+Type: firmware binary.
+
+Fingerprint: `tr069 http server @ 0x616c8; response template @ 0x616e0; Vary: accept-language @ 0x617f8; Accept-Ranges: bytes @ 0x6180f`.
+
+Version: `1.0 WI 20250703`.
+
+SHA-256: `ff9bdd4addbbe818175315f31fcada643de3af1f3eba564bbe1d9482128093a0`.
+
+### [XB432v (WindTre) · /bin/cwmp](https://static.tp-link.com/upload/firmware/2026/202604/20260408/XB432v_1.0_WI_20250919.zip)
+
+Type: firmware binary.
+
+Fingerprint: `tr069 http server @ 0x5c380; response template @ 0x5c398; Vary: accept-language @ 0x5c4b0; Accept-Ranges: bytes @ 0x5c4c7`.
+
+Version: `1.0 WI 20250919`.
+
+SHA-256: `fbbadfd9d001028988fdba9768671a03bd97fe5b7a10d5ee1cbf0d0dfa9569fb`.
+
+Research: [FINGERPRINTS.md](FINGERPRINTS.md#windtre-tplink-images)
 
 <a id="netcwmp"></a>
 ## netcwmp (open-source CWMP client)

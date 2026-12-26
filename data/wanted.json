@@ -62,10 +62,10 @@
       "line": "dt-speedport-sdk",
       "status": "wanted",
       "context": {
-        "en": "A response class seen mainly in Germany, Singapore, the United Kingdom and the Netherlands. Ports include 7170, 1024, 7547, 30005, 1025 and 8085. The component supplier remains unresolved; two executables from an Askey RTF3505VW image did not contain the realm.",
-        "ru": "Класс ответов, который встречается в основном в Германии, Сингапуре, Великобритании и Нидерландах. Порты: 7170, 1024, 7547, 30005, 1025, 8085 и другие. Поставщик компонента не установлен; в двух файлах из образа Askey RTF3505VW этого realm нет.",
-        "es": "Clase de respuesta observada sobre todo en Alemania, Singapur, Reino Unido y Países Bajos. Entre los puertos figuran 7170, 1024, 7547, 30005, 1025 y 8085. El proveedor sigue sin identificarse; dos ejecutables de una imagen Askey RTF3505VW no contenían el realm.",
-        "zh": "主要见于德国、新加坡、英国和荷兰的响应类别，端口包括 7170、1024、7547、30005、1025 和 8085。组件供应商仍未确定；一份 Askey RTF3505VW 固件中的两个可执行文件不含该 realm。"
+        "en": "A response class seen mainly in Germany, Singapore, the United Kingdom and the Netherlands. Ports include 7170, 1024, 7547, 30005, 1025 and 8085. The component supplier remains unresolved; three executables from Askey RTF3505VW images, including the TR-069 client, do not contain the realm.",
+        "ru": "Класс ответов, который встречается в основном в Германии, Сингапуре, Великобритании и Нидерландах. Порты: 7170, 1024, 7547, 30005, 1025, 8085 и другие. Поставщик компонента не установлен; в трёх файлах из образов Askey RTF3505VW, включая клиент TR-069, этого realm нет.",
+        "es": "Clase de respuesta observada sobre todo en Alemania, Singapur, Reino Unido y Países Bajos. Entre los puertos figuran 7170, 1024, 7547, 30005, 1025 y 8085. El proveedor sigue sin identificarse; tres ejecutables de imágenes Askey RTF3505VW, incluido el cliente TR-069, no contienen el realm.",
+        "zh": "主要见于德国、新加坡、英国和荷兰的响应类别，端口包括 7170、1024、7547、30005、1025 和 8085。组件供应商仍未确定；Askey RTF3505VW 固件中的三个可执行文件（包括 TR-069 客户端）均不含该 realm。"
       },
       "needed": {
         "en": "Firmware, GPL sources or a component binary matching the DSLForum CPE Management response, with model, version and operator context.",
@@ -77,6 +77,30 @@
         {
           "file": "FINGERPRINTS.md",
           "anchor": "dslforum-cpe-management"
+        }
+      ]
+    },
+    {
+      "id": "tplink-operator-images",
+      "title": "tr069 http server: SFR, Sky, TPG, StarHub",
+      "line": "tr069-http-server",
+      "status": "wanted",
+      "context": {
+        "en": "Three TP-Link images for WindTre contain the tr069 http server client. The same reply appears at SFR, Sky, TPG and StarHub, but we have not inspected firmware for those operators.",
+        "ru": "Три образа TP-Link для WindTre содержат клиент tr069 http server. Такой же ответ виден у SFR, Sky, TPG и StarHub, но прошивки для этих операторов мы не изучали.",
+        "es": "Tres imágenes de TP-Link para WindTre contienen el cliente tr069 http server. La misma respuesta aparece en SFR, Sky, TPG y StarHub, pero no hemos examinado firmware para esos operadores.",
+        "zh": "三份供 WindTre 使用的 TP-Link 固件含有 tr069 http server 客户端。SFR、Sky、TPG 和 StarHub 网络中也有相同响应，但我们尚未检查这些运营商的固件。"
+      },
+      "needed": {
+        "en": "A public firmware image, or the TR-069 client from your own device, with model, version and SHA-256. Do not include credentials or serial numbers.",
+        "ru": "Публичный образ прошивки или клиент TR-069 с вашего собственного устройства, с моделью, версией и SHA-256. Без учётных данных и серийных номеров.",
+        "es": "Una imagen pública de firmware o el cliente TR-069 de su propio dispositivo, con modelo, versión y SHA-256. No incluya credenciales ni números de serie.",
+        "zh": "公开固件，或来自您自有设备的 TR-069 客户端，并附型号、版本和 SHA-256。请勿包含凭据或序列号。"
+      },
+      "sources": [
+        {
+          "file": "FINGERPRINTS.md",
+          "anchor": "tplink-reply-uniformity"
         }
       ]
     },

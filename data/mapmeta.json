@@ -148,7 +148,8 @@
       "findings": [
         "The signature was found in an inspected TP-Link Archer VR1600v V2 image; firmware is not redistributed.",
         "Response evidence does not establish a hardware model or exploitability.",
-        "The inspected Archer VR1600v V2 handler belongs to the Works Systems openagent code family. Corresponding function names and the 401 header template link it to the public GPL source."
+        "The inspected Archer VR1600v V2 handler belongs to the Works Systems openagent code family. Corresponding function names and the 401 header template link it to the public GPL source.",
+        "All matches on 25 December 2026 share one reply form across operators. Three TP-Link images for WindTre contain a client with that reply template and body. No image for SFR, Sky, TPG or StarHub has been inspected."
       ],
       "anomalies": [],
       "overlaps": [
@@ -162,6 +163,14 @@
         }
       ],
       "sources": [
+        {
+          "file": "FINGERPRINTS.md",
+          "anchor": "windtre-tplink-images"
+        },
+        {
+          "file": "FINGERPRINTS.md",
+          "anchor": "tplink-reply-uniformity"
+        },
         {
           "file": "NOTES.md"
         },
@@ -284,16 +293,26 @@
     },
     "igdauthentication": {
       "badge": "proven",
-      "vendor": "Broadcom CMS tr69c; public ZyXEL binary anchor",
+      "vendor": "Broadcom CMS tr69c; public ZyXEL and Askey binary anchors",
       "role": "CPE CR",
       "findings": [
         "Realm, challenge parameter order and fixed opaque marker match the public VMG1312-B10A tr69c binary. Pinned source, SHA-256 and offsets are in the dossier.",
         "The attribution identifies a software component. The same response does not identify every device manufacturer or model.",
         "Inspected ZyXEL C1000Z/C1100Z firmware trees contain both Broadcom CMS tr69c and Broadcom WPS Monitor: management and Wi-Fi components on the same sampled platform.",
-        "The C1000Z and C1100Z builds contain the same challenge format, opaque marker and realm as VMG1312-B10A. Exact revisions, hashes and offsets are in the dossier."
+        "The C1000Z and C1100Z builds contain the same challenge format, opaque marker and realm as VMG1312-B10A. Exact revisions, hashes and offsets are in the dossier.",
+        "An Askey RTF3505VW client contains the same challenge format, opaque marker and realm. The component is therefore used by at least two manufacturers.",
+        "About a quarter of the matches omit opaque, including the whole Polish port-49501 slice. The four inspected clients all contain it, so the build behind this form is unknown."
       ],
       "anomalies": [],
       "sources": [
+        {
+          "file": "DEANON-IGDAUTH.md",
+          "anchor": "askey-rtf3505vw"
+        },
+        {
+          "file": "DEANON-IGDAUTH.md",
+          "anchor": "responses-without-opaque"
+        },
         {
           "file": "DEANON-IGDAUTH.md",
           "anchor": "three-build-comparison"
@@ -431,10 +450,11 @@
       "query_kind": "signature"
     },
     "windtre-tr069-http-server": {
-      "badge": "class",
-      "vendor": "—",
+      "badge": "proven",
+      "vendor": "TP-Link firmware anchor: XX800v, VX830v, XB432v",
       "role": "CPE CR subset",
       "findings": [
+        "TP-Link images for the WindTre XX800v, VX830v and XB432v contain this client. Header order and the 15-byte body match replies from the WindTre network.",
         "WindTre has five platforms: this, Netty, Yapsie, TR069-Client and Huawei",
         "This query is a subset of tr069 http server. Its parent has a TP-Link firmware anchor and Works Systems openagent lineage; the subset does not independently identify a hardware model."
       ],
@@ -445,6 +465,10 @@
         }
       ],
       "sources": [
+        {
+          "file": "FINGERPRINTS.md",
+          "anchor": "windtre-tplink-images"
+        },
         {
           "file": "NOTES.md"
         },
@@ -551,7 +575,7 @@
         "Askey is a firmware research lead from the public WPSplinter model/operator catalog. The DSLForum supplier remains unresolved until the exact CR response template is matched.",
         "Apache-branded HTTP 401 responses have a separate all-port query. Saved DSLForum samples include templates with and without Date; this variation does not resolve the supplier.",
         "Port 8085 accounts for 1,956 of the 50,559 Singapore matches on 11 December 2026, so that slice does not represent the whole Singapore population.",
-        "The httpd and csmd executables from one Askey RTF3505VW image contain no DSLForum realm. That image’s TR-069 client has not been inspected, so the Askey lead stays open."
+        "The httpd, csmd and tr69c executables from Askey RTF3505VW images contain no DSLForum realm. The tr69c client belongs to the IgdAuthentication line, so this model is an unlikely source."
       ],
       "overlaps": [
         {
@@ -672,7 +696,8 @@
       "findings": [
         "The port-7170 slice is associated with TIM. Technicolor and ADB remain candidates; the inspected image does not close attribution.",
         "UK:1024 and Canada:10001 research populations share the realm. They are separate query scopes; TIM:7170 component attribution remains open.",
-        "The response follows the layout of the inspected Sercomm RV6699 client, including the keep-alive header and the trailing Content-length. The HTTP version differs, so the link remains a hypothesis."
+        "The response follows the layout of the inspected Sercomm RV6699 client, including the keep-alive header and the trailing Content-length. The HTTP version differs, so the link remains a hypothesis.",
+        "On 25 December 2026, 61,932 port-7170 matches contained keep-alive and 27 did not. The option is a stable part of this response."
       ],
       "anomalies": [
         "Response evidence does not establish a hardware model or exploitability."
@@ -818,9 +843,14 @@
       "role": "CPE CR",
       "findings": [
         "Korean port-7547 totals greatly exceed named signature counts. Missing indexed authentication headers do not establish silence, filtering or a device implementation.",
-        "Saved qacafe and ktcems.com responses share one layout: 401 Authorization Required, Content-Length first and a 16-character hexadecimal nonce. Both lines are concentrated in Korea Telecom networks, so a shared client is the likely explanation."
+        "Saved qacafe and ktcems.com responses share one layout: 401 Authorization Required, Content-Length first and a 16-character hexadecimal nonce. Both lines are concentrated in Korea Telecom networks, so a shared client is the likely explanation.",
+        "A separate class of 2,556,001 matches on Korean port 7547 returns 401 without a challenge, nearly all in the Korea Telecom network. Its protocol is not confirmed, and it is not included in this line."
       ],
       "sources": [
+        {
+          "file": "FINGERPRINTS.md",
+          "anchor": "kt-plain-401"
+        },
         {
           "file": "FINGERPRINTS.md",
           "anchor": "kt-shared-layout"

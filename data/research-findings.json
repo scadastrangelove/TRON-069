@@ -889,6 +889,40 @@
         "findings",
         "sources"
       ]
+    },
+    {
+      "id": "igdauth-askey-kt-class-20261226",
+      "status": "included-qualified",
+      "lines": [
+        "igdauthentication",
+        "kt-cems",
+        "gateway-realm",
+        "dt-speedport-sdk"
+      ],
+      "source": "FINGERPRINT-HYPOTHESES.md",
+      "news_id": "igdauth-askey-kt-class-20261226",
+      "summary": "Askey tr69c anchor, a second IgdAuthentication response form, a Korea Telecom 401 class with unconfirmed protocol, and a bounded negative for the Authentication realm.",
+      "atlas": [
+        "news",
+        "findings",
+        "sources"
+      ]
+    },
+    {
+      "id": "windtre-tplink-clients-20261226",
+      "status": "included",
+      "lines": [
+        "windtre-tr069-http-server",
+        "tr069-http-server"
+      ],
+      "source": "FINGERPRINTS.md",
+      "news_id": "windtre-tplink-clients-20261226",
+      "summary": "Three official TP-Link images for WindTre contain the tr069 http server client; response template and body match saved WindTre replies.",
+      "atlas": [
+        "news",
+        "findings",
+        "sources"
+      ]
     }
   ],
   "line_sources": {

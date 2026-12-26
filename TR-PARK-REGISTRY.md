@@ -20,7 +20,7 @@ The attribution badge describes evidence about the signature/component. A source
 | <a id="askeycwmp-askey"></a>ASKEYCWMP (Askey) | cpe | 782,930 | 2026-11-01T09:17:34+00:00 | `port:7547 ASKEYCWMP` | [proven](NOTES.md) |
 | <a id="centurylink-lighttpd"></a>CenturyLink lighttpd | cpe | 454,464 | 2026-11-01T09:17:41+00:00 | `port:7547 country:US lighttpd` | [hypothesis](NOTES.md) |
 | <a id="sercomm-cpe-authentication"></a>Sercomm CPE Authentication | cpe | 331,630 | 2026-11-01T09:17:50+00:00 | `"Sercomm CPE Authentication"` | [proven](NOTES.md) |
-| <a id="windtre-tr069-http-server"></a>WindTre tr069-http-server | cpe | 298,363 | 2026-11-01T09:17:47+00:00 | `port:7547 country:IT "tr069 http server"` | [class](NOTES.md) |
+| <a id="windtre-tr069-http-server"></a>WindTre tr069-http-server | cpe | 298,363 | 2026-11-01T09:17:47+00:00 | `port:7547 country:IT "tr069 http server"` | [proven](FINGERPRINTS.md#windtre-tplink-images) |
 | <a id="zte"></a>ZTE | cpe | 280,196 | 2026-11-01T09:17:13+00:00 | `"cpe@zte.com"` | [proven](NOTES.md) |
 | <a id="sagemcom"></a>Sagemcom | cpe | 218,991 | 2026-11-01T09:17:11+00:00 | `"Sagemcom TR-069"` | [proven](NOTES.md) |
 | <a id="dt-speedport-sdk"></a>DSLForum CPE Management | cpe | 129,183 | 2026-11-01T09:17:19+00:00 | `"DSLForum CPE Management"` | [response class; supplier unresolved](FINGERPRINTS.md#dslforum-cpe-management) |

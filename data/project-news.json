@@ -1,5 +1,72 @@
 [
   {
+    "id": "windtre-tplink-clients-20261226",
+    "date": "2026-12-26",
+    "kind": "research",
+    "title": {
+      "en": "TP-Link client confirmed in WindTre firmware",
+      "ru": "Клиент TP-Link подтверждён в прошивках WindTre",
+      "es": "Cliente de TP-Link confirmado en firmware de WindTre",
+      "zh": "WindTre 固件中确认存在 TP-Link 客户端"
+    },
+    "body": {
+      "en": "Three official TP-Link images for WindTre, for the XX800v, VX830v and XB432v, contain the client behind the tr069 http server response. Header order and the 15-byte body match what we see in the WindTre network, about 295,000 matches on 25 December.\n\nThe three devices use Broadcom, MediaTek and Airoha platforms, so one client has been carried across different chips. The same reply appears at SFR, Sky, TPG and StarHub. We have not inspected firmware for those operators and have added it to the wanted list.",
+      "ru": "Три официальных образа TP-Link для WindTre, для моделей XX800v, VX830v и XB432v, содержат клиент, который даёт ответ tr069 http server. Порядок заголовков и тело из 15 байт совпадают с тем, что видно в сети WindTre: около 295 тысяч совпадений на 25 декабря.\n\nУстройства построены на платформах Broadcom, MediaTek и Airoha, то есть один клиент перенесён на разные чипы. Такой же ответ виден у SFR, Sky, TPG и StarHub. Прошивки для этих операторов мы не изучали и добавили их в список разыскиваемого.",
+      "es": "Tres imágenes oficiales de TP-Link para WindTre, para los modelos XX800v, VX830v y XB432v, contienen el cliente que genera la respuesta tr069 http server. El orden de las cabeceras y el cuerpo de 15 bytes coinciden con lo observado en la red de WindTre, unas 295.000 coincidencias el 25 de diciembre.\n\nLos tres dispositivos usan plataformas Broadcom, MediaTek y Airoha, por lo que un mismo cliente se ha llevado a chips distintos. La misma respuesta aparece en SFR, Sky, TPG y StarHub. No hemos examinado firmware para esos operadores y lo hemos añadido a la lista de búsqueda.",
+      "zh": "三份供 WindTre 使用的 TP-Link 官方固件（XX800v、VX830v 和 XB432v）均含有产生 tr069 http server 响应的客户端。其响应头顺序和 15 字节正文与 WindTre 网络中的响应一致；12 月 25 日该网络约有 295,000 条匹配。\n\n这三款设备分别采用 Broadcom、MediaTek 和 Airoha 平台，说明同一客户端已移植到不同芯片。SFR、Sky、TPG 和 StarHub 网络中也有相同响应。我们尚未检查这些运营商的固件，已将其加入征集清单。"
+    },
+    "evidence": [
+      {
+        "file": "FINGERPRINTS.md",
+        "anchor": "windtre-tplink-images"
+      },
+      {
+        "file": "FINGERPRINTS.md",
+        "anchor": "tplink-reply-uniformity"
+      }
+    ],
+    "related": {
+      "lines": [
+        "windtre-tr069-http-server",
+        "tr069-http-server"
+      ]
+    }
+  },
+  {
+    "id": "igdauth-askey-kt-class-20261226",
+    "date": "2026-12-26",
+    "kind": "research",
+    "title": {
+      "en": "IgdAuthentication found in an Askey client",
+      "ru": "IgdAuthentication найден в клиенте Askey",
+      "es": "IgdAuthentication aparece en un cliente de Askey",
+      "zh": "在 Askey 客户端中发现 IgdAuthentication"
+    },
+    "body": {
+      "en": "A public Askey RTF3505VW dump contains the same tr69c response template as three ZyXEL builds. The line now has two confirmed manufacturers. About a quarter of its matches omit the opaque parameter, and the build behind that form is still unknown.\n\nKorea Telecom has a separate class of 2.56 million matches that return 401 without a challenge. Its protocol is not confirmed, so it is not on the map.",
+      "ru": "В публичном дампе Askey RTF3505VW нашёлся тот же шаблон ответа tr69c, что и в трёх сборках ZyXEL. Теперь у линии два подтверждённых производителя. Примерно в четверти совпадений нет параметра opaque, и сборка с таким ответом пока неизвестна.\n\nВ сети Korea Telecom есть отдельный класс на 2,56 млн совпадений, который отвечает 401 без запроса аутентификации. Протокол не подтверждён, поэтому на карту он не добавлен.",
+      "es": "Un volcado público de Askey RTF3505VW contiene la misma plantilla de respuesta tr69c que tres compilaciones de ZyXEL. La línea tiene ahora dos fabricantes confirmados. Cerca de una cuarta parte de sus coincidencias omite el parámetro opaque, y aún se desconoce qué compilación produce esa forma.\n\nKorea Telecom presenta una clase aparte de 2,56 millones de coincidencias que devuelven 401 sin desafío. Su protocolo no está confirmado, por lo que no figura en el mapa.",
+      "zh": "公开的 Askey RTF3505VW 转储含有与三个 ZyXEL 版本相同的 tr69c 响应模板，该系列现有两家已确认的制造商。约四分之一的匹配不含 opaque 参数，产生这种响应的版本仍不清楚。\n\nKorea Telecom 网络中另有一类响应，共 256 万条匹配，返回 401 但不含认证质询。其协议尚未确认，因此未加入地图。"
+    },
+    "evidence": [
+      {
+        "file": "DEANON-IGDAUTH.md",
+        "anchor": "askey-rtf3505vw"
+      },
+      {
+        "file": "FINGERPRINTS.md",
+        "anchor": "kt-plain-401"
+      }
+    ],
+    "related": {
+      "lines": [
+        "igdauthentication",
+        "kt-cems",
+        "dt-speedport-sdk"
+      ]
+    }
+  },
+  {
     "id": "easycwmp-technical-details-20261226",
     "date": "2026-12-26",
     "kind": "disclosure",

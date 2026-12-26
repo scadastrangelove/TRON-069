@@ -55,13 +55,56 @@ linked files.
 | C1100Z | [bwbryant1/CTL_C1100Z](https://github.com/bwbryant1/CTL_C1100Z/blob/e4accfd59826698ac1c07b8014fb3eaa55474e5c/consumer/CZW002-4.12.009.0/userspace/private/apps/tr69c/tr69c_DSL-491GNU-B1B_CTLK_save) | 679,184 | `0e07eebf88297200aa8e22cd706fc988b3522535e572c929a4ef7aa17bbf5f4f` | `0x3d1a8` / `0x3d1c8` / `0x3d558` |
 
 These are three different files with one response template. All three devices
-are ZyXEL models on a Broadcom platform, so the comparison strengthens the
-component link and says nothing about other manufacturers.
+are ZyXEL models on a Broadcom platform. The Askey file below extends the
+comparison to a second manufacturer.
 
 Sky SR102 had been reported as a fourth carrier. The `tr69c` directory of the
 [public repository](https://github.com/mattmattandmatt/sky-sr102-router/tree/b5c1ccff1cb99b48fed3e75d2a674a656a224375)
 we checked contains only a 25-byte Makefile. It neither confirms nor excludes
 the report.
+
+<a id="askey-rtf3505vw"></a>
+## Askey RTF3505VW: a second manufacturer
+
+Reviewed 26 December 2026. A public flash dump of an Askey RTF3505VW contains
+a `tr69c` client with the same challenge format, fixed opaque marker and realm
+as the ZyXEL builds.
+
+| Property | Value |
+| --- | --- |
+| Public file | [`mtd0_dump/bin/tr69c`](https://github.com/R4to0/Askey-RTF3505VW-dump/blob/096df9a2e845def5fbc3a51c8dc089637e48e090/mtd0_dump/bin/tr69c) |
+| File size | 222,656 bytes, MIPS big-endian |
+| SHA-256 | `2f904ee1b50dc6494a0140ca7f5cafa91d0f927ac6696d30919cc5d15606d9a0` |
+| Fixed opaque marker | `0x2ec38` |
+| Challenge format string | `0x2ec58` |
+| Realm string | `0x2f074` |
+
+The file also references `cmsLog_init` and `libcms_msg.so`. The Git object ID of
+the inspected copy matches the linked file. The realm `DSLForum CPE Management`
+does not occur in it.
+
+The Broadcom client is therefore present in devices of at least two
+manufacturers. An `IgdAuthentication` response alone does not tell them apart.
+
+<a id="responses-without-opaque"></a>
+## Responses without the opaque parameter
+
+Part of the family omits `opaque`. Two Shodan Count queries, run on 25 December
+2026 (UTC), split it as follows:
+
+| Query | Matches | Largest countries |
+| --- | ---: | --- |
+| `"IgdAuthentication" "opaque"` | 1,521,115 | United States, Saudi Arabia, Brazil, Canada |
+| `"IgdAuthentication" -"opaque"` | 494,833 | Poland, Argentina, Bosnia and Herzegovina, Colombia, Turkey |
+
+All 282,938 matches of the Polish port-49501 slice, in the Play network, belong
+to the second group. Argentina has both forms. In the 300-record sample of
+8 October, three of eight `IgdAuthentication` responses had no `opaque`. The
+rest of their challenge was the same, including parameter order and nonce length.
+
+All four inspected clients contain the marker in the format string. The second
+form therefore points to another build or a modified client. We have not seen
+that binary, and the split does not show which vendor made it.
 
 ## Atlas interpretation
 

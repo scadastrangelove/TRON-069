@@ -76,13 +76,26 @@ Sources: [ACS-HUNT.md](ACS-HUNT.md) · [FINGERPRINTS.md](FINGERPRINTS.md#gateway
 
 **Status: Wanted**
 
-A response class seen mainly in Germany, Singapore, the United Kingdom and the Netherlands. Ports include 7170, 1024, 7547, 30005, 1025 and 8085. The component supplier remains unresolved; two executables from an Askey RTF3505VW image did not contain the realm.
+A response class seen mainly in Germany, Singapore, the United Kingdom and the Netherlands. Ports include 7170, 1024, 7547, 30005, 1025 and 8085. The component supplier remains unresolved; three executables from Askey RTF3505VW images, including the TR-069 client, do not contain the realm.
 
 **What we need:** Firmware, GPL sources or a component binary matching the DSLForum CPE Management response, with model, version and operator context.
 
 Sources: [FINGERPRINTS.md](FINGERPRINTS.md#dslforum-cpe-management)
 
 [I have this](https://github.com/scadastrangelove/TRON-069/issues/new?template=bring-your-own-tr069.yml&title=%5BBYO+TR-069%5D+DSLForum+CPE+Management&target=dslforum-cpe-management+%E2%80%94+DSLForum+CPE+Management)
+
+<a id="tplink-operator-images"></a>
+## tr069 http server: SFR, Sky, TPG, StarHub
+
+**Status: Wanted**
+
+Three TP-Link images for WindTre contain the tr069 http server client. The same reply appears at SFR, Sky, TPG and StarHub, but we have not inspected firmware for those operators.
+
+**What we need:** A public firmware image, or the TR-069 client from your own device, with model, version and SHA-256. Do not include credentials or serial numbers.
+
+Sources: [FINGERPRINTS.md](FINGERPRINTS.md#tplink-reply-uniformity)
+
+[I have this](https://github.com/scadastrangelove/TRON-069/issues/new?template=bring-your-own-tr069.yml&title=%5BBYO+TR-069%5D+tr069+http+server%3A+SFR%2C+Sky%2C+TPG%2C+StarHub&target=tplink-operator-images+%E2%80%94+tr069+http+server%3A+SFR%2C+Sky%2C+TPG%2C+StarHub)
 
 <a id="yapsieworld"></a>
 ## YapsieWorld
