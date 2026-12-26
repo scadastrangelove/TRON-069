@@ -1,0 +1,57 @@
+{
+ "dork": "port:7547 \"algorithm=\\\"MD5\\\",qop=\\\"auth\\\"\" \"nonce=\\\"17\" country:JM",
+ "total": 3142,
+ "taken": "2026-12-25T21:56:00+00:00",
+ "run_id": "f6f25d4d-5c71-4798-b2af-551fb2357f39",
+ "collection_status": "ok",
+ "requested_facets": "org:100,asn:100",
+ "facet_meta": {
+  "org": {
+   "values_returned": 4,
+   "covered": 3142,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 3,
+   "covered": 3142,
+   "remainder": 0
+  }
+ },
+ "countries": [],
+ "asn": [
+  {
+   "count": 3117,
+   "value": "as30689"
+  },
+  {
+   "count": 17,
+   "value": "as10292"
+  },
+  {
+   "count": 8,
+   "value": "as11139"
+  }
+ ],
+ "ports": [],
+ "orgs": [
+  {
+   "count": 3129,
+   "value": "Cable and Wireless Jamaica"
+  },
+  {
+   "count": 7,
+   "value": "FLOW"
+  },
+  {
+   "count": 4,
+   "value": "Peoples Telecom Jamaica"
+  },
+  {
+   "count": 2,
+   "value": "DC Digital"
+  }
+ ],
+ "line": "decimal-nonce class",
+ "line_id": "decimal-nonce-class",
+ "cc": "JM"
+}

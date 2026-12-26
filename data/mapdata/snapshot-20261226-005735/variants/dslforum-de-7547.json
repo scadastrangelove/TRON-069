@@ -1,0 +1,132 @@
+{
+ "dork": "\"DSLForum CPE Management\" country:DE port:7547",
+ "total": 19605,
+ "taken": "2026-12-25T22:09:47+00:00",
+ "run_id": "f6f25d4d-5c71-4798-b2af-551fb2357f39",
+ "collection_status": "ok",
+ "requested_facets": "country:250,org:100,asn:100,port:100",
+ "facet_meta": {
+  "country": {
+   "values_returned": 1,
+   "covered": 19605,
+   "remainder": 0
+  },
+  "org": {
+   "values_returned": 11,
+   "covered": 19605,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 7,
+   "covered": 19605,
+   "remainder": 0
+  },
+  "port": {
+   "values_returned": 1,
+   "covered": 19605,
+   "remainder": 0
+  }
+ },
+ "countries": [
+  {
+   "count": 19605,
+   "value": "DE"
+  }
+ ],
+ "asn": [
+  {
+   "count": 19582,
+   "value": "as3320"
+  },
+  {
+   "count": 9,
+   "value": "as6805"
+  },
+  {
+   "count": 7,
+   "value": "as8881"
+  },
+  {
+   "count": 3,
+   "value": "as12312"
+  },
+  {
+   "count": 2,
+   "value": "as12355"
+  },
+  {
+   "count": 1,
+   "value": "as12693"
+  },
+  {
+   "count": 1,
+   "value": "as57353"
+  }
+ ],
+ "ports": [
+  {
+   "count": 19605,
+   "value": 7547
+  }
+ ],
+ "orgs": [
+  {
+   "count": 19582,
+   "value": "Deutsche Telekom AG"
+  },
+  {
+   "count": 7,
+   "value": "NCC"
+  },
+  {
+   "count": 4,
+   "value": "1&1 Telecom GmbH"
+  },
+  {
+   "count": 3,
+   "value": "1&1 Versatel GmbH"
+  },
+  {
+   "count": 3,
+   "value": "ecotel communication ag"
+  },
+  {
+   "count": 1,
+   "value": "AGILIScom AG - DSL Nuthe-Urstromtal"
+  },
+  {
+   "count": 1,
+   "value": "HeLi NET Telekommunikation GmbH & Co."
+  },
+  {
+   "count": 1,
+   "value": "HeLi NET Telekommunikation GmbH & Co. KG"
+  },
+  {
+   "count": 1,
+   "value": "Telefonica Germany GmbH & Co. OHG"
+  },
+  {
+   "count": 1,
+   "value": "Telefonica O2 Germany GmbH & Co. OHG"
+  },
+  {
+   "count": 1,
+   "value": "freenet DLS GmbH"
+  }
+ ],
+ "id": "dslforum-de-7547",
+ "parent": "dt-speedport-sdk",
+ "group": "fingerprint-followup",
+ "label": {
+  "en": "DSLForum · DE:7547",
+  "ru": "DSLForum · DE:7547",
+  "es": "DSLForum · DE:7547",
+  "zh": "DSLForum · DE:7547"
+ },
+ "source": {
+  "file": "FINGERPRINTS.md",
+  "anchor": "dslforum-cpe-management"
+ },
+ "denominator": null
+}

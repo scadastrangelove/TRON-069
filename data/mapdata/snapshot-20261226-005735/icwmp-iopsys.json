@@ -1,0 +1,697 @@
+{
+ "dork": "\"authenticate@cwmp\"",
+ "total": 4032207,
+ "taken": "2026-12-25T21:14:03+00:00",
+ "run_id": "f6f25d4d-5c71-4798-b2af-551fb2357f39",
+ "collection_status": "ok",
+ "requested_facets": "country:250,asn:100,port:100",
+ "facet_meta": {
+  "country": {
+   "values_returned": 33,
+   "covered": 4032207,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 94,
+   "covered": 4032207,
+   "remainder": 0
+  },
+  "port": {
+   "values_returned": 39,
+   "covered": 4032207,
+   "remainder": 0
+  }
+ },
+ "countries": [
+  {
+   "count": 3994156,
+   "value": "GB"
+  },
+  {
+   "count": 22213,
+   "value": "FI"
+  },
+  {
+   "count": 7491,
+   "value": "JE"
+  },
+  {
+   "count": 2449,
+   "value": "NO"
+  },
+  {
+   "count": 2153,
+   "value": "CH"
+  },
+  {
+   "count": 1129,
+   "value": "US"
+  },
+  {
+   "count": 866,
+   "value": "SE"
+  },
+  {
+   "count": 461,
+   "value": "DK"
+  },
+  {
+   "count": 377,
+   "value": "GG"
+  },
+  {
+   "count": 267,
+   "value": "BR"
+  },
+  {
+   "count": 115,
+   "value": "MU"
+  },
+  {
+   "count": 113,
+   "value": "ES"
+  },
+  {
+   "count": 88,
+   "value": "DE"
+  },
+  {
+   "count": 88,
+   "value": "IT"
+  },
+  {
+   "count": 81,
+   "value": "PL"
+  },
+  {
+   "count": 69,
+   "value": "FR"
+  },
+  {
+   "count": 29,
+   "value": "AX"
+  },
+  {
+   "count": 27,
+   "value": "IR"
+  },
+  {
+   "count": 8,
+   "value": "NL"
+  },
+  {
+   "count": 6,
+   "value": "KW"
+  },
+  {
+   "count": 4,
+   "value": "AT"
+  },
+  {
+   "count": 4,
+   "value": "IE"
+  },
+  {
+   "count": 3,
+   "value": "MK"
+  },
+  {
+   "count": 1,
+   "value": "AL"
+  },
+  {
+   "count": 1,
+   "value": "GI"
+  },
+  {
+   "count": 1,
+   "value": "HN"
+  },
+  {
+   "count": 1,
+   "value": "HU"
+  },
+  {
+   "count": 1,
+   "value": "JM"
+  },
+  {
+   "count": 1,
+   "value": "MD"
+  },
+  {
+   "count": 1,
+   "value": "NG"
+  },
+  {
+   "count": 1,
+   "value": "PY"
+  },
+  {
+   "count": 1,
+   "value": "SG"
+  },
+  {
+   "count": 1,
+   "value": "SI"
+  }
+ ],
+ "asn": [
+  {
+   "count": 3989912,
+   "value": "as2856"
+  },
+  {
+   "count": 22193,
+   "value": "as1759"
+  },
+  {
+   "count": 7552,
+   "value": "as8681"
+  },
+  {
+   "count": 2452,
+   "value": "as207995"
+  },
+  {
+   "count": 2153,
+   "value": "as3303"
+  },
+  {
+   "count": 1783,
+   "value": "as5607"
+  },
+  {
+   "count": 1365,
+   "value": "as16185"
+  },
+  {
+   "count": 1085,
+   "value": "as11232"
+  },
+  {
+   "count": 1047,
+   "value": "as3399"
+  },
+  {
+   "count": 942,
+   "value": "as15659"
+  },
+  {
+   "count": 318,
+   "value": "as13208"
+  },
+  {
+   "count": 256,
+   "value": "as26615"
+  },
+  {
+   "count": 130,
+   "value": "as8473"
+  },
+  {
+   "count": 115,
+   "value": "as23889"
+  },
+  {
+   "count": 89,
+   "value": "as35699"
+  },
+  {
+   "count": 74,
+   "value": "as9141"
+  },
+  {
+   "count": 68,
+   "value": "as41114"
+  },
+  {
+   "count": 67,
+   "value": "as207355"
+  },
+  {
+   "count": 67,
+   "value": "as21413"
+  },
+  {
+   "count": 47,
+   "value": "as8680"
+  },
+  {
+   "count": 46,
+   "value": "as212665"
+  },
+  {
+   "count": 35,
+   "value": "as47638"
+  },
+  {
+   "count": 33,
+   "value": "as3301"
+  },
+  {
+   "count": 30,
+   "value": "as202204"
+  },
+  {
+   "count": 29,
+   "value": "as3238"
+  },
+  {
+   "count": 26,
+   "value": "as201596"
+  },
+  {
+   "count": 23,
+   "value": "as21928"
+  },
+  {
+   "count": 22,
+   "value": "as3352"
+  },
+  {
+   "count": 21,
+   "value": "as44034"
+  },
+  {
+   "count": 20,
+   "value": "as57353"
+  },
+  {
+   "count": 13,
+   "value": "as2119"
+  },
+  {
+   "count": 13,
+   "value": "as719"
+  },
+  {
+   "count": 12,
+   "value": "as34369"
+  },
+  {
+   "count": 10,
+   "value": "as202296"
+  },
+  {
+   "count": 10,
+   "value": "as35132"
+  },
+  {
+   "count": 8,
+   "value": "as197207"
+  },
+  {
+   "count": 8,
+   "value": "as22085"
+  },
+  {
+   "count": 8,
+   "value": "as8434"
+  },
+  {
+   "count": 7,
+   "value": "as2116"
+  },
+  {
+   "count": 6,
+   "value": "as31615"
+  },
+  {
+   "count": 6,
+   "value": "as42961"
+  },
+  {
+   "count": 6,
+   "value": "as6315"
+  },
+  {
+   "count": 5,
+   "value": "as13037"
+  },
+  {
+   "count": 5,
+   "value": "as48945"
+  },
+  {
+   "count": 5,
+   "value": "as6167"
+  },
+  {
+   "count": 5,
+   "value": "as62020"
+  },
+  {
+   "count": 4,
+   "value": "as206557"
+  },
+  {
+   "count": 4,
+   "value": "as29314"
+  },
+  {
+   "count": 4,
+   "value": "as50810"
+  },
+  {
+   "count": 4,
+   "value": "as8447"
+  },
+  {
+   "count": 3,
+   "value": "as197212"
+  },
+  {
+   "count": 3,
+   "value": "as34547"
+  },
+  {
+   "count": 3,
+   "value": "as6871"
+  },
+  {
+   "count": 3,
+   "value": "as7018"
+  },
+  {
+   "count": 2,
+   "value": "as1257"
+  },
+  {
+   "count": 2,
+   "value": "as200370"
+  },
+  {
+   "count": 2,
+   "value": "as21021"
+  },
+  {
+   "count": 2,
+   "value": "as26599"
+  },
+  {
+   "count": 2,
+   "value": "as29119"
+  },
+  {
+   "count": 2,
+   "value": "as32204"
+  },
+  {
+   "count": 2,
+   "value": "as35706"
+  },
+  {
+   "count": 2,
+   "value": "as39093"
+  },
+  {
+   "count": 2,
+   "value": "as39699"
+  },
+  {
+   "count": 2,
+   "value": "as44244"
+  },
+  {
+   "count": 2,
+   "value": "as59395"
+  },
+  {
+   "count": 2,
+   "value": "as6364"
+  },
+  {
+   "count": 1,
+   "value": "as10429"
+  },
+  {
+   "count": 1,
+   "value": "as1267"
+  },
+  {
+   "count": 1,
+   "value": "as12912"
+  },
+  {
+   "count": 1,
+   "value": "as13490"
+  },
+  {
+   "count": 1,
+   "value": "as16086"
+  },
+  {
+   "count": 1,
+   "value": "as202246"
+  },
+  {
+   "count": 1,
+   "value": "as20299"
+  },
+  {
+   "count": 1,
+   "value": "as203953"
+  },
+  {
+   "count": 1,
+   "value": "as211458"
+  },
+  {
+   "count": 1,
+   "value": "as213155"
+  },
+  {
+   "count": 1,
+   "value": "as213269"
+  },
+  {
+   "count": 1,
+   "value": "as213547"
+  },
+  {
+   "count": 1,
+   "value": "as23201"
+  },
+  {
+   "count": 1,
+   "value": "as25400"
+  },
+  {
+   "count": 1,
+   "value": "as31169"
+  },
+  {
+   "count": 1,
+   "value": "as34612"
+  },
+  {
+   "count": 1,
+   "value": "as35244"
+  },
+  {
+   "count": 1,
+   "value": "as37340"
+  },
+  {
+   "count": 1,
+   "value": "as43016"
+  },
+  {
+   "count": 1,
+   "value": "as46479"
+  },
+  {
+   "count": 1,
+   "value": "as47152"
+  },
+  {
+   "count": 1,
+   "value": "as48803"
+  },
+  {
+   "count": 1,
+   "value": "as54221"
+  },
+  {
+   "count": 1,
+   "value": "as55430"
+  },
+  {
+   "count": 1,
+   "value": "as56513"
+  },
+  {
+   "count": 1,
+   "value": "as60426"
+  },
+  {
+   "count": 1,
+   "value": "as61275"
+  },
+  {
+   "count": 1,
+   "value": "as8301"
+  }
+ ],
+ "ports": [
+  {
+   "count": 4002747,
+   "value": 7547
+  },
+  {
+   "count": 22208,
+   "value": 30005
+  },
+  {
+   "count": 4932,
+   "value": 8085
+  },
+  {
+   "count": 1732,
+   "value": 1024
+  },
+  {
+   "count": 368,
+   "value": 1025
+  },
+  {
+   "count": 131,
+   "value": 8082
+  },
+  {
+   "count": 38,
+   "value": 1026
+  },
+  {
+   "count": 10,
+   "value": 1027
+  },
+  {
+   "count": 3,
+   "value": 1029
+  },
+  {
+   "count": 3,
+   "value": 8069
+  },
+  {
+   "count": 3,
+   "value": 50080
+  },
+  {
+   "count": 2,
+   "value": 1028
+  },
+  {
+   "count": 2,
+   "value": 61616
+  },
+  {
+   "count": 2,
+   "value": 62016
+  },
+  {
+   "count": 2,
+   "value": 62078
+  },
+  {
+   "count": 1,
+   "value": 7548
+  },
+  {
+   "count": 1,
+   "value": 30004
+  },
+  {
+   "count": 1,
+   "value": 32764
+  },
+  {
+   "count": 1,
+   "value": 35379
+  },
+  {
+   "count": 1,
+   "value": 38684
+  },
+  {
+   "count": 1,
+   "value": 44500
+  },
+  {
+   "count": 1,
+   "value": 50050
+  },
+  {
+   "count": 1,
+   "value": 50997
+  },
+  {
+   "count": 1,
+   "value": 51569
+  },
+  {
+   "count": 1,
+   "value": 52536
+  },
+  {
+   "count": 1,
+   "value": 55475
+  },
+  {
+   "count": 1,
+   "value": 60010
+  },
+  {
+   "count": 1,
+   "value": 61234
+  },
+  {
+   "count": 1,
+   "value": 61980
+  },
+  {
+   "count": 1,
+   "value": 62048
+  },
+  {
+   "count": 1,
+   "value": 62865
+  },
+  {
+   "count": 1,
+   "value": 63260
+  },
+  {
+   "count": 1,
+   "value": 63413
+  },
+  {
+   "count": 1,
+   "value": 63443
+  },
+  {
+   "count": 1,
+   "value": 63596
+  },
+  {
+   "count": 1,
+   "value": 63973
+  },
+  {
+   "count": 1,
+   "value": 64295
+  },
+  {
+   "count": 1,
+   "value": 65004
+  },
+  {
+   "count": 1,
+   "value": 65434
+  }
+ ],
+ "orgs": [],
+ "name": "icwmp (iopsys)"
+}

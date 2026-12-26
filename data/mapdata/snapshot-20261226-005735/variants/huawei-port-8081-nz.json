@@ -1,0 +1,107 @@
+{
+ "dork": "\"HuaweiHomeGateway\" port:8081 country:NZ",
+ "total": 101174,
+ "taken": "2026-12-25T22:08:12+00:00",
+ "run_id": "f6f25d4d-5c71-4798-b2af-551fb2357f39",
+ "collection_status": "ok",
+ "requested_facets": "country:250,org:100,asn:100,port:100",
+ "facet_meta": {
+  "country": {
+   "values_returned": 1,
+   "covered": 101174,
+   "remainder": 0
+  },
+  "org": {
+   "values_returned": 8,
+   "covered": 101174,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 4,
+   "covered": 101174,
+   "remainder": 0
+  },
+  "port": {
+   "values_returned": 1,
+   "covered": 101174,
+   "remainder": 0
+  }
+ },
+ "countries": [
+  {
+   "count": 101174,
+   "value": "NZ"
+  }
+ ],
+ "asn": [
+  {
+   "count": 101170,
+   "value": "as4771"
+  },
+  {
+   "count": 2,
+   "value": "as45177"
+  },
+  {
+   "count": 1,
+   "value": "as134220"
+  },
+  {
+   "count": 1,
+   "value": "as18159"
+  }
+ ],
+ "ports": [
+  {
+   "count": 101174,
+   "value": 8081
+  }
+ ],
+ "orgs": [
+  {
+   "count": 85873,
+   "value": "Spark New Zealand Trading Ltd"
+  },
+  {
+   "count": 15290,
+   "value": "Spark New Zealand Trading Limited"
+  },
+  {
+   "count": 5,
+   "value": "Bigpipe.co.nz"
+  },
+  {
+   "count": 2,
+   "value": "Spark NZ Ltd"
+  },
+  {
+   "count": 1,
+   "value": "Devoli LTD"
+  },
+  {
+   "count": 1,
+   "value": "Devoli NZ Broadband customers"
+  },
+  {
+   "count": 1,
+   "value": "Static Allocation Netspeed Misc"
+  },
+  {
+   "count": 1,
+   "value": "UFONE Next Generation Services Broadband"
+  }
+ ],
+ "id": "huawei-port-8081-nz",
+ "parent": "huaweihomegateway",
+ "group": "huawei-ports",
+ "label": {
+  "ru": "CR-порт 8081 · NZ",
+  "en": "CR port 8081 · NZ",
+  "es": "Puerto CR 8081 · NZ",
+  "zh": "CR 端口 8081 · NZ"
+ },
+ "source": {
+  "file": "DEANON-HUAWEI-CR.md"
+ },
+ "denominator": null
+}

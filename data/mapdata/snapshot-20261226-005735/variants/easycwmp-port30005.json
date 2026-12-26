@@ -1,0 +1,871 @@
+{
+ "dork": "\"realm@easycwmp\" port:30005",
+ "total": 21043,
+ "taken": "2026-12-25T22:08:50+00:00",
+ "run_id": "f6f25d4d-5c71-4798-b2af-551fb2357f39",
+ "collection_status": "ok",
+ "requested_facets": "country:250,org:100,asn:100,port:100",
+ "facet_meta": {
+  "country": {
+   "values_returned": 32,
+   "covered": 21043,
+   "remainder": 0
+  },
+  "org": {
+   "values_returned": 100,
+   "covered": 20926,
+   "remainder": 117
+  },
+  "asn": {
+   "values_returned": 72,
+   "covered": 21043,
+   "remainder": 0
+  },
+  "port": {
+   "values_returned": 1,
+   "covered": 21043,
+   "remainder": 0
+  }
+ },
+ "countries": [
+  {
+   "count": 15287,
+   "value": "KZ"
+  },
+  {
+   "count": 1580,
+   "value": "AR"
+  },
+  {
+   "count": 943,
+   "value": "US"
+  },
+  {
+   "count": 679,
+   "value": "NZ"
+  },
+  {
+   "count": 640,
+   "value": "FR"
+  },
+  {
+   "count": 450,
+   "value": "ES"
+  },
+  {
+   "count": 424,
+   "value": "GE"
+  },
+  {
+   "count": 276,
+   "value": "PL"
+  },
+  {
+   "count": 212,
+   "value": "GB"
+  },
+  {
+   "count": 121,
+   "value": "ZA"
+  },
+  {
+   "count": 111,
+   "value": "MV"
+  },
+  {
+   "count": 101,
+   "value": "EG"
+  },
+  {
+   "count": 98,
+   "value": "AE"
+  },
+  {
+   "count": 22,
+   "value": "NA"
+  },
+  {
+   "count": 20,
+   "value": "NG"
+  },
+  {
+   "count": 19,
+   "value": "SI"
+  },
+  {
+   "count": 13,
+   "value": "VN"
+  },
+  {
+   "count": 9,
+   "value": "GQ"
+  },
+  {
+   "count": 7,
+   "value": "MX"
+  },
+  {
+   "count": 6,
+   "value": "HR"
+  },
+  {
+   "count": 5,
+   "value": "AM"
+  },
+  {
+   "count": 5,
+   "value": "AO"
+  },
+  {
+   "count": 3,
+   "value": "CA"
+  },
+  {
+   "count": 3,
+   "value": "EC"
+  },
+  {
+   "count": 2,
+   "value": "IQ"
+  },
+  {
+   "count": 1,
+   "value": "BS"
+  },
+  {
+   "count": 1,
+   "value": "BW"
+  },
+  {
+   "count": 1,
+   "value": "GN"
+  },
+  {
+   "count": 1,
+   "value": "KE"
+  },
+  {
+   "count": 1,
+   "value": "MU"
+  },
+  {
+   "count": 1,
+   "value": "MY"
+  },
+  {
+   "count": 1,
+   "value": "TT"
+  }
+ ],
+ "asn": [
+  {
+   "count": 15261,
+   "value": "as9198"
+  },
+  {
+   "count": 679,
+   "value": "as17705"
+  },
+  {
+   "count": 527,
+   "value": "as13692"
+  },
+  {
+   "count": 493,
+   "value": "as52307"
+  },
+  {
+   "count": 424,
+   "value": "as16010"
+  },
+  {
+   "count": 355,
+   "value": "as30801"
+  },
+  {
+   "count": 326,
+   "value": "as40198"
+  },
+  {
+   "count": 290,
+   "value": "as6739"
+  },
+  {
+   "count": 276,
+   "value": "as41023"
+  },
+  {
+   "count": 265,
+   "value": "as39886"
+  },
+  {
+   "count": 213,
+   "value": "as11815"
+  },
+  {
+   "count": 183,
+   "value": "as27983"
+  },
+  {
+   "count": 125,
+   "value": "as52271"
+  },
+  {
+   "count": 121,
+   "value": "as59953"
+  },
+  {
+   "count": 114,
+   "value": "as27813"
+  },
+  {
+   "count": 111,
+   "value": "as24016"
+  },
+  {
+   "count": 106,
+   "value": "as201704"
+  },
+  {
+   "count": 106,
+   "value": "as28038"
+  },
+  {
+   "count": 105,
+   "value": "as264856"
+  },
+  {
+   "count": 101,
+   "value": "as24863"
+  },
+  {
+   "count": 98,
+   "value": "as15802"
+  },
+  {
+   "count": 91,
+   "value": "as215000"
+  },
+  {
+   "count": 87,
+   "value": "as265792"
+  },
+  {
+   "count": 69,
+   "value": "as20011"
+  },
+  {
+   "count": 67,
+   "value": "as14232"
+  },
+  {
+   "count": 45,
+   "value": "as263736"
+  },
+  {
+   "count": 41,
+   "value": "as23418"
+  },
+  {
+   "count": 31,
+   "value": "as12430"
+  },
+  {
+   "count": 29,
+   "value": "as33763"
+  },
+  {
+   "count": 26,
+   "value": "as50482"
+  },
+  {
+   "count": 23,
+   "value": "as205718"
+  },
+  {
+   "count": 23,
+   "value": "as30119"
+  },
+  {
+   "count": 21,
+   "value": "as52436"
+  },
+  {
+   "count": 20,
+   "value": "as204645"
+  },
+  {
+   "count": 16,
+   "value": "as37308"
+  },
+  {
+   "count": 15,
+   "value": "as329039"
+  },
+  {
+   "count": 15,
+   "value": "as52388"
+  },
+  {
+   "count": 14,
+   "value": "as37457"
+  },
+  {
+   "count": 14,
+   "value": "as37611"
+  },
+  {
+   "count": 14,
+   "value": "as58056"
+  },
+  {
+   "count": 13,
+   "value": "as131429"
+  },
+  {
+   "count": 9,
+   "value": "as37529"
+  },
+  {
+   "count": 7,
+   "value": "as28378"
+  },
+  {
+   "count": 6,
+   "value": "as26223"
+  },
+  {
+   "count": 6,
+   "value": "as264832"
+  },
+  {
+   "count": 6,
+   "value": "as34594"
+  },
+  {
+   "count": 5,
+   "value": "as208997"
+  },
+  {
+   "count": 5,
+   "value": "as22724"
+  },
+  {
+   "count": 5,
+   "value": "as394326"
+  },
+  {
+   "count": 4,
+   "value": "as11845"
+  },
+  {
+   "count": 4,
+   "value": "as34779"
+  },
+  {
+   "count": 3,
+   "value": "as15128"
+  },
+  {
+   "count": 3,
+   "value": "as20115"
+  },
+  {
+   "count": 3,
+   "value": "as32709"
+  },
+  {
+   "count": 2,
+   "value": "as328029"
+  },
+  {
+   "count": 2,
+   "value": "as37282"
+  },
+  {
+   "count": 2,
+   "value": "as37564"
+  },
+  {
+   "count": 2,
+   "value": "as37688"
+  },
+  {
+   "count": 2,
+   "value": "as393474"
+  },
+  {
+   "count": 2,
+   "value": "as399079"
+  },
+  {
+   "count": 1,
+   "value": "as15146"
+  },
+  {
+   "count": 1,
+   "value": "as328471"
+  },
+  {
+   "count": 1,
+   "value": "as33470"
+  },
+  {
+   "count": 1,
+   "value": "as37141"
+  },
+  {
+   "count": 1,
+   "value": "as37305"
+  },
+  {
+   "count": 1,
+   "value": "as44217"
+  },
+  {
+   "count": 1,
+   "value": "as49571"
+  },
+  {
+   "count": 1,
+   "value": "as53942"
+  },
+  {
+   "count": 1,
+   "value": "as55482"
+  },
+  {
+   "count": 1,
+   "value": "as5603"
+  },
+  {
+   "count": 1,
+   "value": "as61478"
+  },
+  {
+   "count": 1,
+   "value": "as63394"
+  }
+ ],
+ "ports": [
+  {
+   "count": 21043,
+   "value": 30005
+  }
+ ],
+ "orgs": [
+  {
+   "count": 11133,
+   "value": "JSC Kazakhtelecom"
+  },
+  {
+   "count": 656,
+   "value": "JSC Kazakhtelecom, Karaganda Affiliate"
+  },
+  {
+   "count": 635,
+   "value": "JSC Kazakhtelecom, Almaty Affiliate"
+  },
+  {
+   "count": 585,
+   "value": "JSC Kazakhtelecom, Taldykorgan"
+  },
+  {
+   "count": 540,
+   "value": "Cogent Communications, LLC"
+  },
+  {
+   "count": 527,
+   "value": "Douglas FastNet"
+  },
+  {
+   "count": 460,
+   "value": "JSC Kazakhtelecom,"
+  },
+  {
+   "count": 435,
+   "value": "JSC Kazakhtelecom, Kazakhstan Online Backbone"
+  },
+  {
+   "count": 355,
+   "value": "OZONE SAS"
+  },
+  {
+   "count": 315,
+   "value": "InSPire Net Ltd"
+  },
+  {
+   "count": 286,
+   "value": "JSC Kazakhtelecom, Kostanay Affiliate"
+  },
+  {
+   "count": 284,
+   "value": "MATI"
+  },
+  {
+   "count": 265,
+   "value": "Nomotech SAS"
+  },
+  {
+   "count": 252,
+   "value": "Agencja Rozwoju Regionalnego ARREKS SA"
+  },
+  {
+   "count": 247,
+   "value": "JSC Kazakhtelecom, Astana Affiliate"
+  },
+  {
+   "count": 218,
+   "value": "MAGTCION"
+  },
+  {
+   "count": 216,
+   "value": "Cooperativa Telefonica de V.G.G. Ltda."
+  },
+  {
+   "count": 183,
+   "value": "Meridiano83 TV"
+  },
+  {
+   "count": 152,
+   "value": "UBS ADSL range"
+  },
+  {
+   "count": 145,
+   "value": "Almaty"
+  },
+  {
+   "count": 131,
+   "value": "Clientes de cablemodems"
+  },
+  {
+   "count": 125,
+   "value": "Coop. Energía Elect. y Otros Servicios Las Varillas"
+  },
+  {
+   "count": 121,
+   "value": "Purefibre Internet Ltd."
+  },
+  {
+   "count": 113,
+   "value": "JSC Kazakhtelecom, Taldykorgan, Metro Ethernet Network"
+  },
+  {
+   "count": 111,
+   "value": "Focusinfocom | Raajje Online (ROL)"
+  },
+  {
+   "count": 106,
+   "value": "SAN LUIS CTV S.A."
+  },
+  {
+   "count": 105,
+   "value": "JSC Kazakhtelecom, Akmola Affiliate"
+  },
+  {
+   "count": 100,
+   "value": "JSC Kazakhtelecom, Aktobe Affiliate"
+  },
+  {
+   "count": 96,
+   "value": "Link Egypt (Link.NET) - Link Egypt (Link.NET)"
+  },
+  {
+   "count": 94,
+   "value": "VODAFONE ONO, S.A."
+  },
+  {
+   "count": 91,
+   "value": "Country Connect Ltd."
+  },
+  {
+   "count": 87,
+   "value": "MAGTICOM"
+  },
+  {
+   "count": 87,
+   "value": "Usina Popular Cooperativa"
+  },
+  {
+   "count": 78,
+   "value": "Magticom"
+  },
+  {
+   "count": 72,
+   "value": "Emirates Integrated Telecommunications Company PJSC (EITC-DU)"
+  },
+  {
+   "count": 67,
+   "value": "Cooperativa Telefónica Pinamar Ltda."
+  },
+  {
+   "count": 61,
+   "value": "Teledifusora S.A."
+  },
+  {
+   "count": 60,
+   "value": "JSC Kazakhtelecom, Pavlodar Affiliate"
+  },
+  {
+   "count": 60,
+   "value": "Student City Prepaid Internet"
+  },
+  {
+   "count": 58,
+   "value": "Electrica Sollerense SAU"
+  },
+  {
+   "count": 54,
+   "value": "UFB PPPoE Range"
+  },
+  {
+   "count": 52,
+   "value": "ZAMBIAZZO SERGIO MARTIN (ELISARED)"
+  },
+  {
+   "count": 50,
+   "value": "JSC Kazakhtelecom, Zhambyl Affiliate"
+  },
+  {
+   "count": 49,
+   "value": "AYUNTAMIENTO VALLE DE ARANGUREN"
+  },
+  {
+   "count": 48,
+   "value": "Dimension Data"
+  },
+  {
+   "count": 48,
+   "value": "VALL DE SOLLER TELECOMUNICACIONS SLU"
+  },
+  {
+   "count": 47,
+   "value": "ONO_HFC"
+  },
+  {
+   "count": 43,
+   "value": "JSC Kazakhtelecom, East Kazakhstan Affiliate"
+  },
+  {
+   "count": 42,
+   "value": "COOP. DE OBRAS Y DESARROLLO DE MAXIMO PAZ LTDA."
+  },
+  {
+   "count": 41,
+   "value": "The Darien Telephone Co. Inc."
+  },
+  {
+   "count": 40,
+   "value": "Shymkent"
+  },
+  {
+   "count": 37,
+   "value": "webmaster@matinetworks.net"
+  },
+  {
+   "count": 33,
+   "value": "Marlborough Networks"
+  },
+  {
+   "count": 32,
+   "value": "SUPPORT S.R.L"
+  },
+  {
+   "count": 30,
+   "value": "Astana"
+  },
+  {
+   "count": 30,
+   "value": "JSC Kazakhtelecom, North Kazakhstan Affiliate"
+  },
+  {
+   "count": 27,
+   "value": "MagticomAS Magticom Ltd."
+  },
+  {
+   "count": 24,
+   "value": "AGENCJA ROZWOJU REGIONALNEGO \"ARREKS\" Sp z.o.o"
+  },
+  {
+   "count": 24,
+   "value": "Karaganda"
+  },
+  {
+   "count": 23,
+   "value": "ALCORT INGENIERIA Y ASESORIA S.L."
+  },
+  {
+   "count": 23,
+   "value": "Emirates Integrated Telecommunications Company PJSC"
+  },
+  {
+   "count": 23,
+   "value": "Plumas Sierra Telecommunications"
+  },
+  {
+   "count": 23,
+   "value": "Prepaid Internet"
+  },
+  {
+   "count": 21,
+   "value": "Cable Televisora Color"
+  },
+  {
+   "count": 21,
+   "value": "Paratus Telecommunications Limited"
+  },
+  {
+   "count": 21,
+   "value": "Support Internet"
+  },
+  {
+   "count": 19,
+   "value": "JSC Kazakhtelecom, Astana Affiliate, Metro Ethernet Network"
+  },
+  {
+   "count": 16,
+   "value": "Steam Broadcasting and Communications Limited - Steam Broadcasting and Communications Limited"
+  },
+  {
+   "count": 16,
+   "value": "abonnes RTVC Stiring-Wendel"
+  },
+  {
+   "count": 15,
+   "value": "Inspire ADSL Ranges"
+  },
+  {
+   "count": 15,
+   "value": "Video Cable Color S.A."
+  },
+  {
+   "count": 14,
+   "value": "AFRIHOST SP (PTY) LTD"
+  },
+  {
+   "count": 14,
+   "value": "Dimension Data - Dimension Data"
+  },
+  {
+   "count": 14,
+   "value": "KRS Networks"
+  },
+  {
+   "count": 11,
+   "value": "Broadband"
+  },
+  {
+   "count": 11,
+   "value": "LINK CONNECT SERVICES (PTY) LTD"
+  },
+  {
+   "count": 11,
+   "value": "before 27.10.2016 - JSC Kazakhtelecom, Almaty Affiliate"
+  },
+  {
+   "count": 10,
+   "value": "JSC Kazakhtelecom, Atyrau Affiliate"
+  },
+  {
+   "count": 10,
+   "value": "Karagandy"
+  },
+  {
+   "count": 9,
+   "value": "Gestora de Infraestructuras de Telecomunicaciones de Guinea Ecuatorial"
+  },
+  {
+   "count": 9,
+   "value": "Mobifone Corporation"
+  },
+  {
+   "count": 9,
+   "value": "Tel: +27 12 3523661"
+  },
+  {
+   "count": 8,
+   "value": "Dial-up Nationwide"
+  },
+  {
+   "count": 8,
+   "value": "Paratus Telecommunications Limited - Paratus Telecommunications Limited"
+  },
+  {
+   "count": 8,
+   "value": "Telecom Argentina S.A."
+  },
+  {
+   "count": 7,
+   "value": "Dimensiondata Broadband Consumer"
+  },
+  {
+   "count": 7,
+   "value": "Magticom LLC"
+  },
+  {
+   "count": 7,
+   "value": "TV Rey de Occidente, S.A. de C.V."
+  },
+  {
+   "count": 6,
+   "value": "CORPICO LTDA"
+  },
+  {
+   "count": 6,
+   "value": "FIBERNEXT SRL"
+  },
+  {
+   "count": 6,
+   "value": "Silver Star Communications"
+  },
+  {
+   "count": 5,
+   "value": "ICN INTERNET KOMUNIKATSION TSANTSER LLC"
+  },
+  {
+   "count": 5,
+   "value": "Link Egypt (Link.NET)"
+  },
+  {
+   "count": 5,
+   "value": "Route 66 Broadband LLC"
+  },
+  {
+   "count": 5,
+   "value": "Telkom SA Ltd. - Telkom SA Ltd."
+  },
+  {
+   "count": 5,
+   "value": "Tobyl"
+  },
+  {
+   "count": 5,
+   "value": "Ulytau"
+  },
+  {
+   "count": 4,
+   "value": "Karagandinskaya obl."
+  },
+  {
+   "count": 4,
+   "value": "LINK CONNECT SERVICES (PTY) LTD - LINK CONNECT SERVICES (PTY) LTD"
+  },
+  {
+   "count": 4,
+   "value": "Magticom Ltd."
+  }
+ ],
+ "id": "easycwmp-port30005",
+ "parent": "easycwmp-vanilla",
+ "group": "easycwmp",
+ "label": {
+  "ru": "Порт 30005",
+  "en": "Port 30005",
+  "es": "Puerto 30005",
+  "zh": "端口 30005"
+ },
+ "source": {
+  "file": "NOTES.md"
+ },
+ "denominator": null
+}

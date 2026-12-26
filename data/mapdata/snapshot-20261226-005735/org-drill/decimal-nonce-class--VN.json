@@ -1,0 +1,61 @@
+{
+ "dork": "port:7547 \"algorithm=\\\"MD5\\\",qop=\\\"auth\\\"\" \"nonce=\\\"17\" country:VN",
+ "total": 166,
+ "taken": "2026-12-25T21:56:20+00:00",
+ "run_id": "f6f25d4d-5c71-4798-b2af-551fb2357f39",
+ "collection_status": "ok",
+ "requested_facets": "org:100,asn:100",
+ "facet_meta": {
+  "org": {
+   "values_returned": 6,
+   "covered": 166,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 2,
+   "covered": 166,
+   "remainder": 0
+  }
+ },
+ "countries": [],
+ "asn": [
+  {
+   "count": 162,
+   "value": "as7552"
+  },
+  {
+   "count": 4,
+   "value": "as24086"
+  }
+ ],
+ "ports": [],
+ "orgs": [
+  {
+   "count": 131,
+   "value": "Viettel Group"
+  },
+  {
+   "count": 14,
+   "value": "Dai IP su dung cho mang khach hang FTTH o HaNoi"
+  },
+  {
+   "count": 9,
+   "value": "Dai IP cho dich vu ADSL DGN+NAN"
+  },
+  {
+   "count": 6,
+   "value": "Dai IP cho dich vu ADSL tai HCM"
+  },
+  {
+   "count": 5,
+   "value": "ADSL HNI"
+  },
+  {
+   "count": 1,
+   "value": "xDSL Services of HaNoi"
+  }
+ ],
+ "line": "decimal-nonce class",
+ "line_id": "decimal-nonce-class",
+ "cc": "VN"
+}

@@ -1,0 +1,45 @@
+{
+ "dork": "port:7547 \"algorithm=\\\"MD5\\\",qop=\\\"auth\\\"\" \"nonce=\\\"17\" country:TC",
+ "total": 53,
+ "taken": "2026-12-25T21:56:33+00:00",
+ "run_id": "f6f25d4d-5c71-4798-b2af-551fb2357f39",
+ "collection_status": "ok",
+ "requested_facets": "org:100,asn:100",
+ "facet_meta": {
+  "org": {
+   "values_returned": 3,
+   "covered": 53,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 1,
+   "covered": 53,
+   "remainder": 0
+  }
+ },
+ "countries": [],
+ "asn": [
+  {
+   "count": 53,
+   "value": "as22933"
+  }
+ ],
+ "ports": [],
+ "orgs": [
+  {
+   "count": 42,
+   "value": "Cable and Wireless, Turks and Caicos"
+  },
+  {
+   "count": 6,
+   "value": "FLOW"
+  },
+  {
+   "count": 5,
+   "value": "Cable & Wireless (Barbados) Limited"
+  }
+ ],
+ "line": "decimal-nonce class",
+ "line_id": "decimal-nonce-class",
+ "cc": "TC"
+}

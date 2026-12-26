@@ -48,10 +48,11 @@ infer vulnerability from a shared country, vendor or HTTP banner. Operator
 aliases are exact and country-scoped. `important: true` highlights a story;
 the manifesto remains first in the full feed.
 
-**Current collection: 11 December 2026.** 55 signature lines,
-2,787 country–line operator slices, 142 research queries and
-48 additional observations. Full collection ran from 00:04:59 to
-01:08:08 UTC. Earlier snapshots are preserved with their original timestamps.
+**Current collection: 25 December 2026.** 55 signature lines,
+2,840 country–line operator slices, 142 research queries and
+48 additional observations. Full collection ran from 21:14:02 to
+22:11:05 UTC. Eight response-form queries were added on 26 December;
+that snapshot reuses the other counts from the day before. Earlier snapshots are preserved with their original timestamps.
 RomPager and mini_httpd cover all ports. [Cloud-network cohorts](LEGACY-HTTP.md#honeypots)
 make suspected honeypot contamination visible alongside the raw component counts.
 These are search matches, not a census of unique devices or vulnerable systems.

@@ -2468,6 +2468,150 @@
         "file": "MANAGEMENT-INFRASTRUCTURE.md"
       },
       "overlap": "possible"
+    },
+    {
+      "id": "igdauth-with-opaque",
+      "parent": "igdauthentication",
+      "group": "response-forms",
+      "query": "\"IgdAuthentication\" \"opaque\"",
+      "facets": "country:250,org:100,asn:100,port:100",
+      "label": {
+        "ru": "IgdAuthentication · с opaque",
+        "en": "IgdAuthentication · with opaque",
+        "es": "IgdAuthentication · con opaque",
+        "zh": "IgdAuthentication · 含 opaque"
+      },
+      "source": {
+        "file": "DEANON-IGDAUTH.md",
+        "anchor": "responses-without-opaque"
+      },
+      "overlap": "possible"
+    },
+    {
+      "id": "igdauth-without-opaque",
+      "parent": "igdauthentication",
+      "group": "response-forms",
+      "query": "\"IgdAuthentication\" -\"opaque\"",
+      "facets": "country:250,org:100,asn:100,port:100",
+      "label": {
+        "ru": "IgdAuthentication · без opaque",
+        "en": "IgdAuthentication · without opaque",
+        "es": "IgdAuthentication · sin opaque",
+        "zh": "IgdAuthentication · 不含 opaque"
+      },
+      "source": {
+        "file": "DEANON-IGDAUTH.md",
+        "anchor": "responses-without-opaque"
+      },
+      "overlap": "possible"
+    },
+    {
+      "id": "igdauth-without-opaque-pl-49501",
+      "parent": "igdauthentication",
+      "group": "response-forms",
+      "query": "\"IgdAuthentication\" -\"opaque\" country:PL port:49501",
+      "facets": "country:250,org:100,asn:100,port:100",
+      "label": {
+        "ru": "IgdAuthentication · без opaque · PL:49501",
+        "en": "IgdAuthentication · without opaque · PL:49501",
+        "es": "IgdAuthentication · sin opaque · PL:49501",
+        "zh": "IgdAuthentication · 不含 opaque · PL:49501"
+      },
+      "source": {
+        "file": "DEANON-IGDAUTH.md",
+        "anchor": "responses-without-opaque"
+      },
+      "overlap": "possible"
+    },
+    {
+      "id": "tr069-http-server-length-15",
+      "parent": "tr069-http-server",
+      "group": "response-forms",
+      "query": "\"tr069 http server\" \"Content-Length: 15\"",
+      "facets": "country:250,org:100,asn:100,port:100",
+      "label": {
+        "ru": "tr069 http server · тело 15 байт",
+        "en": "tr069 http server · 15-byte body",
+        "es": "tr069 http server · cuerpo de 15 bytes",
+        "zh": "tr069 http server · 15 字节正文"
+      },
+      "source": {
+        "file": "FINGERPRINTS.md",
+        "anchor": "tplink-reply-uniformity"
+      },
+      "overlap": "possible"
+    },
+    {
+      "id": "tr069-http-server-other-length",
+      "parent": "tr069-http-server",
+      "group": "response-forms",
+      "query": "\"tr069 http server\" -\"Content-Length: 15\"",
+      "facets": "country:250,org:100,asn:100,port:100",
+      "label": {
+        "ru": "tr069 http server · другая длина тела",
+        "en": "tr069 http server · any other length",
+        "es": "tr069 http server · otra longitud",
+        "zh": "tr069 http server · 其他正文长度"
+      },
+      "source": {
+        "file": "FINGERPRINTS.md",
+        "anchor": "tplink-reply-uniformity"
+      },
+      "overlap": "possible"
+    },
+    {
+      "id": "gateway-7170-keep-alive",
+      "parent": "gateway-realm",
+      "group": "response-forms",
+      "query": "port:7170 \"Gateway\" \"keep-alive\"",
+      "facets": "country:250,org:100,asn:100,port:100",
+      "label": {
+        "ru": "Текст Gateway · 7170 · keep-alive",
+        "en": "Gateway text · 7170 · keep-alive",
+        "es": "Texto Gateway · 7170 · keep-alive",
+        "zh": "Gateway 文本 · 7170 · keep-alive"
+      },
+      "source": {
+        "file": "FINGERPRINTS.md",
+        "anchor": "sercomm-response-layout"
+      },
+      "overlap": "possible"
+    },
+    {
+      "id": "gateway-7170-no-keep-alive",
+      "parent": "gateway-realm",
+      "group": "response-forms",
+      "query": "port:7170 \"Gateway\" -\"keep-alive\"",
+      "facets": "country:250,org:100,asn:100,port:100",
+      "label": {
+        "ru": "Текст Gateway · 7170 · без keep-alive",
+        "en": "Gateway text · 7170 · no keep-alive",
+        "es": "Texto Gateway · 7170 · sin keep-alive",
+        "zh": "Gateway 文本 · 7170 · 无 keep-alive"
+      },
+      "source": {
+        "file": "FINGERPRINTS.md",
+        "anchor": "sercomm-response-layout"
+      },
+      "overlap": "possible"
+    },
+    {
+      "id": "kr-7547-plain-401",
+      "parent": "kt-cems",
+      "group": "response-forms",
+      "query": "port:7547 country:KR \"HTTP/1.1 401\" \"Content-length: 0\" -\"WWW-Authenticate\"",
+      "facets": "country:250,org:100,asn:100,port:100",
+      "label": {
+        "ru": "Отдельный корейский класс · 401 без запроса аутентификации · протокол не подтверждён",
+        "en": "Separate Korean class · 401 without a challenge · protocol not confirmed",
+        "es": "Clase coreana aparte · 401 sin desafío · protocolo no confirmado",
+        "zh": "韩国独立类别 · 401 无认证质询 · 协议未确认"
+      },
+      "source": {
+        "file": "FINGERPRINTS.md",
+        "anchor": "kt-plain-401"
+      },
+      "overlap": "possible"
     }
   ]
 }

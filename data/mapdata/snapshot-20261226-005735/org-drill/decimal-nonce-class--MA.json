@@ -1,0 +1,49 @@
+{
+ "dork": "port:7547 \"algorithm=\\\"MD5\\\",qop=\\\"auth\\\"\" \"nonce=\\\"17\" country:MA",
+ "total": 100,
+ "taken": "2026-12-25T21:56:29+00:00",
+ "run_id": "f6f25d4d-5c71-4798-b2af-551fb2357f39",
+ "collection_status": "ok",
+ "requested_facets": "org:100,asn:100",
+ "facet_meta": {
+  "org": {
+   "values_returned": 3,
+   "covered": 100,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 2,
+   "covered": 100,
+   "remainder": 0
+  }
+ },
+ "countries": [],
+ "asn": [
+  {
+   "count": 99,
+   "value": "as36903"
+  },
+  {
+   "count": 1,
+   "value": "as6713"
+  }
+ ],
+ "ports": [],
+ "orgs": [
+  {
+   "count": 78,
+   "value": "Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM - Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM"
+  },
+  {
+   "count": 16,
+   "value": "MarocTelecomASDL"
+  },
+  {
+   "count": 6,
+   "value": "Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM"
+  }
+ ],
+ "line": "decimal-nonce class",
+ "line_id": "decimal-nonce-class",
+ "cc": "MA"
+}

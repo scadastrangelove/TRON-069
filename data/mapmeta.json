@@ -1429,7 +1429,8 @@
       "role": "Authentication response class",
       "findings": [
         "Decimal authentication-response pattern; a response class, not a vendor attribution.",
-        "Eleven responses in a 300-record sample from 8 October 2026 share this layout: eight name Sercomm, two use the realm Authentication in the UAE and one names Arris. The layout matches two inspected Sercomm clients."
+        "Eleven responses in a 300-record sample from 8 October 2026 share this layout: eight name Sercomm, two use the realm Authentication in the UAE and one names Arris. The layout matches two inspected Sercomm clients.",
+        "Do not read changes in this count as growth. Shodan does not match the two-digit value in the query as a strict prefix: other values return 12,000 to 48,000 matches, mostly in the same countries."
       ],
       "anomalies": [],
       "sources": [

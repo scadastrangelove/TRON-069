@@ -1,0 +1,49 @@
+{
+ "dork": "port:7547 \"algorithm=\\\"MD5\\\",qop=\\\"auth\\\"\" \"nonce=\\\"17\" country:KW",
+ "total": 198,
+ "taken": "2026-12-25T21:56:12+00:00",
+ "run_id": "f6f25d4d-5c71-4798-b2af-551fb2357f39",
+ "collection_status": "ok",
+ "requested_facets": "org:100,asn:100",
+ "facet_meta": {
+  "org": {
+   "values_returned": 3,
+   "covered": 198,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 2,
+   "covered": 198,
+   "remainder": 0
+  }
+ },
+ "countries": [],
+ "asn": [
+  {
+   "count": 197,
+   "value": "as42961"
+  },
+  {
+   "count": 1,
+   "value": "as3225"
+  }
+ ],
+ "ports": [],
+ "orgs": [
+  {
+   "count": 190,
+   "value": "Mobile Telecommunications Company K.S.C.P."
+  },
+  {
+   "count": 7,
+   "value": "ZAIN KW"
+  },
+  {
+   "count": 1,
+   "value": "GULFNET COMMUNICATIONS CO. WLL"
+  }
+ ],
+ "line": "decimal-nonce class",
+ "line_id": "decimal-nonce-class",
+ "cc": "KW"
+}

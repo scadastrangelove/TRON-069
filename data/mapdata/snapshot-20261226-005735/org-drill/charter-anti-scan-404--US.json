@@ -1,0 +1,93 @@
+{
+ "dork": "port:7547 \"HTTP/1.1 404\" org:\"Charter Communications\" country:US",
+ "total": 116778,
+ "taken": "2026-12-25T21:53:33+00:00",
+ "run_id": "f6f25d4d-5c71-4798-b2af-551fb2357f39",
+ "collection_status": "ok",
+ "requested_facets": "org:100,asn:100",
+ "facet_meta": {
+  "org": {
+   "values_returned": 3,
+   "covered": 116778,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 13,
+   "covered": 116778,
+   "remainder": 0
+  }
+ },
+ "countries": [],
+ "asn": [
+  {
+   "count": 21435,
+   "value": "as20001"
+  },
+  {
+   "count": 18426,
+   "value": "as11427"
+  },
+  {
+   "count": 17880,
+   "value": "as10796"
+  },
+  {
+   "count": 16172,
+   "value": "as11426"
+  },
+  {
+   "count": 12197,
+   "value": "as11351"
+  },
+  {
+   "count": 11882,
+   "value": "as12271"
+  },
+  {
+   "count": 9010,
+   "value": "as20115"
+  },
+  {
+   "count": 7718,
+   "value": "as33363"
+  },
+  {
+   "count": 1162,
+   "value": "as22516"
+  },
+  {
+   "count": 443,
+   "value": "as33588"
+  },
+  {
+   "count": 281,
+   "value": "as10838"
+  },
+  {
+   "count": 122,
+   "value": "as20231"
+  },
+  {
+   "count": 50,
+   "value": "as11955"
+  }
+ ],
+ "ports": [],
+ "orgs": [
+  {
+   "count": 75163,
+   "value": "Charter Communications Inc"
+  },
+  {
+   "count": 38549,
+   "value": "Charter Communications LLC"
+  },
+  {
+   "count": 3066,
+   "value": "Charter Communications, Inc"
+  }
+ ],
+ "line": "Charter anti-scan 404",
+ "line_id": "charter-anti-scan-404",
+ "cc": "US"
+}

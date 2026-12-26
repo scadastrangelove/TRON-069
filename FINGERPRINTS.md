@@ -390,6 +390,12 @@ sample was not random, so these numbers are not fleet shares. The operator
 profiles of this line and the Sercomm line are also close (cosine similarity
 0.90 on square-root counts, 11 December snapshot).
 
+Do not read changes in the `decimal-nonce class` count as growth. The query ends
+in a two-digit value, and Shodan does not match it as a strict prefix. On
+26 December the same query with 16, 19 or 55 in that position returned between
+12,000 and 48,000 matches, mostly in the same countries. The line's own count
+moved from 27,465 to 48,093 between the 11 and 25 December snapshots.
+
 **Gateway remains a hypothesis.** The RV6699 file can replace `close` with
 `keep-alive` and add a lowercase `Content-length: 0` after the challenge. The
 saved Gateway responses have both features. They announce HTTP/1.1, while the

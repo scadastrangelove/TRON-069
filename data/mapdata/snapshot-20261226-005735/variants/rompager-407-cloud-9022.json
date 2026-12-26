@@ -1,0 +1,188 @@
+{
+ "dork": "\"RomPager/4.07\" asn:AS37963,37963,AS45102,45102,AS135377,135377,AS55990,55990,AS136907,136907,AS58519,58519 port:9022",
+ "total": 7164,
+ "taken": "2026-12-25T22:10:06+00:00",
+ "run_id": "f6f25d4d-5c71-4798-b2af-551fb2357f39",
+ "collection_status": "ok",
+ "requested_facets": "country:250,org:100,asn:100,port:100",
+ "facet_meta": {
+  "country": {
+   "values_returned": 14,
+   "covered": 7164,
+   "remainder": 0
+  },
+  "org": {
+   "values_returned": 13,
+   "covered": 7164,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 6,
+   "covered": 7164,
+   "remainder": 0
+  },
+  "port": {
+   "values_returned": 1,
+   "covered": 7164,
+   "remainder": 0
+  }
+ },
+ "countries": [
+  {
+   "count": 7111,
+   "value": "CN"
+  },
+  {
+   "count": 28,
+   "value": "SG"
+  },
+  {
+   "count": 4,
+   "value": "IN"
+  },
+  {
+   "count": 3,
+   "value": "HK"
+  },
+  {
+   "count": 3,
+   "value": "ID"
+  },
+  {
+   "count": 3,
+   "value": "KR"
+  },
+  {
+   "count": 3,
+   "value": "TH"
+  },
+  {
+   "count": 2,
+   "value": "GB"
+  },
+  {
+   "count": 2,
+   "value": "MY"
+  },
+  {
+   "count": 1,
+   "value": "AE"
+  },
+  {
+   "count": 1,
+   "value": "JP"
+  },
+  {
+   "count": 1,
+   "value": "PH"
+  },
+  {
+   "count": 1,
+   "value": "US"
+  },
+  {
+   "count": 1,
+   "value": "ZA"
+  }
+ ],
+ "asn": [
+  {
+   "count": 7131,
+   "value": "as37963"
+  },
+  {
+   "count": 16,
+   "value": "as135377"
+  },
+  {
+   "count": 6,
+   "value": "as45102"
+  },
+  {
+   "count": 5,
+   "value": "as55990"
+  },
+  {
+   "count": 4,
+   "value": "as136907"
+  },
+  {
+   "count": 2,
+   "value": "as58519"
+  }
+ ],
+ "ports": [
+  {
+   "count": 7164,
+   "value": 9022
+  }
+ ],
+ "orgs": [
+  {
+   "count": 5693,
+   "value": "Aliyun Computing Co., LTD"
+  },
+  {
+   "count": 1420,
+   "value": "Aliyun Computing Co.LTD"
+  },
+  {
+   "count": 12,
+   "value": "UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED"
+  },
+  {
+   "count": 8,
+   "value": "Hangzhou Alibaba Advertising Co.,Ltd."
+  },
+  {
+   "count": 7,
+   "value": "Huawei Public Cloud Service (Huawei Software Technologies Ltd.Co)"
+  },
+  {
+   "count": 6,
+   "value": "Zhejiang Taobao Network Co.,Ltd"
+  },
+  {
+   "count": 5,
+   "value": "Alibaba Cloud LLC"
+  },
+  {
+   "count": 5,
+   "value": "Zhejiang Ant Small And Micro Financial Services"
+  },
+  {
+   "count": 4,
+   "value": "UCLOUD"
+  },
+  {
+   "count": 1,
+   "value": "HUAWEI INTERNATIONAL PTE. LTD."
+  },
+  {
+   "count": 1,
+   "value": "Huawei Cloud Singapore Region"
+  },
+  {
+   "count": 1,
+   "value": "Huawei HongKong Clouds"
+  },
+  {
+   "count": 1,
+   "value": "Huawei South Africa Clouds"
+  }
+ ],
+ "id": "rompager-407-cloud-9022",
+ "parent": "rompager",
+ "group": "legacy-http",
+ "label": {
+  "en": "4.07 · cloud cohort on 9022",
+  "ru": "4.07 · облачная выборка на 9022",
+  "es": "4.07 · cohorte en la nube en 9022",
+  "zh": "4.07 · 云网络组，端口 9022"
+ },
+ "source": {
+  "file": "LEGACY-HTTP.md",
+  "anchor": "honeypots"
+ },
+ "denominator": "rompager-407-all"
+}

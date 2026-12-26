@@ -1,0 +1,67 @@
+{
+ "dork": "\"HuaweiHomeGateway\" \"WWW-Authenticate: Basic\" country:DE asn:AS3320",
+ "total": 28271,
+ "taken": "2026-12-25T22:09:27+00:00",
+ "run_id": "f6f25d4d-5c71-4798-b2af-551fb2357f39",
+ "collection_status": "ok",
+ "requested_facets": "country:250,org:100,asn:100,port:100",
+ "facet_meta": {
+  "country": {
+   "values_returned": 1,
+   "covered": 28271,
+   "remainder": 0
+  },
+  "org": {
+   "values_returned": 1,
+   "covered": 28271,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 1,
+   "covered": 28271,
+   "remainder": 0
+  },
+  "port": {
+   "values_returned": 1,
+   "covered": 28271,
+   "remainder": 0
+  }
+ },
+ "countries": [
+  {
+   "count": 28271,
+   "value": "DE"
+  }
+ ],
+ "asn": [
+  {
+   "count": 28271,
+   "value": "as3320"
+  }
+ ],
+ "ports": [
+  {
+   "count": 28271,
+   "value": 7547
+  }
+ ],
+ "orgs": [
+  {
+   "count": 28271,
+   "value": "Deutsche Telekom AG"
+  }
+ ],
+ "id": "huawei-basic-de-as3320",
+ "parent": "huaweihomegateway",
+ "group": "writeup-followups",
+ "label": {
+  "ru": "Huawei Basic · DE · Deutsche Telekom AS3320",
+  "en": "Huawei Basic · DE · Deutsche Telekom AS3320",
+  "es": "Huawei Basic · DE · Deutsche Telekom AS3320",
+  "zh": "Huawei Basic · DE · Deutsche Telekom AS3320"
+ },
+ "source": {
+  "file": "DEANON-HUAWEI-CR.md"
+ },
+ "denominator": null
+}

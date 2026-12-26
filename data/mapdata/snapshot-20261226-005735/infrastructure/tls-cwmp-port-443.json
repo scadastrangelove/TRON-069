@@ -1,0 +1,469 @@
+{
+ "dork": "ssl.cert.subject.CN:cwmp port:443",
+ "total": 53,
+ "taken": "2026-12-25T22:10:56+00:00",
+ "run_id": "f6f25d4d-5c71-4798-b2af-551fb2357f39",
+ "collection_status": "ok",
+ "requested_facets": "country:250,org:100,asn:100,port:100,ssl.cert.fingerprint:100",
+ "facet_meta": {
+  "country": {
+   "values_returned": 14,
+   "covered": 53,
+   "remainder": 0
+  },
+  "org": {
+   "values_returned": 28,
+   "covered": 53,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 25,
+   "covered": 53,
+   "remainder": 0
+  },
+  "port": {
+   "values_returned": 1,
+   "covered": 53,
+   "remainder": 0
+  },
+  "ssl.cert.fingerprint": {
+   "values_returned": 35,
+   "covered": 53,
+   "remainder": 0
+  }
+ },
+ "countries": [
+  {
+   "count": 14,
+   "value": "AU"
+  },
+  {
+   "count": 13,
+   "value": "US"
+  },
+  {
+   "count": 6,
+   "value": "BR"
+  },
+  {
+   "count": 5,
+   "value": "GB"
+  },
+  {
+   "count": 3,
+   "value": "IN"
+  },
+  {
+   "count": 2,
+   "value": "CA"
+  },
+  {
+   "count": 2,
+   "value": "DE"
+  },
+  {
+   "count": 2,
+   "value": "IE"
+  },
+  {
+   "count": 1,
+   "value": "BE"
+  },
+  {
+   "count": 1,
+   "value": "CH"
+  },
+  {
+   "count": 1,
+   "value": "ID"
+  },
+  {
+   "count": 1,
+   "value": "IT"
+  },
+  {
+   "count": 1,
+   "value": "KR"
+  },
+  {
+   "count": 1,
+   "value": "MX"
+  }
+ ],
+ "asn": [
+  {
+   "count": 13,
+   "value": "as16509"
+  },
+  {
+   "count": 10,
+   "value": "as48851"
+  },
+  {
+   "count": 3,
+   "value": "as1221"
+  },
+  {
+   "count": 3,
+   "value": "as396982"
+  },
+  {
+   "count": 2,
+   "value": "as135799"
+  },
+  {
+   "count": 2,
+   "value": "as40021"
+  },
+  {
+   "count": 2,
+   "value": "as577"
+  },
+  {
+   "count": 1,
+   "value": "as13030"
+  },
+  {
+   "count": 1,
+   "value": "as132322"
+  },
+  {
+   "count": 1,
+   "value": "as132746"
+  },
+  {
+   "count": 1,
+   "value": "as135354"
+  },
+  {
+   "count": 1,
+   "value": "as14061"
+  },
+  {
+   "count": 1,
+   "value": "as174"
+  },
+  {
+   "count": 1,
+   "value": "as200043"
+  },
+  {
+   "count": 1,
+   "value": "as210356"
+  },
+  {
+   "count": 1,
+   "value": "as262290"
+  },
+  {
+   "count": 1,
+   "value": "as264441"
+  },
+  {
+   "count": 1,
+   "value": "as265126"
+  },
+  {
+   "count": 1,
+   "value": "as273467"
+  },
+  {
+   "count": 1,
+   "value": "as28670"
+  },
+  {
+   "count": 1,
+   "value": "as35847"
+  },
+  {
+   "count": 1,
+   "value": "as38513"
+  },
+  {
+   "count": 1,
+   "value": "as51167"
+  },
+  {
+   "count": 1,
+   "value": "as63949"
+  },
+  {
+   "count": 1,
+   "value": "as8151"
+  }
+ ],
+ "ports": [
+  {
+   "count": 53,
+   "value": 443
+  }
+ ],
+ "orgs": [
+  {
+   "count": 9,
+   "value": "Radware Ltd"
+  },
+  {
+   "count": 5,
+   "value": "Amazon.com, Inc."
+  },
+  {
+   "count": 5,
+   "value": "Sky UK Limited"
+  },
+  {
+   "count": 3,
+   "value": "Amazon Technologies Inc."
+  },
+  {
+   "count": 3,
+   "value": "Google LLC"
+  },
+  {
+   "count": 3,
+   "value": "Telstra Limited"
+  },
+  {
+   "count": 2,
+   "value": "Bell Canada"
+  },
+  {
+   "count": 2,
+   "value": "Cogent Communications, LLC"
+  },
+  {
+   "count": 2,
+   "value": "Contabo GmbH"
+  },
+  {
+   "count": 1,
+   "value": "Apek Technology Pvt. Ltd."
+  },
+  {
+   "count": 1,
+   "value": "CESENA NET S.R.L."
+  },
+  {
+   "count": 1,
+   "value": "CST-REDEL SERVIÇOS DE TELECOMUNICAÇÕES LTDA."
+  },
+  {
+   "count": 1,
+   "value": "Company 64d3454cpmjB61fa"
+  },
+  {
+   "count": 1,
+   "value": "Contabo Inc."
+  },
+  {
+   "count": 1,
+   "value": "DELTA TELECOM"
+  },
+  {
+   "count": 1,
+   "value": "DigitalOcean, LLC"
+  },
+  {
+   "count": 1,
+   "value": "Ezee Fiber"
+  },
+  {
+   "count": 1,
+   "value": "FLEETNET TELECOMUNICACOES LTDA - ME"
+  },
+  {
+   "count": 1,
+   "value": "Gestión de direccionamiento UniNet"
+  },
+  {
+   "count": 1,
+   "value": "Good Domain Registry Private Limited"
+  },
+  {
+   "count": 1,
+   "value": "H R B LACERDA"
+  },
+  {
+   "count": 1,
+   "value": "INFOLINK BROADBAND SERVICES PVT LTD"
+  },
+  {
+   "count": 1,
+   "value": "Indonesia Online Access"
+  },
+  {
+   "count": 1,
+   "value": "Init7 (Switzerland) Ltd."
+  },
+  {
+   "count": 1,
+   "value": "Linode"
+  },
+  {
+   "count": 1,
+   "value": "NAVER Cloud Corp."
+  },
+  {
+   "count": 1,
+   "value": "Newparce Telecomunicações Ltda ME"
+  },
+  {
+   "count": 1,
+   "value": "RADWARE INC."
+  }
+ ],
+ "id": "tls-cwmp-port-443",
+ "group": "management-infrastructure",
+ "label": {
+  "en": "CWMP names · port 443",
+  "ru": "CWMP в CN · порт 443",
+  "es": "Nombres CWMP · puerto 443",
+  "zh": "CWMP 名称 · 端口 443"
+ },
+ "source": {
+  "file": "MANAGEMENT-INFRASTRUCTURE.md"
+ },
+ "classification": "acs-candidate",
+ "fingerprints": [
+  {
+   "count": 13,
+   "value": "75d5bf4047da3bef9bce61c39bd21a8b7a59d47a"
+  },
+  {
+   "count": 3,
+   "value": "03c6cd8fc5f8c0d9e890fd582d96004100f7dcab"
+  },
+  {
+   "count": 3,
+   "value": "47e5a332fb8493eb438f670a54e6945e1588646f"
+  },
+  {
+   "count": 2,
+   "value": "15f5bc2c151cb725037b0a3df1c917950f94313e"
+  },
+  {
+   "count": 2,
+   "value": "8c6e4b5d85fb82e2553fffd33eb13f08309ca0f5"
+  },
+  {
+   "count": 1,
+   "value": "0e1276be2fe79ea04b24342d6d4264e5d3eee042"
+  },
+  {
+   "count": 1,
+   "value": "17cc38120c9b8636cf4a505e0a499cedaf9ac4f7"
+  },
+  {
+   "count": 1,
+   "value": "22703b6a834e308476325e8614613139c42a2efa"
+  },
+  {
+   "count": 1,
+   "value": "390391ee0a2d50e5d5ddd783fd02da8c72c0f8eb"
+  },
+  {
+   "count": 1,
+   "value": "42ca8f66e65e2cbf1b5bc04583e9ee867382eb59"
+  },
+  {
+   "count": 1,
+   "value": "5b0a8c6cee1f4274f85b933af075c977e14e3204"
+  },
+  {
+   "count": 1,
+   "value": "6116e50a7abf58a6a4eac6fc83239f87584256e5"
+  },
+  {
+   "count": 1,
+   "value": "65095796ac2a4f7e5d756d63415643b39ceccf9b"
+  },
+  {
+   "count": 1,
+   "value": "7112e1a301cc3476765a0068f35448501f8d44be"
+  },
+  {
+   "count": 1,
+   "value": "71c395266a25340e6a7d2b656a8ede8783a0b77c"
+  },
+  {
+   "count": 1,
+   "value": "76419a2d9949ec1b8068b29469e9457b87aafa19"
+  },
+  {
+   "count": 1,
+   "value": "7d1002b257940ece4941a58b0a41fd875e61275c"
+  },
+  {
+   "count": 1,
+   "value": "7d1a8b27ef2575f93197fdd0a4b1c3b5ecbe0c9c"
+  },
+  {
+   "count": 1,
+   "value": "889ac00f3a19983f9c146d35ffa65c846a512f08"
+  },
+  {
+   "count": 1,
+   "value": "8b3cd08ef86691d1efcc4d19229615826ed39137"
+  },
+  {
+   "count": 1,
+   "value": "8c8e41cbb3fea9e2af60038ef6665069bd53cc90"
+  },
+  {
+   "count": 1,
+   "value": "8cdf02840ee5073b9874790d99f16619790bb504"
+  },
+  {
+   "count": 1,
+   "value": "9790102a9b5e025f99875f7701f0cb9c10133ea5"
+  },
+  {
+   "count": 1,
+   "value": "9d7239df7fd758c62f26806c18d2647dc154261c"
+  },
+  {
+   "count": 1,
+   "value": "a6c21625b6460ebdd51f13847360b435be02ed43"
+  },
+  {
+   "count": 1,
+   "value": "abc8e9b519aee439d0c41a32d2770ada35b839a4"
+  },
+  {
+   "count": 1,
+   "value": "b6cb6461094e6146d9b7a4d412a0db9054d6ea48"
+  },
+  {
+   "count": 1,
+   "value": "c4c4ba92339e29168a24d079e0ff8daee38e16da"
+  },
+  {
+   "count": 1,
+   "value": "c504abd95d1824f0a67ea670df14c3f88109c77b"
+  },
+  {
+   "count": 1,
+   "value": "d1a89f7b7543c88cc895216b853f7cac646fac65"
+  },
+  {
+   "count": 1,
+   "value": "e93dc8823970f9c2b69a1c9493ea06ab767944f1"
+  },
+  {
+   "count": 1,
+   "value": "eb42e2a8cbaddb2996bd74beaa69583b97d52335"
+  },
+  {
+   "count": 1,
+   "value": "ebb6a479987de9657f14f615c8d5b41ea9047f82"
+  },
+  {
+   "count": 1,
+   "value": "f169e2f383df29a137b46d74e6ac44bb4e725e3d"
+  },
+  {
+   "count": 1,
+   "value": "f171ff85d0d41ff0fefe9b1cde8d2a54278e2a6b"
+  }
+ ]
+}

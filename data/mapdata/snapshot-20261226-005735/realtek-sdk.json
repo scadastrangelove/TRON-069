@@ -1,0 +1,853 @@
+{
+ "dork": "\"realtek.com.tw\"",
+ "total": 35679,
+ "taken": "2026-12-25T21:14:18+00:00",
+ "run_id": "f6f25d4d-5c71-4798-b2af-551fb2357f39",
+ "collection_status": "ok",
+ "requested_facets": "country:250,asn:100,port:100",
+ "facet_meta": {
+  "country": {
+   "values_returned": 38,
+   "covered": 35679,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 100,
+   "covered": 35444,
+   "remainder": 235
+  },
+  "port": {
+   "values_returned": 67,
+   "covered": 35679,
+   "remainder": 0
+  }
+ },
+ "countries": [
+  {
+   "count": 13862,
+   "value": "CN"
+  },
+  {
+   "count": 9965,
+   "value": "ES"
+  },
+  {
+   "count": 3232,
+   "value": "TW"
+  },
+  {
+   "count": 3098,
+   "value": "ZA"
+  },
+  {
+   "count": 2271,
+   "value": "RU"
+  },
+  {
+   "count": 1150,
+   "value": "VN"
+  },
+  {
+   "count": 925,
+   "value": "MA"
+  },
+  {
+   "count": 302,
+   "value": "CZ"
+  },
+  {
+   "count": 248,
+   "value": "BR"
+  },
+  {
+   "count": 206,
+   "value": "UA"
+  },
+  {
+   "count": 109,
+   "value": "IN"
+  },
+  {
+   "count": 66,
+   "value": "IR"
+  },
+  {
+   "count": 64,
+   "value": "LB"
+  },
+  {
+   "count": 37,
+   "value": "CL"
+  },
+  {
+   "count": 33,
+   "value": "MZ"
+  },
+  {
+   "count": 19,
+   "value": "AR"
+  },
+  {
+   "count": 19,
+   "value": "US"
+  },
+  {
+   "count": 13,
+   "value": "CA"
+  },
+  {
+   "count": 11,
+   "value": "DZ"
+  },
+  {
+   "count": 7,
+   "value": "HK"
+  },
+  {
+   "count": 6,
+   "value": "BG"
+  },
+  {
+   "count": 5,
+   "value": "CY"
+  },
+  {
+   "count": 5,
+   "value": "TH"
+  },
+  {
+   "count": 5,
+   "value": "VE"
+  },
+  {
+   "count": 4,
+   "value": "SY"
+  },
+  {
+   "count": 3,
+   "value": "TN"
+  },
+  {
+   "count": 2,
+   "value": "GE"
+  },
+  {
+   "count": 2,
+   "value": "SG"
+  },
+  {
+   "count": 1,
+   "value": "DE"
+  },
+  {
+   "count": 1,
+   "value": "GB"
+  },
+  {
+   "count": 1,
+   "value": "GR"
+  },
+  {
+   "count": 1,
+   "value": "ID"
+  },
+  {
+   "count": 1,
+   "value": "IT"
+  },
+  {
+   "count": 1,
+   "value": "KZ"
+  },
+  {
+   "count": 1,
+   "value": "PL"
+  },
+  {
+   "count": 1,
+   "value": "PT"
+  },
+  {
+   "count": 1,
+   "value": "RS"
+  },
+  {
+   "count": 1,
+   "value": "ZW"
+  }
+ ],
+ "asn": [
+  {
+   "count": 13855,
+   "value": "as4837"
+  },
+  {
+   "count": 9744,
+   "value": "as15704"
+  },
+  {
+   "count": 3031,
+   "value": "as37457"
+  },
+  {
+   "count": 2293,
+   "value": "as18049"
+  },
+  {
+   "count": 1364,
+   "value": "as12714"
+  },
+  {
+   "count": 1059,
+   "value": "as18403"
+  },
+  {
+   "count": 924,
+   "value": "as36903"
+  },
+  {
+   "count": 662,
+   "value": "as131602"
+  },
+  {
+   "count": 491,
+   "value": "as12389"
+  },
+  {
+   "count": 284,
+   "value": "as16246"
+  },
+  {
+   "count": 172,
+   "value": "as28840"
+  },
+  {
+   "count": 169,
+   "value": "as9416"
+  },
+  {
+   "count": 154,
+   "value": "as205715"
+  },
+  {
+   "count": 87,
+   "value": "as7552"
+  },
+  {
+   "count": 79,
+   "value": "as268192"
+  },
+  {
+   "count": 59,
+   "value": "as43885"
+  },
+  {
+   "count": 50,
+   "value": "as4780"
+  },
+  {
+   "count": 49,
+   "value": "as133982"
+  },
+  {
+   "count": 45,
+   "value": "as273309"
+  },
+  {
+   "count": 45,
+   "value": "as9051"
+  },
+  {
+   "count": 42,
+   "value": "as34700"
+  },
+  {
+   "count": 36,
+   "value": "as49332"
+  },
+  {
+   "count": 33,
+   "value": "as31133"
+  },
+  {
+   "count": 32,
+   "value": "as37342"
+  },
+  {
+   "count": 31,
+   "value": "as202103"
+  },
+  {
+   "count": 30,
+   "value": "as39608"
+  },
+  {
+   "count": 28,
+   "value": "as20011"
+  },
+  {
+   "count": 26,
+   "value": "as48437"
+  },
+  {
+   "count": 25,
+   "value": "as44244"
+  },
+  {
+   "count": 25,
+   "value": "as7482"
+  },
+  {
+   "count": 24,
+   "value": "as50543"
+  },
+  {
+   "count": 23,
+   "value": "as3462"
+  },
+  {
+   "count": 22,
+   "value": "as24560"
+  },
+  {
+   "count": 22,
+   "value": "as37611"
+  },
+  {
+   "count": 18,
+   "value": "as14259"
+  },
+  {
+   "count": 18,
+   "value": "as43754"
+  },
+  {
+   "count": 18,
+   "value": "as58224"
+  },
+  {
+   "count": 17,
+   "value": "as14117"
+  },
+  {
+   "count": 17,
+   "value": "as262601"
+  },
+  {
+   "count": 17,
+   "value": "as55286"
+  },
+  {
+   "count": 16,
+   "value": "as8334"
+  },
+  {
+   "count": 15,
+   "value": "as15640"
+  },
+  {
+   "count": 13,
+   "value": "as135188"
+  },
+  {
+   "count": 13,
+   "value": "as266979"
+  },
+  {
+   "count": 12,
+   "value": "as16732"
+  },
+  {
+   "count": 11,
+   "value": "as265097"
+  },
+  {
+   "count": 11,
+   "value": "as36947"
+  },
+  {
+   "count": 9,
+   "value": "as50512"
+  },
+  {
+   "count": 9,
+   "value": "as8359"
+  },
+  {
+   "count": 8,
+   "value": "as138754"
+  },
+  {
+   "count": 8,
+   "value": "as24634"
+  },
+  {
+   "count": 8,
+   "value": "as48847"
+  },
+  {
+   "count": 8,
+   "value": "as57026"
+  },
+  {
+   "count": 7,
+   "value": "as10617"
+  },
+  {
+   "count": 7,
+   "value": "as263355"
+  },
+  {
+   "count": 7,
+   "value": "as273438"
+  },
+  {
+   "count": 6,
+   "value": "as8369"
+  },
+  {
+   "count": 5,
+   "value": "as13188"
+  },
+  {
+   "count": 5,
+   "value": "as132203"
+  },
+  {
+   "count": 5,
+   "value": "as31364"
+  },
+  {
+   "count": 5,
+   "value": "as35728"
+  },
+  {
+   "count": 5,
+   "value": "as41096"
+  },
+  {
+   "count": 5,
+   "value": "as41682"
+  },
+  {
+   "count": 5,
+   "value": "as8048"
+  },
+  {
+   "count": 5,
+   "value": "as9829"
+  },
+  {
+   "count": 4,
+   "value": "as17211"
+  },
+  {
+   "count": 4,
+   "value": "as17809"
+  },
+  {
+   "count": 4,
+   "value": "as262868"
+  },
+  {
+   "count": 4,
+   "value": "as28621"
+  },
+  {
+   "count": 4,
+   "value": "as29256"
+  },
+  {
+   "count": 4,
+   "value": "as3226"
+  },
+  {
+   "count": 4,
+   "value": "as42003"
+  },
+  {
+   "count": 4,
+   "value": "as52633"
+  },
+  {
+   "count": 4,
+   "value": "as56433"
+  },
+  {
+   "count": 4,
+   "value": "as56897"
+  },
+  {
+   "count": 4,
+   "value": "as9808"
+  },
+  {
+   "count": 3,
+   "value": "as12479"
+  },
+  {
+   "count": 3,
+   "value": "as196767"
+  },
+  {
+   "count": 3,
+   "value": "as21453"
+  },
+  {
+   "count": 3,
+   "value": "as24086"
+  },
+  {
+   "count": 3,
+   "value": "as263357"
+  },
+  {
+   "count": 3,
+   "value": "as264158"
+  },
+  {
+   "count": 3,
+   "value": "as269556"
+  },
+  {
+   "count": 3,
+   "value": "as29231"
+  },
+  {
+   "count": 3,
+   "value": "as31028"
+  },
+  {
+   "count": 3,
+   "value": "as31246"
+  },
+  {
+   "count": 3,
+   "value": "as35539"
+  },
+  {
+   "count": 3,
+   "value": "as35807"
+  },
+  {
+   "count": 3,
+   "value": "as37053"
+  },
+  {
+   "count": 3,
+   "value": "as39184"
+  },
+  {
+   "count": 3,
+   "value": "as39435"
+  },
+  {
+   "count": 3,
+   "value": "as47262"
+  },
+  {
+   "count": 3,
+   "value": "as48475"
+  },
+  {
+   "count": 3,
+   "value": "as48524"
+  },
+  {
+   "count": 3,
+   "value": "as50498"
+  },
+  {
+   "count": 3,
+   "value": "as51570"
+  },
+  {
+   "count": 3,
+   "value": "as52898"
+  },
+  {
+   "count": 3,
+   "value": "as52907"
+  },
+  {
+   "count": 3,
+   "value": "as5504"
+  },
+  {
+   "count": 3,
+   "value": "as59793"
+  }
+ ],
+ "ports": [
+  {
+   "count": 27774,
+   "value": 7547
+  },
+  {
+   "count": 3098,
+   "value": 7676
+  },
+  {
+   "count": 2199,
+   "value": 6264
+  },
+  {
+   "count": 922,
+   "value": 51005
+  },
+  {
+   "count": 429,
+   "value": 4999
+  },
+  {
+   "count": 139,
+   "value": 50005
+  },
+  {
+   "count": 121,
+   "value": 50003
+  },
+  {
+   "count": 116,
+   "value": 50004
+  },
+  {
+   "count": 103,
+   "value": 50006
+  },
+  {
+   "count": 63,
+   "value": 9999
+  },
+  {
+   "count": 61,
+   "value": 50002
+  },
+  {
+   "count": 52,
+   "value": 8080
+  },
+  {
+   "count": 50,
+   "value": 50007
+  },
+  {
+   "count": 48,
+   "value": 50008
+  },
+  {
+   "count": 43,
+   "value": 50009
+  },
+  {
+   "count": 41,
+   "value": 50100
+  },
+  {
+   "count": 37,
+   "value": 50010
+  },
+  {
+   "count": 34,
+   "value": 50013
+  },
+  {
+   "count": 34,
+   "value": 50050
+  },
+  {
+   "count": 32,
+   "value": 30005
+  },
+  {
+   "count": 31,
+   "value": 50011
+  },
+  {
+   "count": 31,
+   "value": 50070
+  },
+  {
+   "count": 30,
+   "value": 50012
+  },
+  {
+   "count": 24,
+   "value": 50080
+  },
+  {
+   "count": 12,
+   "value": 50014
+  },
+  {
+   "count": 10,
+   "value": 50101
+  },
+  {
+   "count": 10,
+   "value": 50105
+  },
+  {
+   "count": 9,
+   "value": 50102
+  },
+  {
+   "count": 9,
+   "value": 50106
+  },
+  {
+   "count": 8,
+   "value": 50160
+  },
+  {
+   "count": 7,
+   "value": 8549
+  },
+  {
+   "count": 7,
+   "value": 9090
+  },
+  {
+   "count": 7,
+   "value": 50022
+  },
+  {
+   "count": 7,
+   "value": 50113
+  },
+  {
+   "count": 7,
+   "value": 50202
+  },
+  {
+   "count": 6,
+   "value": 30006
+  },
+  {
+   "count": 6,
+   "value": 50042
+  },
+  {
+   "count": 6,
+   "value": 50103
+  },
+  {
+   "count": 6,
+   "value": 50104
+  },
+  {
+   "count": 5,
+   "value": 50107
+  },
+  {
+   "count": 5,
+   "value": 50122
+  },
+  {
+   "count": 4,
+   "value": 8158
+  },
+  {
+   "count": 3,
+   "value": 50073
+  },
+  {
+   "count": 3,
+   "value": 57547
+  },
+  {
+   "count": 2,
+   "value": 25
+  },
+  {
+   "count": 2,
+   "value": 1901
+  },
+  {
+   "count": 2,
+   "value": 3557
+  },
+  {
+   "count": 2,
+   "value": 7348
+  },
+  {
+   "count": 2,
+   "value": 10020
+  },
+  {
+   "count": 2,
+   "value": 50085
+  },
+  {
+   "count": 2,
+   "value": 50112
+  },
+  {
+   "count": 1,
+   "value": 2
+  },
+  {
+   "count": 1,
+   "value": 556
+  },
+  {
+   "count": 1,
+   "value": 1292
+  },
+  {
+   "count": 1,
+   "value": 3064
+  },
+  {
+   "count": 1,
+   "value": 3129
+  },
+  {
+   "count": 1,
+   "value": 5800
+  },
+  {
+   "count": 1,
+   "value": 8088
+  },
+  {
+   "count": 1,
+   "value": 16043
+  },
+  {
+   "count": 1,
+   "value": 48370
+  },
+  {
+   "count": 1,
+   "value": 50039
+  },
+  {
+   "count": 1,
+   "value": 50058
+  },
+  {
+   "count": 1,
+   "value": 50079
+  },
+  {
+   "count": 1,
+   "value": 50109
+  },
+  {
+   "count": 1,
+   "value": 50128
+  },
+  {
+   "count": 1,
+   "value": 50228
+  },
+  {
+   "count": 1,
+   "value": 54740
+  }
+ ],
+ "orgs": [],
+ "name": "Realtek SDK"
+}

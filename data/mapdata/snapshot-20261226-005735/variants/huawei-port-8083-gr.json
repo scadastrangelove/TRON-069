@@ -1,0 +1,163 @@
+{
+ "dork": "\"HuaweiHomeGateway\" port:8083 country:GR",
+ "total": 11564,
+ "taken": "2026-12-25T22:08:17+00:00",
+ "run_id": "f6f25d4d-5c71-4798-b2af-551fb2357f39",
+ "collection_status": "ok",
+ "requested_facets": "country:250,org:100,asn:100,port:100",
+ "facet_meta": {
+  "country": {
+   "values_returned": 1,
+   "covered": 11564,
+   "remainder": 0
+  },
+  "org": {
+   "values_returned": 23,
+   "covered": 11564,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 3,
+   "covered": 11564,
+   "remainder": 0
+  },
+  "port": {
+   "values_returned": 1,
+   "covered": 11564,
+   "remainder": 0
+  }
+ },
+ "countries": [
+  {
+   "count": 11564,
+   "value": "GR"
+  }
+ ],
+ "asn": [
+  {
+   "count": 6305,
+   "value": "as25472"
+  },
+  {
+   "count": 5250,
+   "value": "as1241"
+  },
+  {
+   "count": 9,
+   "value": "as3329"
+  }
+ ],
+ "ports": [
+  {
+   "count": 11564,
+   "value": 8083
+  }
+ ],
+ "orgs": [
+  {
+   "count": 3378,
+   "value": "ADSL LLU POOLS"
+  },
+  {
+   "count": 2615,
+   "value": "Evergy S.A."
+  },
+  {
+   "count": 1467,
+   "value": "RESIDENTIAL CUSTOMER POOL"
+  },
+  {
+   "count": 1133,
+   "value": "Tellas S.A."
+  },
+  {
+   "count": 951,
+   "value": "FORTHNET LLU POOLS"
+  },
+  {
+   "count": 615,
+   "value": "Nova Telecommunications & Media Single Member S.A"
+  },
+  {
+   "count": 474,
+   "value": "NOVA S.A."
+  },
+  {
+   "count": 261,
+   "value": "ADSL POOLS"
+  },
+  {
+   "count": 242,
+   "value": "Retail Customer Pool"
+  },
+  {
+   "count": 160,
+   "value": "ADSL POOL"
+  },
+  {
+   "count": 76,
+   "value": "Hellenic-Telecommunications-and-Telematic-Applications-Company"
+  },
+  {
+   "count": 71,
+   "value": "aDSL dynamic pools"
+  },
+  {
+   "count": 37,
+   "value": "ADSL SITES KLN"
+  },
+  {
+   "count": 30,
+   "value": "INFRA-AW"
+  },
+  {
+   "count": 29,
+   "value": "ADSL LLU POOL"
+  },
+  {
+   "count": 9,
+   "value": "FORTHNet Noc"
+  },
+  {
+   "count": 7,
+   "value": "Hellas On Line S.A."
+  },
+  {
+   "count": 3,
+   "value": "Athens"
+  },
+  {
+   "count": 2,
+   "value": "PROVIDER"
+  },
+  {
+   "count": 1,
+   "value": "Daphne communications"
+  },
+  {
+   "count": 1,
+   "value": "Dial-up pools"
+  },
+  {
+   "count": 1,
+   "value": "Industry"
+  },
+  {
+   "count": 1,
+   "value": "hotel"
+  }
+ ],
+ "id": "huawei-port-8083-gr",
+ "parent": "huaweihomegateway",
+ "group": "huawei-ports",
+ "label": {
+  "ru": "CR-порт 8083 · GR",
+  "en": "CR port 8083 · GR",
+  "es": "Puerto CR 8083 · GR",
+  "zh": "CR 端口 8083 · GR"
+ },
+ "source": {
+  "file": "DEANON-HUAWEI-CR.md"
+ },
+ "denominator": null
+}
