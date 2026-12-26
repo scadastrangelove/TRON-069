@@ -1,9 +1,9 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bad CPE: the managed device as an attack source | TRON-069</title><link rel="canonical" href="https://scadastrangelove.github.io/TRON-069/publications/bad-cpe.html">
-<meta name="description" content="Public conceptual model, 11 October 2026."><link rel="stylesheet" href="reader.css"></head>
+<meta name="description" content="Public conceptual model, 11 October 2026. Updated 26 December 2026."><link rel="stylesheet" href="reader.css"></head>
 <body><header><nav><a href="../index.html">TRON-069</a><a href="news-en.html">News</a><a href="index.html">Public disclosures</a></nav></header>
-<main><h1>Bad CPE: the managed device as an attack source</h1><p>Public conceptual model, 11 October 2026.</p>
+<main><h1>Bad CPE: the managed device as an attack source</h1><p>Public conceptual model, 11 October 2026. Updated 26 December 2026.</p>
 <p>An ACS receives management traffic from CPE. A compromised or deliberately
 hostile CPE can exercise the server-facing protocol through the same channel.
 If that traffic compromises the ACS, the server's management authority can
@@ -16,7 +16,7 @@ visibility describes only part of the ACS attack surface. An ACS absent from a
 public search index may still be reachable by devices on an operator network.</p>
 <a id="scenario-tracker"></a>
 <h2>Scenario tracker</h2>
-<p>Reviewed 22 November 2026. An atlas pair is confirmed only when the same device and management server were tested together and the stated outcome was observed. None of the seven scenarios meets that threshold yet.</p>
+<p>Reviewed 26 December 2026. The table uses published evidence only. Results held under coordinated disclosure are not reflected here. An atlas pair is confirmed only when the same device and management server were tested together and the stated outcome was observed. None of the seven scenarios meets that threshold yet.</p>
 <div class="table-wrap" tabindex="0"><table>
 <thead>
 <tr>
@@ -34,7 +34,7 @@ public search index may still be reachable by devices on an operator network.</p
 <tr>
 <td>S2</td>
 <td>ACS denial of service before authentication</td>
-<td>Lab-confirmed and published. Device-side traffic caused worker memory growth and reproducible worker crashes. The measured impact concerns availability. <a href="https://github.com/scadastrangelove/genieacs/security/advisories/GHSA-r976-f8qf-3hrm">Public availability advisory</a>.</td>
+<td>Lab-confirmed and published. Device-side traffic caused worker memory growth and reproducible worker crashes. The measured impact concerns availability. <a href="https://github.com/scadastrangelove/genieacs/security/advisories/GHSA-r976-f8qf-3hrm">Public availability advisory</a>. Other researchers publicly reported similar failures in <a href="bad-cpe.html#oktopus-public-reports">Oktopus</a>.</td>
 </tr>
 <tr>
 <td>S3</td>
@@ -63,6 +63,48 @@ public search index may still be reachable by devices on an operator network.</p
 </tr>
 </tbody>
 </table></div>
+<a id="oktopus-public-reports"></a>
+<h2>Oktopus: public reports and open fixes</h2>
+<p><a href="https://github.com/OktopUSP/oktopus">Oktopus</a> is an open-source USP (TR-369) controller and TR-069 ACS. The
+Bad CPE question applies to USP too, because many devices share the same server
+processes. The public reports below show how device messages and reconnects can
+disrupt those processes. They are the work of the people named in the table.</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Public report</th>
+<th>What it describes</th>
+<th>Fix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://github.com/OktopUSP/oktopus/issues/389">Issue 389</a> by wuchenchen1-rj, 5 January 2026</td>
+<td>The adapter process crashes while handling a device reply. The report reproduces it with the reference OB-USP agent over MQTT 3.1.1.</td>
+<td><a href="https://github.com/OktopUSP/oktopus/pull/429">PR 429</a> by zzzZLRzzz, open</td>
+</tr>
+<tr>
+<td><a href="https://github.com/OktopUSP/oktopus/pull/424">PR 424</a> by mk-git, 10 December 2026</td>
+<td>The WebSocket server could drop a receiver when messages arrived back to back. After a reconnect, a device could stay connected but unreachable. Closing a channel twice crashed the server.</td>
+<td>PR 424, open</td>
+</tr>
+<tr>
+<td><a href="https://github.com/OktopUSP/oktopus/pull/425">PR 425</a> by mk-git, 10 December 2026</td>
+<td>After some disconnects the WebSocket adapter never reconnected.</td>
+<td>PR 425, open</td>
+</tr>
+</tbody>
+</table></div>
+<p>The authors describe reliability defects. We list them under S2 because a fault
+in a shared process can affect many devices. On 26 December 2026 the three pull
+requests were open and their changes were not in <code>main</code>.</p>
+<p>If you run Oktopus:</p>
+<ul>
+<li>Review the three pull requests and include them in your build.</li>
+<li>Set a restart policy for the WebSocket adapter. PR 425 relies on it.</li>
+<li>Turn on device authentication. <a href="https://github.com/OktopUSP/oktopus/issues/388">Issue 388</a> discusses the MQTT setup.</li>
+<li>Limit which networks can reach the device-facing ports.</li>
+</ul>
 <a id="management-to-device"></a>
 <h2>From management authority to device execution</h2>
 <p>The downstream ACS → CPE leg also has public examples. RDK-B's
