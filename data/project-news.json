@@ -1,19 +1,64 @@
 [
   {
+    "id": "gsoap-coordinated-disclosure-20261226",
+    "date": "2026-12-26",
+    "kind": "disclosure",
+    "important": true,
+    "title": {
+      "en": "gSOAP: critical vulnerabilities in old and new versions, please update",
+      "ru": "gSOAP: критические уязвимости в старых и новых версиях, обновитесь",
+      "es": "gSOAP: vulnerabilidades críticas en versiones antiguas y nuevas, actualice",
+      "zh": "gSOAP：新旧版本均存在严重漏洞，请尽快更新"
+    },
+    "body": {
+      "en": "TRON-069 research found vulnerabilities in gSOAP. They affect both the old 2.7 line and version 2.8. Genivia calls the bugs critical and says 2.8.148 fixes them.\n\nUpdate to the latest version, 2.8.149, or at least to 2.8.148. For 2.7, Genivia updated its commercial builds 2.7.18E, 2.7.13E and 2.7.10E on 10 December. Their version numbers did not change, so compare the SHA-256 with the download page. SourceForge does not list an open-source 2.7 release, and users of that line should move to 2.8.\n\nWe plan to publish the details and CVE identifiers on 8 February 2027, so that vendors have time to update. A gSOAP banner alone does not show that a device is vulnerable. Many thanks to Robert van Engelen of Genivia for the quick fixes and for working with us.",
+      "ru": "В ходе проекта TRON-069 мы нашли уязвимости в gSOAP. Они есть и в старой линейке 2.7, и в версии 2.8. Genivia называет ошибки критическими и сообщает, что они исправлены в 2.8.148.\n\nОбновитесь до последней версии 2.8.149 или хотя бы до 2.8.148. Для линейки 2.7 Genivia 10 декабря обновила коммерческие сборки 2.7.18E, 2.7.13E и 2.7.10E. Номера версий остались прежними, поэтому сверяйте SHA-256 со страницей загрузок. Открытой версии 2.7 среди файлов на SourceForge нет, её пользователям стоит перейти на 2.8.\n\nПодробности и номера CVE планируем опубликовать 8 февраля 2027 года, чтобы производители успели обновиться. Сам по себе баннер gSOAP не означает, что устройство уязвимо. Огромная благодарность Роберту ван Энгелену из Genivia за быстрые исправления и сотрудничество.",
+      "es": "La investigación de TRON-069 encontró vulnerabilidades en gSOAP. Afectan tanto a la antigua línea 2.7 como a la versión 2.8. Genivia califica los errores de críticos e indica que la versión 2.8.148 los corrige.\n\nActualice a la última versión, 2.8.149, o al menos a la 2.8.148. Para la línea 2.7, Genivia actualizó el 10 de diciembre sus compilaciones comerciales 2.7.18E, 2.7.13E y 2.7.10E. Los números de versión no cambiaron, así que compare el SHA-256 con la página de descargas. SourceForge no ofrece ninguna versión 2.7 de código abierto; sus usuarios deberían pasar a la 2.8.\n\nTenemos previsto publicar los detalles y los identificadores CVE el 8 de febrero de 2027, para que los fabricantes tengan tiempo de actualizar. Un banner de gSOAP por sí solo no indica que un dispositivo sea vulnerable. Muchas gracias a Robert van Engelen, de Genivia, por la rapidez de las correcciones y por su colaboración.",
+      "zh": "TRON-069 研究在 gSOAP 中发现了漏洞，旧的 2.7 系列和 2.8 版本均受影响。Genivia 将这些缺陷定为严重级别，并表示 2.8.148 已修复。\n\n请更新到最新版本 2.8.149，或至少更新到 2.8.148。对于 2.7 系列，Genivia 已于 12 月 10 日更新商业版 2.7.18E、2.7.13E 和 2.7.10E。版本号没有变化，因此请将 SHA-256 与下载页面核对。SourceForge 的文件列表中没有开源 2.7 版本，建议其用户迁移到 2.8。\n\n我们计划于 2027 年 2 月 8 日公布技术细节和 CVE 编号，以便厂商有时间更新。仅凭 gSOAP 横幅不能判定设备存在漏洞。衷心感谢 Genivia 的 Robert van Engelen 迅速修复并与我们合作。"
+    },
+    "evidence": [
+      {
+        "file": "PUBLIC-DISCLOSURES.md",
+        "anchor": "gsoap-20261226"
+      }
+    ],
+    "links": [
+      {
+        "label": "Genivia · advisories",
+        "url": "https://www.genivia.com/advisory.html"
+      },
+      {
+        "label": "Genivia · downloads and SHA-256",
+        "url": "https://www.genivia.com/downloads.html"
+      },
+      {
+        "label": "SourceForge · gSOAP files",
+        "url": "https://sourceforge.net/projects/gsoap2/files/"
+      }
+    ],
+    "related": {
+      "lines": [
+        "gsoap-park",
+        "gsoap-2-7-vendor-map",
+        "gsoap-2-8-vendor-map"
+      ]
+    }
+  },
+  {
     "id": "windtre-tplink-clients-20261226",
     "date": "2026-12-26",
     "kind": "research",
     "title": {
-      "en": "TP-Link client confirmed in WindTre firmware",
-      "ru": "Клиент TP-Link подтверждён в прошивках WindTre",
-      "es": "Cliente de TP-Link confirmado en firmware de WindTre",
-      "zh": "WindTre 固件中确认存在 TP-Link 客户端"
+      "en": "Whose client answers in the WindTre network?",
+      "ru": "Чей клиент отвечает в сети WindTre",
+      "es": "¿De quién es el cliente que responde en la red de WindTre?",
+      "zh": "WindTre 网络中响应的是谁家的客户端？"
     },
     "body": {
-      "en": "Three official TP-Link images for WindTre, for the XX800v, VX830v and XB432v, contain the client behind the tr069 http server response. Header order and the 15-byte body match what we see in the WindTre network, about 295,000 matches on 25 December.\n\nThe three devices use Broadcom, MediaTek and Airoha platforms, so one client has been carried across different chips. The same reply appears at SFR, Sky, TPG and StarHub. We have not inspected firmware for those operators and have added it to the wanted list.",
-      "ru": "Три официальных образа TP-Link для WindTre, для моделей XX800v, VX830v и XB432v, содержат клиент, который даёт ответ tr069 http server. Порядок заголовков и тело из 15 байт совпадают с тем, что видно в сети WindTre: около 295 тысяч совпадений на 25 декабря.\n\nУстройства построены на платформах Broadcom, MediaTek и Airoha, то есть один клиент перенесён на разные чипы. Такой же ответ виден у SFR, Sky, TPG и StarHub. Прошивки для этих операторов мы не изучали и добавили их в список разыскиваемого.",
-      "es": "Tres imágenes oficiales de TP-Link para WindTre, para los modelos XX800v, VX830v y XB432v, contienen el cliente que genera la respuesta tr069 http server. El orden de las cabeceras y el cuerpo de 15 bytes coinciden con lo observado en la red de WindTre, unas 295.000 coincidencias el 25 de diciembre.\n\nLos tres dispositivos usan plataformas Broadcom, MediaTek y Airoha, por lo que un mismo cliente se ha llevado a chips distintos. La misma respuesta aparece en SFR, Sky, TPG y StarHub. No hemos examinado firmware para esos operadores y lo hemos añadido a la lista de búsqueda.",
-      "zh": "三份供 WindTre 使用的 TP-Link 官方固件（XX800v、VX830v 和 XB432v）均含有产生 tr069 http server 响应的客户端。其响应头顺序和 15 字节正文与 WindTre 网络中的响应一致；12 月 25 日该网络约有 295,000 条匹配。\n\n这三款设备分别采用 Broadcom、MediaTek 和 Airoha 平台，说明同一客户端已移植到不同芯片。SFR、Sky、TPG 和 StarHub 网络中也有相同响应。我们尚未检查这些运营商的固件，已将其加入征集清单。"
+      "en": "Three official TP-Link images for WindTre (XX800v, VX830v and XB432v) contain the TR-069 client that answers as tr069 http server. The header order and the response body match what we see in the operator’s network, about 295,000 Shodan matches on 25 December. The platforms differ (Broadcom, MediaTek and Airoha), but the client is the same.\n\nShodan matches are not a count of devices. We are now looking for TP-Link firmware for SFR, Sky, TPG and StarHub, where the same reply appears. If you have such a router or image, please let us know.",
+      "ru": "Три официальные прошивки TP-Link для WindTre (XX800v, VX830v и XB432v) содержат клиент TR-069, который отвечает tr069 http server. Порядок заголовков и тело ответа совпадают с тем, что видно в сети оператора: около 295 тысяч совпадений в Shodan на 25 декабря. Платформы разные (Broadcom, MediaTek и Airoha), а клиент один.\n\nСовпадения в Shodan не равны числу устройств. Теперь ищем прошивки TP-Link для SFR, Sky, TPG и StarHub, где виден такой же ответ. Если у вас есть такой роутер или образ, напишите нам.",
+      "es": "Tres imágenes oficiales de TP-Link para WindTre (XX800v, VX830v y XB432v) contienen el cliente TR-069 que responde como tr069 http server. El orden de las cabeceras y el cuerpo de la respuesta coinciden con lo observado en la red del operador: unas 295.000 coincidencias en Shodan el 25 de diciembre. Las plataformas son distintas (Broadcom, MediaTek y Airoha), pero el cliente es el mismo.\n\nLas coincidencias de Shodan no equivalen al número de dispositivos. Ahora buscamos firmware de TP-Link para SFR, Sky, TPG y StarHub, donde aparece la misma respuesta. Si tiene uno de esos routers o una imagen, escríbanos.",
+      "zh": "三份供 WindTre 使用的 TP-Link 官方固件（XX800v、VX830v 和 XB432v）均含有以 tr069 http server 响应的 TR-069 客户端。其响应头顺序和正文与该运营商网络中的响应一致；12 月 25 日 Shodan 约有 295,000 条匹配。平台各不相同（Broadcom、MediaTek 和 Airoha），客户端却是同一个。\n\nShodan 匹配数不等于设备数量。SFR、Sky、TPG 和 StarHub 网络中也有相同响应，我们正在寻找这些运营商的 TP-Link 固件。如果您有此类路由器或固件，请与我们联系。"
     },
     "evidence": [
       {

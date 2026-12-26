@@ -4,6 +4,50 @@ This page links published reports relevant to TRON-069. The
 [Rust-in-Peace disclosure tracker](https://github.com/scadastrangelove/rust-in-peace/blob/main/DISCLOSURES-PUBLIC.md)
 tracks the wider research programme, including reports that remain private.
 
+<a id="gsoap-20261226"></a>
+## gSOAP — update now, details on 8 February 2027
+
+Published 26 December 2026.
+
+TRON-069 research found vulnerabilities in gSOAP, the SOAP toolkit used in many
+TR-069 clients. They affect the old 2.7 line and version 2.8. We reported them
+to Genivia in October 2026. Genivia calls the bugs critical and says that 2.8.148
+[fixes all of them](https://www.genivia.com/advisory.html).
+
+### What to do
+
+| You use | Action |
+| --- | --- |
+| gSOAP 2.8 | Update to 2.8.149, or at least to 2.8.148, and rebuild your product. |
+| Commercial 2.7.18E, 2.7.13E or 2.7.10E | Download the build that Genivia updated on 10 December and compare its SHA-256. |
+| Open-source 2.7 | Move to 2.8. The [SourceForge file list](https://sourceforge.net/projects/gsoap2/files/) has no 2.7 release. |
+| A device with gSOAP inside | Ask the supplier which gSOAP build it contains and when a fix will ship. |
+
+Genivia kept the 2.7 version numbers, so the number does not show whether a copy
+is updated. The [download page](https://www.genivia.com/downloads.html) listed
+these values on 26 December:
+
+| Build | SHA-256 |
+| --- | --- |
+| 2.7.18E | `5685326bfb161d0be39ec34eef25eab6a0f5dc57188dd9749c3fde7a6509fd4c` |
+| 2.7.13E | `9eab684e497e844d9d2b7720d045539768952faaa15d3fe63c42b909906bcf9a` |
+| 2.7.10E | `2c93157200b9a561fe824c6f0c4920d05dd32f354cc5f0d472112e65813f7f33` |
+
+Genivia recommends against using 2.7 in high-risk environments, even after the
+update.
+
+### Scope and timing
+
+The fix status above is Genivia's statement. We have not tested 2.8.148, 2.8.149
+or the updated 2.7 builds ourselves. A gSOAP banner does not show that a device
+is vulnerable.
+
+We plan to publish the technical details and CVE identifiers on **8 February
+2027**. Until then we are withholding them so that vendors can update.
+
+Many thanks to **Robert van Engelen** of Genivia for the quick fixes and for
+working with us.
+
 <a id="icwmp-releases-20261226"></a>
 ## icwmp — release branches still lack the October fixes, 26 December 2026
 

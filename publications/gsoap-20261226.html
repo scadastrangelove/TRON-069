@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>gSOAP — update now, details on 8 February 2027 | TRON-069</title><link rel="canonical" href="https://scadastrangelove.github.io/TRON-069/publications/gsoap-20261226.html">
+<meta name="description" content="Published 26 December 2026."><link rel="stylesheet" href="reader.css"></head>
+<body><header><nav><a href="../index.html">TRON-069</a><a href="news-en.html">News</a><a href="index.html">Public disclosures</a></nav></header>
+<main><h1>gSOAP — update now, details on 8 February 2027</h1><p>Published 26 December 2026.</p>
+<p>TRON-069 research found vulnerabilities in gSOAP, the SOAP toolkit used in many
+TR-069 clients. They affect the old 2.7 line and version 2.8. We reported them
+to Genivia in October 2026. Genivia calls the bugs critical and says that 2.8.148
+<a href="https://www.genivia.com/advisory.html">fixes all of them</a>.</p>
+<h3>What to do</h3>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>You use</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>gSOAP 2.8</td>
+<td>Update to 2.8.149, or at least to 2.8.148, and rebuild your product.</td>
+</tr>
+<tr>
+<td>Commercial 2.7.18E, 2.7.13E or 2.7.10E</td>
+<td>Download the build that Genivia updated on 10 December and compare its SHA-256.</td>
+</tr>
+<tr>
+<td>Open-source 2.7</td>
+<td>Move to 2.8. The <a href="https://sourceforge.net/projects/gsoap2/files/">SourceForge file list</a> has no 2.7 release.</td>
+</tr>
+<tr>
+<td>A device with gSOAP inside</td>
+<td>Ask the supplier which gSOAP build it contains and when a fix will ship.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Genivia kept the 2.7 version numbers, so the number does not show whether a copy
+is updated. The <a href="https://www.genivia.com/downloads.html">download page</a> listed
+these values on 26 December:</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Build</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2.7.18E</td>
+<td><code>5685326bfb161d0be39ec34eef25eab6a0f5dc57188dd9749c3fde7a6509fd4c</code></td>
+</tr>
+<tr>
+<td>2.7.13E</td>
+<td><code>9eab684e497e844d9d2b7720d045539768952faaa15d3fe63c42b909906bcf9a</code></td>
+</tr>
+<tr>
+<td>2.7.10E</td>
+<td><code>2c93157200b9a561fe824c6f0c4920d05dd32f354cc5f0d472112e65813f7f33</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>Genivia recommends against using 2.7 in high-risk environments, even after the
+update.</p>
+<h3>Scope and timing</h3>
+<p>The fix status above is Genivia's statement. We have not tested 2.8.148, 2.8.149
+or the updated 2.7 builds ourselves. A gSOAP banner does not show that a device
+is vulnerable.</p>
+<p>We plan to publish the technical details and CVE identifiers on <strong>8 February
+2027</strong>. Until then we are withholding them so that vendors can update.</p>
+<p>Many thanks to <strong>Robert van Engelen</strong> of Genivia for the quick fixes and for
+working with us.</p>
+<footer><a href="https://github.com/scadastrangelove/TRON-069/blob/main/PUBLIC-DISCLOSURES.md#gsoap-20261226">Source on GitHub</a></footer></main></body></html>
