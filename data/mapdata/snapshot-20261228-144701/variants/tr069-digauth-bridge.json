@@ -1,0 +1,951 @@
+{
+ "dork": "\"TR069 client TCP connection request Server\" \"DigAuth\"",
+ "total": 24898,
+ "taken": "2026-12-25T22:08:06+00:00",
+ "run_id": "f6f25d4d-5c71-4798-b2af-551fb2357f39",
+ "collection_status": "ok",
+ "requested_facets": "country:250,org:100,asn:100,port:100",
+ "facet_meta": {
+  "country": {
+   "values_returned": 18,
+   "covered": 24898,
+   "remainder": 0
+  },
+  "org": {
+   "values_returned": 100,
+   "covered": 24556,
+   "remainder": 342
+  },
+  "asn": {
+   "values_returned": 100,
+   "covered": 24734,
+   "remainder": 164
+  },
+  "port": {
+   "values_returned": 7,
+   "covered": 24898,
+   "remainder": 0
+  }
+ },
+ "countries": [
+  {
+   "count": 20748,
+   "value": "BR"
+  },
+  {
+   "count": 2053,
+   "value": "PH"
+  },
+  {
+   "count": 879,
+   "value": "TH"
+  },
+  {
+   "count": 852,
+   "value": "ID"
+  },
+  {
+   "count": 140,
+   "value": "CO"
+  },
+  {
+   "count": 107,
+   "value": "US"
+  },
+  {
+   "count": 79,
+   "value": "JO"
+  },
+  {
+   "count": 8,
+   "value": "AU"
+  },
+  {
+   "count": 7,
+   "value": "AR"
+  },
+  {
+   "count": 7,
+   "value": "GB"
+  },
+  {
+   "count": 5,
+   "value": "EC"
+  },
+  {
+   "count": 5,
+   "value": "IR"
+  },
+  {
+   "count": 3,
+   "value": "LA"
+  },
+  {
+   "count": 1,
+   "value": "DO"
+  },
+  {
+   "count": 1,
+   "value": "DZ"
+  },
+  {
+   "count": 1,
+   "value": "MX"
+  },
+  {
+   "count": 1,
+   "value": "MY"
+  },
+  {
+   "count": 1,
+   "value": "VE"
+  }
+ ],
+ "asn": [
+  {
+   "count": 7282,
+   "value": "as28210"
+  },
+  {
+   "count": 6704,
+   "value": "as262673"
+  },
+  {
+   "count": 1505,
+   "value": "as132199"
+  },
+  {
+   "count": 1195,
+   "value": "as52974"
+  },
+  {
+   "count": 974,
+   "value": "as53088"
+  },
+  {
+   "count": 700,
+   "value": "as131090"
+  },
+  {
+   "count": 588,
+   "value": "as63859"
+  },
+  {
+   "count": 528,
+   "value": "as9299"
+  },
+  {
+   "count": 502,
+   "value": "as262659"
+  },
+  {
+   "count": 387,
+   "value": "as28220"
+  },
+  {
+   "count": 266,
+   "value": "as28258"
+  },
+  {
+   "count": 241,
+   "value": "as7713"
+  },
+  {
+   "count": 237,
+   "value": "as262480"
+  },
+  {
+   "count": 217,
+   "value": "as262481"
+  },
+  {
+   "count": 198,
+   "value": "as268669"
+  },
+  {
+   "count": 169,
+   "value": "as28202"
+  },
+  {
+   "count": 168,
+   "value": "as22689"
+  },
+  {
+   "count": 166,
+   "value": "as53184"
+  },
+  {
+   "count": 153,
+   "value": "as61917"
+  },
+  {
+   "count": 147,
+   "value": "as262773"
+  },
+  {
+   "count": 147,
+   "value": "as53097"
+  },
+  {
+   "count": 131,
+   "value": "as23693"
+  },
+  {
+   "count": 130,
+   "value": "as268104"
+  },
+  {
+   "count": 128,
+   "value": "as138524"
+  },
+  {
+   "count": 121,
+   "value": "as10299"
+  },
+  {
+   "count": 110,
+   "value": "as53080"
+  },
+  {
+   "count": 108,
+   "value": "as28287"
+  },
+  {
+   "count": 98,
+   "value": "as267293"
+  },
+  {
+   "count": 78,
+   "value": "as263252"
+  },
+  {
+   "count": 72,
+   "value": "as48832"
+  },
+  {
+   "count": 62,
+   "value": "as263072"
+  },
+  {
+   "count": 52,
+   "value": "as267385"
+  },
+  {
+   "count": 51,
+   "value": "as262671"
+  },
+  {
+   "count": 49,
+   "value": "as266502"
+  },
+  {
+   "count": 46,
+   "value": "as262903"
+  },
+  {
+   "count": 46,
+   "value": "as263332"
+  },
+  {
+   "count": 45,
+   "value": "as61725"
+  },
+  {
+   "count": 42,
+   "value": "as264009"
+  },
+  {
+   "count": 41,
+   "value": "as262700"
+  },
+  {
+   "count": 41,
+   "value": "as266044"
+  },
+  {
+   "count": 41,
+   "value": "as267085"
+  },
+  {
+   "count": 38,
+   "value": "as28669"
+  },
+  {
+   "count": 35,
+   "value": "as268395"
+  },
+  {
+   "count": 34,
+   "value": "as61701"
+  },
+  {
+   "count": 33,
+   "value": "as52571"
+  },
+  {
+   "count": 31,
+   "value": "as263015"
+  },
+  {
+   "count": 29,
+   "value": "as262272"
+  },
+  {
+   "count": 29,
+   "value": "as28241"
+  },
+  {
+   "count": 27,
+   "value": "as263864"
+  },
+  {
+   "count": 27,
+   "value": "as45758"
+  },
+  {
+   "count": 22,
+   "value": "as23969"
+  },
+  {
+   "count": 22,
+   "value": "as263405"
+  },
+  {
+   "count": 20,
+   "value": "as262427"
+  },
+  {
+   "count": 20,
+   "value": "as4775"
+  },
+  {
+   "count": 20,
+   "value": "as53171"
+  },
+  {
+   "count": 19,
+   "value": "as22368"
+  },
+  {
+   "count": 18,
+   "value": "as262881"
+  },
+  {
+   "count": 18,
+   "value": "as265929"
+  },
+  {
+   "count": 18,
+   "value": "as28270"
+  },
+  {
+   "count": 17,
+   "value": "as262794"
+  },
+  {
+   "count": 17,
+   "value": "as263847"
+  },
+  {
+   "count": 15,
+   "value": "as266586"
+  },
+  {
+   "count": 14,
+   "value": "as263097"
+  },
+  {
+   "count": 14,
+   "value": "as264299"
+  },
+  {
+   "count": 13,
+   "value": "as269517"
+  },
+  {
+   "count": 12,
+   "value": "as266312"
+  },
+  {
+   "count": 12,
+   "value": "as28667"
+  },
+  {
+   "count": 10,
+   "value": "as262992"
+  },
+  {
+   "count": 10,
+   "value": "as263341"
+  },
+  {
+   "count": 10,
+   "value": "as268613"
+  },
+  {
+   "count": 10,
+   "value": "as61942"
+  },
+  {
+   "count": 9,
+   "value": "as262612"
+  },
+  {
+   "count": 9,
+   "value": "as263297"
+  },
+  {
+   "count": 9,
+   "value": "as265152"
+  },
+  {
+   "count": 9,
+   "value": "as266388"
+  },
+  {
+   "count": 8,
+   "value": "as264013"
+  },
+  {
+   "count": 8,
+   "value": "as266211"
+  },
+  {
+   "count": 7,
+   "value": "as264328"
+  },
+  {
+   "count": 6,
+   "value": "as154563"
+  },
+  {
+   "count": 6,
+   "value": "as264316"
+  },
+  {
+   "count": 6,
+   "value": "as52817"
+  },
+  {
+   "count": 6,
+   "value": "as53191"
+  },
+  {
+   "count": 5,
+   "value": "as262444"
+  },
+  {
+   "count": 5,
+   "value": "as266445"
+  },
+  {
+   "count": 5,
+   "value": "as270083"
+  },
+  {
+   "count": 5,
+   "value": "as58224"
+  },
+  {
+   "count": 4,
+   "value": "as263032"
+  },
+  {
+   "count": 4,
+   "value": "as264275"
+  },
+  {
+   "count": 4,
+   "value": "as265928"
+  },
+  {
+   "count": 4,
+   "value": "as268509"
+  },
+  {
+   "count": 4,
+   "value": "as268939"
+  },
+  {
+   "count": 4,
+   "value": "as268975"
+  },
+  {
+   "count": 4,
+   "value": "as28006"
+  },
+  {
+   "count": 4,
+   "value": "as28128"
+  },
+  {
+   "count": 4,
+   "value": "as28257"
+  },
+  {
+   "count": 3,
+   "value": "as139994"
+  },
+  {
+   "count": 3,
+   "value": "as14868"
+  },
+  {
+   "count": 3,
+   "value": "as262907"
+  },
+  {
+   "count": 3,
+   "value": "as263532"
+  },
+  {
+   "count": 3,
+   "value": "as265369"
+  }
+ ],
+ "ports": [
+  {
+   "count": 20843,
+   "value": 8081
+  },
+  {
+   "count": 3711,
+   "value": 7547
+  },
+  {
+   "count": 192,
+   "value": 7548
+  },
+  {
+   "count": 110,
+   "value": 30005
+  },
+  {
+   "count": 37,
+   "value": 3005
+  },
+  {
+   "count": 4,
+   "value": 8080
+  },
+  {
+   "count": 1,
+   "value": 9090
+  }
+ ],
+ "orgs": [
+  {
+   "count": 8515,
+   "value": "VERO S.A"
+  },
+  {
+   "count": 7284,
+   "value": "GIGA MAIS FIBRA TELECOMUNICACOES S.A."
+  },
+  {
+   "count": 1195,
+   "value": "Henet Telecomunicacoes Ltda"
+  },
+  {
+   "count": 974,
+   "value": "FORNET COMUNICACOES LTDA"
+  },
+  {
+   "count": 687,
+   "value": "10 Fl. 72. CAT TELECOM TOWER Bangrak Bangkok Thailand"
+  },
+  {
+   "count": 412,
+   "value": "ALARES INTERNET S/A"
+  },
+  {
+   "count": 365,
+   "value": "HOME_DSL"
+  },
+  {
+   "count": 322,
+   "value": "GLBB_IP_POOL"
+  },
+  {
+   "count": 255,
+   "value": "GBB-VISMIN-IP-POOL"
+  },
+  {
+   "count": 237,
+   "value": "CONNECT10 INTERNET EIRELI"
+  },
+  {
+   "count": 230,
+   "value": "GBB VISAYAS"
+  },
+  {
+   "count": 198,
+   "value": "MUNDOGIGA TELECOM LTDA"
+  },
+  {
+   "count": 185,
+   "value": "GBB-MAKATI-IP-POOL"
+  },
+  {
+   "count": 172,
+   "value": "PT TELKOM INDONESIA"
+  },
+  {
+   "count": 169,
+   "value": "MASTER S/A"
+  },
+  {
+   "count": 169,
+   "value": "PT. Eka Mas Republik"
+  },
+  {
+   "count": 168,
+   "value": "SERCOMTEL S/A TELECOMUNICACOES"
+  },
+  {
+   "count": 160,
+   "value": "NETWORK ASSIGNED IP ADDRESS"
+  },
+  {
+   "count": 155,
+   "value": "ADVANCED WIRELESS NETWORK COMPANY LIMITED"
+  },
+  {
+   "count": 153,
+   "value": "NETMAIS TELECOM"
+  },
+  {
+   "count": 147,
+   "value": "PROXXIMA TELECOMUNICACOES SA"
+  },
+  {
+   "count": 147,
+   "value": "Superip Telecomunicações LTDA"
+  },
+  {
+   "count": 131,
+   "value": "PT. Telekomunikasi Selular (Telkomsel) Indonesia"
+  },
+  {
+   "count": 130,
+   "value": "G7NET SERVICOS DE INTERNET EIRELI"
+  },
+  {
+   "count": 106,
+   "value": "PT Mora Telematika Indonesia TBK"
+  },
+  {
+   "count": 105,
+   "value": "EMPRESAS MUNICIPALES DE CALI E.I.C.E. E.S.P."
+  },
+  {
+   "count": 103,
+   "value": "GBB-VISAYAS-IP-POOL"
+  },
+  {
+   "count": 98,
+   "value": "Castrum Servicos Especializados ltda"
+  },
+  {
+   "count": 93,
+   "value": "GBB MAKATI"
+  },
+  {
+   "count": 78,
+   "value": "GIGASAT SERVIÇOS DE PROCESSAMENTOS DE DADOS LTDA"
+  },
+  {
+   "count": 71,
+   "value": "Asia Pacific Network Information Center, Pty. Ltd."
+  },
+  {
+   "count": 55,
+   "value": "PT TELKOM INDONESIA Menara Multimedia Lt.7 Jl. Kebon sirih No.12 JAKARTA"
+  },
+  {
+   "count": 49,
+   "value": "TimerNet Telecom"
+  },
+  {
+   "count": 46,
+   "value": "Tubaron Telecom"
+  },
+  {
+   "count": 44,
+   "value": "GBB-SJN-IP-POOL"
+  },
+  {
+   "count": 44,
+   "value": "M.C REBUSSI E CIA LTDA"
+  },
+  {
+   "count": 42,
+   "value": "NETWORK_VISMIN_DSL_IP_POOL"
+  },
+  {
+   "count": 37,
+   "value": "Karisma Citra Bahari"
+  },
+  {
+   "count": 37,
+   "value": "PLDT_SPCHME60i01_DHCP"
+  },
+  {
+   "count": 36,
+   "value": "Broadband Service"
+  },
+  {
+   "count": 36,
+   "value": "PT Rohim Khoirul Cipta Sentosa"
+  },
+  {
+   "count": 35,
+   "value": "DSL POOL"
+  },
+  {
+   "count": 35,
+   "value": "G7 MS EIRELI - ME"
+  },
+  {
+   "count": 34,
+   "value": "NARCELIO L DE SOUZA - ME"
+  },
+  {
+   "count": 34,
+   "value": "PLDT_MGOC10Ki01_DHCP"
+  },
+  {
+   "count": 33,
+   "value": "G2G COM PROD ELETRO E SERV LTDA"
+  },
+  {
+   "count": 33,
+   "value": "INFIX TELECOM LTDA"
+  },
+  {
+   "count": 31,
+   "value": "G7 Telecom Ltda"
+  },
+  {
+   "count": 27,
+   "value": "MEGA NET RIO"
+  },
+  {
+   "count": 26,
+   "value": "DATA CENTER LINNKE TELECOMUNICACOES LTDA - EPP"
+  },
+  {
+   "count": 25,
+   "value": "SUPER CK PROVEDORES DE ACESSO LTDA"
+  },
+  {
+   "count": 24,
+   "value": "CV. Demen"
+  },
+  {
+   "count": 22,
+   "value": "GBB SAN JUAN"
+  },
+  {
+   "count": 22,
+   "value": "Nicnet S.A."
+  },
+  {
+   "count": 22,
+   "value": "PT. DEARMA PINDO"
+  },
+  {
+   "count": 21,
+   "value": "CV. Fajar Anugerah"
+  },
+  {
+   "count": 20,
+   "value": "Invista Net Provedor de Acesso Ltda"
+  },
+  {
+   "count": 20,
+   "value": "Netfi serviços de comunicações ltda epp"
+  },
+  {
+   "count": 20,
+   "value": "PT Sari Indah Teguh"
+  },
+  {
+   "count": 19,
+   "value": "NTT America, Inc."
+  },
+  {
+   "count": 19,
+   "value": "Philippine Long Distance Telephone Co."
+  },
+  {
+   "count": 18,
+   "value": "ARIKI SOLUCOES EM TECNOLOGIA"
+  },
+  {
+   "count": 18,
+   "value": "Invista Net Telecom Ltda"
+  },
+  {
+   "count": 17,
+   "value": "BS CONECT TELECOMUNICAÇOES LTDA"
+  },
+  {
+   "count": 17,
+   "value": "NETWORK ASSIGNED DSL (SSG-REDBACK CEBU) Ip pool"
+  },
+  {
+   "count": 16,
+   "value": "EMCALI - RANGOS FIJOS PPPoE /32"
+  },
+  {
+   "count": 15,
+   "value": "NetBig Telecomunicaçoes Ltda"
+  },
+  {
+   "count": 15,
+   "value": "Zain Data-Jordan"
+  },
+  {
+   "count": 14,
+   "value": "PT Rebdila Borusia"
+  },
+  {
+   "count": 14,
+   "value": "VN INFRAESTRUTURA DE REDES LTDA."
+  },
+  {
+   "count": 13,
+   "value": "National Telecom Public Company Limited 7 Fl. 72. CAT TELECOM TOWER Bangrak Bangkok Thailand"
+  },
+  {
+   "count": 13,
+   "value": "SPACENET PROVEDOR TELECOM LTDA"
+  },
+  {
+   "count": 12,
+   "value": "Adelmo Vieira Padilha"
+  },
+  {
+   "count": 12,
+   "value": "TOT Public Company Limited Bangkok"
+  },
+  {
+   "count": 11,
+   "value": "PT Tiara Gading Jaya"
+  },
+  {
+   "count": 10,
+   "value": "FABIO DOS SANTOS GUERINO INFORMATICA - ME"
+  },
+  {
+   "count": 10,
+   "value": "PT Telkom Divisi Regional II"
+  },
+  {
+   "count": 10,
+   "value": "TELEBUCARAMANGA S.A. E.S.P."
+  },
+  {
+   "count": 10,
+   "value": "TURBONET TELECOM LTDA"
+  },
+  {
+   "count": 9,
+   "value": "COLOMBIA TELECOMUNICACIONES S.A. ESP BIC"
+  },
+  {
+   "count": 9,
+   "value": "Piotr Piwowar"
+  },
+  {
+   "count": 9,
+   "value": "WIP TELECOM MULTIMIDIA EIRELI - ME"
+  },
+  {
+   "count": 9,
+   "value": "ZAZ NATAL"
+  },
+  {
+   "count": 8,
+   "value": "CONNECTA TELECOM INTERNET LTDA - EPP"
+  },
+  {
+   "count": 8,
+   "value": "Cv Aldo Tinodo"
+  },
+  {
+   "count": 8,
+   "value": "GBB-CEB-IP-POOL"
+  },
+  {
+   "count": 8,
+   "value": "GERACAO NET"
+  },
+  {
+   "count": 8,
+   "value": "PT Surya Bifa Mandiri"
+  },
+  {
+   "count": 7,
+   "value": "CV. SEPTUA MAJUPE"
+  },
+  {
+   "count": 7,
+   "value": "Eclipse Telecom"
+  },
+  {
+   "count": 7,
+   "value": "INFIX NET LTDA"
+  },
+  {
+   "count": 7,
+   "value": "PT. Bakrie Telecom Tbk"
+  },
+  {
+   "count": 6,
+   "value": "Cogent Communications, LLC"
+  },
+  {
+   "count": 6,
+   "value": "IZAZ PROCESSAMENTO DE DADOS LTDA"
+  },
+  {
+   "count": 6,
+   "value": "NEWCENTER TELECOM"
+  },
+  {
+   "count": 6,
+   "value": "Pool"
+  },
+  {
+   "count": 6,
+   "value": "Xpacs's IT Solutions"
+  },
+  {
+   "count": 5,
+   "value": "CORPORACION NACIONAL DE TELECOMUNICACIONES - CNT EP"
+  },
+  {
+   "count": 5,
+   "value": "CV. Adelanos Mandiri"
+  },
+  {
+   "count": 5,
+   "value": "NETWORK_LUZON_DSL_IP_POOL"
+  }
+ ],
+ "id": "tr069-digauth-bridge",
+ "parent": "tr069-client",
+ "group": "tr069-family",
+ "label": {
+  "ru": "Мост к DigAuth",
+  "en": "DigAuth bridge",
+  "es": "Vínculo con DigAuth",
+  "zh": "与 DigAuth 的关联"
+ },
+ "source": {
+  "file": "DEANON-TR069CLIENT.md"
+ },
+ "denominator": null
+}

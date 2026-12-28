@@ -1,0 +1,103 @@
+{
+ "dork": "\"realm@easycwmp\" org:\"Fidium\"",
+ "total": 323377,
+ "taken": "2026-12-25T22:08:52+00:00",
+ "run_id": "f6f25d4d-5c71-4798-b2af-551fb2357f39",
+ "collection_status": "ok",
+ "requested_facets": "country:250,org:100,asn:100,port:100",
+ "facet_meta": {
+  "country": {
+   "values_returned": 1,
+   "covered": 323377,
+   "remainder": 0
+  },
+  "org": {
+   "values_returned": 1,
+   "covered": 323377,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 10,
+   "covered": 323377,
+   "remainder": 0
+  },
+  "port": {
+   "values_returned": 1,
+   "covered": 323377,
+   "remainder": 0
+  }
+ },
+ "countries": [
+  {
+   "count": 323377,
+   "value": "US"
+  }
+ ],
+ "asn": [
+  {
+   "count": 249227,
+   "value": "as13977"
+  },
+  {
+   "count": 38920,
+   "value": "as6300"
+  },
+  {
+   "count": 16749,
+   "value": "as14051"
+  },
+  {
+   "count": 7015,
+   "value": "as5742"
+  },
+  {
+   "count": 6804,
+   "value": "as12042"
+  },
+  {
+   "count": 4045,
+   "value": "as13333"
+  },
+  {
+   "count": 368,
+   "value": "as13672"
+  },
+  {
+   "count": 185,
+   "value": "as22647"
+  },
+  {
+   "count": 63,
+   "value": "as14671"
+  },
+  {
+   "count": 1,
+   "value": "as25660"
+  }
+ ],
+ "ports": [
+  {
+   "count": 323377,
+   "value": 7547
+  }
+ ],
+ "orgs": [
+  {
+   "count": 323377,
+   "value": "Fidium"
+  }
+ ],
+ "id": "fact-easycwmp-vanilla-52fb7670ac",
+ "parent": "easycwmp-vanilla",
+ "group": "facts",
+ "label": {
+  "ru": "карман Fidium/Consolidated",
+  "en": "Fidium/Consolidated subset",
+  "es": "Subconjunto Fidium/Consolidated",
+  "zh": "Fidium/Consolidated 子集"
+ },
+ "source": {
+  "file": "NOTES.md"
+ },
+ "denominator": null
+}

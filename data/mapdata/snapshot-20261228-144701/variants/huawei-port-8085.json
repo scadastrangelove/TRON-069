@@ -1,0 +1,87 @@
+{
+ "dork": "\"HuaweiHomeGateway\" port:8085",
+ "total": 6,
+ "taken": "2026-12-25T22:10:30+00:00",
+ "run_id": "f6f25d4d-5c71-4798-b2af-551fb2357f39",
+ "collection_status": "ok",
+ "requested_facets": "country:250,org:100,asn:100,port:100",
+ "facet_meta": {
+  "country": {
+   "values_returned": 2,
+   "covered": 6,
+   "remainder": 0
+  },
+  "org": {
+   "values_returned": 4,
+   "covered": 6,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 2,
+   "covered": 6,
+   "remainder": 0
+  },
+  "port": {
+   "values_returned": 1,
+   "covered": 6,
+   "remainder": 0
+  }
+ },
+ "countries": [
+  {
+   "count": 4,
+   "value": "MX"
+  },
+  {
+   "count": 2,
+   "value": "US"
+  }
+ ],
+ "asn": [
+  {
+   "count": 4,
+   "value": "as8151"
+  },
+  {
+   "count": 2,
+   "value": "as16509"
+  }
+ ],
+ "ports": [
+  {
+   "count": 6,
+   "value": 8085
+  }
+ ],
+ "orgs": [
+  {
+   "count": 2,
+   "value": "Gestión de direccionamiento UniNet"
+  },
+  {
+   "count": 2,
+   "value": "Uninet S.A. de C.V."
+  },
+  {
+   "count": 1,
+   "value": "Amazon Technologies Inc."
+  },
+  {
+   "count": 1,
+   "value": "Amazon.com, Inc."
+  }
+ ],
+ "id": "huawei-port-8085",
+ "parent": "huaweihomegateway",
+ "group": "huawei-deployment",
+ "label": {
+  "en": "CR port 8085",
+  "ru": "CR-порт 8085",
+  "es": "Puerto CR 8085",
+  "zh": "CR 端口 8085"
+ },
+ "source": {
+  "file": "MANAGEMENT-INFRASTRUCTURE.md"
+ },
+ "denominator": null
+}

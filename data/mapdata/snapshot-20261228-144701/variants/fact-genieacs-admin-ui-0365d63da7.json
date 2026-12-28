@@ -1,0 +1,1563 @@
+{
+ "dork": "\"GenieACS-Version: 1.2\"",
+ "total": 3457,
+ "taken": "2026-12-25T22:09:18+00:00",
+ "run_id": "f6f25d4d-5c71-4798-b2af-551fb2357f39",
+ "collection_status": "ok",
+ "requested_facets": "country:250,org:100,asn:100,port:100",
+ "facet_meta": {
+  "country": {
+   "values_returned": 78,
+   "covered": 3451,
+   "remainder": 6
+  },
+  "org": {
+   "values_returned": 100,
+   "covered": 1781,
+   "remainder": 1676
+  },
+  "asn": {
+   "values_returned": 100,
+   "covered": 1851,
+   "remainder": 1606
+  },
+  "port": {
+   "values_returned": 100,
+   "covered": 3245,
+   "remainder": 212
+  }
+ },
+ "countries": [
+  {
+   "count": 1251,
+   "value": "ID"
+  },
+  {
+   "count": 613,
+   "value": "BR"
+  },
+  {
+   "count": 488,
+   "value": "US"
+  },
+  {
+   "count": 168,
+   "value": "AU"
+  },
+  {
+   "count": 121,
+   "value": "ES"
+  },
+  {
+   "count": 97,
+   "value": "IN"
+  },
+  {
+   "count": 86,
+   "value": "SG"
+  },
+  {
+   "count": 63,
+   "value": "NP"
+  },
+  {
+   "count": 53,
+   "value": "DE"
+  },
+  {
+   "count": 50,
+   "value": "ZA"
+  },
+  {
+   "count": 38,
+   "value": "CN"
+  },
+  {
+   "count": 38,
+   "value": "GB"
+  },
+  {
+   "count": 35,
+   "value": "CO"
+  },
+  {
+   "count": 33,
+   "value": "AR"
+  },
+  {
+   "count": 31,
+   "value": "KE"
+  },
+  {
+   "count": 23,
+   "value": "CA"
+  },
+  {
+   "count": 20,
+   "value": "BD"
+  },
+  {
+   "count": 20,
+   "value": "PH"
+  },
+  {
+   "count": 19,
+   "value": "EC"
+  },
+  {
+   "count": 15,
+   "value": "PK"
+  },
+  {
+   "count": 10,
+   "value": "HK"
+  },
+  {
+   "count": 9,
+   "value": "FR"
+  },
+  {
+   "count": 9,
+   "value": "TW"
+  },
+  {
+   "count": 8,
+   "value": "CL"
+  },
+  {
+   "count": 8,
+   "value": "MX"
+  },
+  {
+   "count": 8,
+   "value": "NL"
+  },
+  {
+   "count": 7,
+   "value": "BG"
+  },
+  {
+   "count": 7,
+   "value": "HU"
+  },
+  {
+   "count": 7,
+   "value": "PE"
+  },
+  {
+   "count": 7,
+   "value": "TR"
+  },
+  {
+   "count": 6,
+   "value": "AL"
+  },
+  {
+   "count": 6,
+   "value": "CZ"
+  },
+  {
+   "count": 6,
+   "value": "IT"
+  },
+  {
+   "count": 5,
+   "value": "MM"
+  },
+  {
+   "count": 5,
+   "value": "MY"
+  },
+  {
+   "count": 5,
+   "value": "VE"
+  },
+  {
+   "count": 4,
+   "value": "AM"
+  },
+  {
+   "count": 4,
+   "value": "MU"
+  },
+  {
+   "count": 4,
+   "value": "VN"
+  },
+  {
+   "count": 3,
+   "value": "CH"
+  },
+  {
+   "count": 3,
+   "value": "DK"
+  },
+  {
+   "count": 3,
+   "value": "DO"
+  },
+  {
+   "count": 3,
+   "value": "PT"
+  },
+  {
+   "count": 3,
+   "value": "SV"
+  },
+  {
+   "count": 3,
+   "value": "TH"
+  },
+  {
+   "count": 3,
+   "value": "UA"
+  },
+  {
+   "count": 2,
+   "value": "AF"
+  },
+  {
+   "count": 2,
+   "value": "HN"
+  },
+  {
+   "count": 2,
+   "value": "IL"
+  },
+  {
+   "count": 2,
+   "value": "IR"
+  },
+  {
+   "count": 2,
+   "value": "PL"
+  },
+  {
+   "count": 2,
+   "value": "PR"
+  },
+  {
+   "count": 2,
+   "value": "PS"
+  },
+  {
+   "count": 2,
+   "value": "SA"
+  },
+  {
+   "count": 2,
+   "value": "SE"
+  },
+  {
+   "count": 2,
+   "value": "TT"
+  },
+  {
+   "count": 2,
+   "value": "UY"
+  },
+  {
+   "count": 1,
+   "value": "AT"
+  },
+  {
+   "count": 1,
+   "value": "BO"
+  },
+  {
+   "count": 1,
+   "value": "CY"
+  },
+  {
+   "count": 1,
+   "value": "FI"
+  },
+  {
+   "count": 1,
+   "value": "GF"
+  },
+  {
+   "count": 1,
+   "value": "HR"
+  },
+  {
+   "count": 1,
+   "value": "JP"
+  },
+  {
+   "count": 1,
+   "value": "LA"
+  },
+  {
+   "count": 1,
+   "value": "LV"
+  },
+  {
+   "count": 1,
+   "value": "MV"
+  },
+  {
+   "count": 1,
+   "value": "NG"
+  },
+  {
+   "count": 1,
+   "value": "PA"
+  },
+  {
+   "count": 1,
+   "value": "PY"
+  },
+  {
+   "count": 1,
+   "value": "RO"
+  },
+  {
+   "count": 1,
+   "value": "RS"
+  },
+  {
+   "count": 1,
+   "value": "RU"
+  },
+  {
+   "count": 1,
+   "value": "SL"
+  },
+  {
+   "count": 1,
+   "value": "TN"
+  },
+  {
+   "count": 1,
+   "value": "UZ"
+  },
+  {
+   "count": 1,
+   "value": "XK"
+  },
+  {
+   "count": 1,
+   "value": "ZM"
+  }
+ ],
+ "asn": [
+  {
+   "count": 176,
+   "value": "as14061"
+  },
+  {
+   "count": 146,
+   "value": "as63949"
+  },
+  {
+   "count": 105,
+   "value": "as264398"
+  },
+  {
+   "count": 95,
+   "value": "as29119"
+  },
+  {
+   "count": 94,
+   "value": "as271493"
+  },
+  {
+   "count": 60,
+   "value": "as133800"
+  },
+  {
+   "count": 48,
+   "value": "as45305"
+  },
+  {
+   "count": 46,
+   "value": "as51167"
+  },
+  {
+   "count": 43,
+   "value": "as211407"
+  },
+  {
+   "count": 40,
+   "value": "as153937"
+  },
+  {
+   "count": 38,
+   "value": "as58821"
+  },
+  {
+   "count": 31,
+   "value": "as262312"
+  },
+  {
+   "count": 28,
+   "value": "as132203"
+  },
+  {
+   "count": 28,
+   "value": "as141968"
+  },
+  {
+   "count": 27,
+   "value": "as31898"
+  },
+  {
+   "count": 27,
+   "value": "as7713"
+  },
+  {
+   "count": 26,
+   "value": "as133360"
+  },
+  {
+   "count": 26,
+   "value": "as328656"
+  },
+  {
+   "count": 23,
+   "value": "as140457"
+  },
+  {
+   "count": 21,
+   "value": "as150279"
+  },
+  {
+   "count": 20,
+   "value": "as135477"
+  },
+  {
+   "count": 20,
+   "value": "as263025"
+  },
+  {
+   "count": 19,
+   "value": "as138089"
+  },
+  {
+   "count": 19,
+   "value": "as154668"
+  },
+  {
+   "count": 19,
+   "value": "as52468"
+  },
+  {
+   "count": 19,
+   "value": "as63859"
+  },
+  {
+   "count": 18,
+   "value": "as149360"
+  },
+  {
+   "count": 18,
+   "value": "as152736"
+  },
+  {
+   "count": 18,
+   "value": "as16276"
+  },
+  {
+   "count": 17,
+   "value": "as137331"
+  },
+  {
+   "count": 17,
+   "value": "as20473"
+  },
+  {
+   "count": 16,
+   "value": "as134467"
+  },
+  {
+   "count": 15,
+   "value": "as136052"
+  },
+  {
+   "count": 15,
+   "value": "as38511"
+  },
+  {
+   "count": 15,
+   "value": "as58487"
+  },
+  {
+   "count": 14,
+   "value": "as138087"
+  },
+  {
+   "count": 13,
+   "value": "as131706"
+  },
+  {
+   "count": 13,
+   "value": "as142386"
+  },
+  {
+   "count": 13,
+   "value": "as19114"
+  },
+  {
+   "count": 12,
+   "value": "as138123"
+  },
+  {
+   "count": 12,
+   "value": "as141995"
+  },
+  {
+   "count": 11,
+   "value": "as138886"
+  },
+  {
+   "count": 11,
+   "value": "as149912"
+  },
+  {
+   "count": 11,
+   "value": "as38513"
+  },
+  {
+   "count": 11,
+   "value": "as8560"
+  },
+  {
+   "count": 10,
+   "value": "as141916"
+  },
+  {
+   "count": 10,
+   "value": "as150961"
+  },
+  {
+   "count": 10,
+   "value": "as151006"
+  },
+  {
+   "count": 10,
+   "value": "as396982"
+  },
+  {
+   "count": 10,
+   "value": "as55701"
+  },
+  {
+   "count": 9,
+   "value": "as138115"
+  },
+  {
+   "count": 9,
+   "value": "as139549"
+  },
+  {
+   "count": 9,
+   "value": "as142370"
+  },
+  {
+   "count": 9,
+   "value": "as149359"
+  },
+  {
+   "count": 9,
+   "value": "as24940"
+  },
+  {
+   "count": 8,
+   "value": "as138064"
+  },
+  {
+   "count": 8,
+   "value": "as141077"
+  },
+  {
+   "count": 8,
+   "value": "as141955"
+  },
+  {
+   "count": 8,
+   "value": "as149878"
+  },
+  {
+   "count": 8,
+   "value": "as149925"
+  },
+  {
+   "count": 8,
+   "value": "as152436"
+  },
+  {
+   "count": 8,
+   "value": "as268599"
+  },
+  {
+   "count": 7,
+   "value": "as152377"
+  },
+  {
+   "count": 7,
+   "value": "as328987"
+  },
+  {
+   "count": 6,
+   "value": "as131111"
+  },
+  {
+   "count": 6,
+   "value": "as13489"
+  },
+  {
+   "count": 6,
+   "value": "as139742"
+  },
+  {
+   "count": 6,
+   "value": "as152769"
+  },
+  {
+   "count": 6,
+   "value": "as152773"
+  },
+  {
+   "count": 6,
+   "value": "as153098"
+  },
+  {
+   "count": 6,
+   "value": "as153135"
+  },
+  {
+   "count": 6,
+   "value": "as40021"
+  },
+  {
+   "count": 6,
+   "value": "as4134"
+  },
+  {
+   "count": 6,
+   "value": "as55688"
+  },
+  {
+   "count": 5,
+   "value": "as140413"
+  },
+  {
+   "count": 5,
+   "value": "as140443"
+  },
+  {
+   "count": 5,
+   "value": "as141071"
+  },
+  {
+   "count": 5,
+   "value": "as141674"
+  },
+  {
+   "count": 5,
+   "value": "as142401"
+  },
+  {
+   "count": 5,
+   "value": "as150550"
+  },
+  {
+   "count": 5,
+   "value": "as17451"
+  },
+  {
+   "count": 5,
+   "value": "as23693"
+  },
+  {
+   "count": 4,
+   "value": "as134526"
+  },
+  {
+   "count": 4,
+   "value": "as138112"
+  },
+  {
+   "count": 4,
+   "value": "as138881"
+  },
+  {
+   "count": 4,
+   "value": "as139640"
+  },
+  {
+   "count": 4,
+   "value": "as141983"
+  },
+  {
+   "count": 4,
+   "value": "as142220"
+  },
+  {
+   "count": 4,
+   "value": "as149736"
+  },
+  {
+   "count": 4,
+   "value": "as150924"
+  },
+  {
+   "count": 4,
+   "value": "as152393"
+  },
+  {
+   "count": 4,
+   "value": "as153697"
+  },
+  {
+   "count": 4,
+   "value": "as153986"
+  },
+  {
+   "count": 4,
+   "value": "as154628"
+  },
+  {
+   "count": 4,
+   "value": "as154669"
+  },
+  {
+   "count": 4,
+   "value": "as197540"
+  },
+  {
+   "count": 4,
+   "value": "as264732"
+  },
+  {
+   "count": 4,
+   "value": "as271137"
+  },
+  {
+   "count": 4,
+   "value": "as3462"
+  },
+  {
+   "count": 4,
+   "value": "as36352"
+  }
+ ],
+ "ports": [
+  {
+   "count": 1984,
+   "value": 3000
+  },
+  {
+   "count": 261,
+   "value": 443
+  },
+  {
+   "count": 148,
+   "value": 13000
+  },
+  {
+   "count": 101,
+   "value": 9023
+  },
+  {
+   "count": 95,
+   "value": 8193
+  },
+  {
+   "count": 88,
+   "value": 3001
+  },
+  {
+   "count": 53,
+   "value": 80
+  },
+  {
+   "count": 46,
+   "value": 3030
+  },
+  {
+   "count": 28,
+   "value": 3002
+  },
+  {
+   "count": 26,
+   "value": 4444
+  },
+  {
+   "count": 21,
+   "value": 9003
+  },
+  {
+   "count": 19,
+   "value": 8443
+  },
+  {
+   "count": 18,
+   "value": 5000
+  },
+  {
+   "count": 17,
+   "value": 3333
+  },
+  {
+   "count": 17,
+   "value": 9999
+  },
+  {
+   "count": 13,
+   "value": 3003
+  },
+  {
+   "count": 11,
+   "value": 9000
+  },
+  {
+   "count": 10,
+   "value": 3009
+  },
+  {
+   "count": 10,
+   "value": 3010
+  },
+  {
+   "count": 10,
+   "value": 7000
+  },
+  {
+   "count": 10,
+   "value": 8080
+  },
+  {
+   "count": 8,
+   "value": 82
+  },
+  {
+   "count": 8,
+   "value": 4401
+  },
+  {
+   "count": 8,
+   "value": 8888
+  },
+  {
+   "count": 7,
+   "value": 7547
+  },
+  {
+   "count": 7,
+   "value": 8090
+  },
+  {
+   "count": 7,
+   "value": 9192
+  },
+  {
+   "count": 6,
+   "value": 1234
+  },
+  {
+   "count": 6,
+   "value": 3004
+  },
+  {
+   "count": 6,
+   "value": 3005
+  },
+  {
+   "count": 6,
+   "value": 8000
+  },
+  {
+   "count": 6,
+   "value": 8081
+  },
+  {
+   "count": 5,
+   "value": 3100
+  },
+  {
+   "count": 5,
+   "value": 4001
+  },
+  {
+   "count": 5,
+   "value": 5001
+  },
+  {
+   "count": 5,
+   "value": 8082
+  },
+  {
+   "count": 4,
+   "value": 2000
+  },
+  {
+   "count": 4,
+   "value": 2006
+  },
+  {
+   "count": 4,
+   "value": 2222
+  },
+  {
+   "count": 4,
+   "value": 3012
+  },
+  {
+   "count": 4,
+   "value": 4040
+  },
+  {
+   "count": 4,
+   "value": 7777
+  },
+  {
+   "count": 4,
+   "value": 8001
+  },
+  {
+   "count": 4,
+   "value": 8085
+  },
+  {
+   "count": 4,
+   "value": 9595
+  },
+  {
+   "count": 4,
+   "value": 30001
+  },
+  {
+   "count": 3,
+   "value": 70
+  },
+  {
+   "count": 3,
+   "value": 1002
+  },
+  {
+   "count": 3,
+   "value": 2002
+  },
+  {
+   "count": 3,
+   "value": 2020
+  },
+  {
+   "count": 3,
+   "value": 3131
+  },
+  {
+   "count": 3,
+   "value": 3200
+  },
+  {
+   "count": 3,
+   "value": 3443
+  },
+  {
+   "count": 3,
+   "value": 4455
+  },
+  {
+   "count": 3,
+   "value": 5002
+  },
+  {
+   "count": 3,
+   "value": 8005
+  },
+  {
+   "count": 3,
+   "value": 8010
+  },
+  {
+   "count": 3,
+   "value": 8083
+  },
+  {
+   "count": 3,
+   "value": 8088
+  },
+  {
+   "count": 3,
+   "value": 8300
+  },
+  {
+   "count": 3,
+   "value": 8889
+  },
+  {
+   "count": 3,
+   "value": 9090
+  },
+  {
+   "count": 2,
+   "value": 85
+  },
+  {
+   "count": 2,
+   "value": 88
+  },
+  {
+   "count": 2,
+   "value": 100
+  },
+  {
+   "count": 2,
+   "value": 222
+  },
+  {
+   "count": 2,
+   "value": 777
+  },
+  {
+   "count": 2,
+   "value": 888
+  },
+  {
+   "count": 2,
+   "value": 3006
+  },
+  {
+   "count": 2,
+   "value": 3007
+  },
+  {
+   "count": 2,
+   "value": 3008
+  },
+  {
+   "count": 2,
+   "value": 3015
+  },
+  {
+   "count": 2,
+   "value": 3020
+  },
+  {
+   "count": 2,
+   "value": 3022
+  },
+  {
+   "count": 2,
+   "value": 3099
+  },
+  {
+   "count": 2,
+   "value": 3121
+  },
+  {
+   "count": 2,
+   "value": 4002
+  },
+  {
+   "count": 2,
+   "value": 5500
+  },
+  {
+   "count": 2,
+   "value": 5555
+  },
+  {
+   "count": 2,
+   "value": 5590
+  },
+  {
+   "count": 2,
+   "value": 5596
+  },
+  {
+   "count": 2,
+   "value": 5858
+  },
+  {
+   "count": 2,
+   "value": 7007
+  },
+  {
+   "count": 2,
+   "value": 7500
+  },
+  {
+   "count": 2,
+   "value": 7537
+  },
+  {
+   "count": 2,
+   "value": 7779
+  },
+  {
+   "count": 2,
+   "value": 8004
+  },
+  {
+   "count": 2,
+   "value": 8008
+  },
+  {
+   "count": 2,
+   "value": 8035
+  },
+  {
+   "count": 2,
+   "value": 8089
+  },
+  {
+   "count": 2,
+   "value": 8333
+  },
+  {
+   "count": 2,
+   "value": 8385
+  },
+  {
+   "count": 2,
+   "value": 8558
+  },
+  {
+   "count": 2,
+   "value": 8561
+  },
+  {
+   "count": 2,
+   "value": 8886
+  },
+  {
+   "count": 2,
+   "value": 8990
+  },
+  {
+   "count": 2,
+   "value": 9007
+  },
+  {
+   "count": 2,
+   "value": 9030
+  },
+  {
+   "count": 2,
+   "value": 9080
+  },
+  {
+   "count": 2,
+   "value": 9306
+  }
+ ],
+ "orgs": [
+  {
+   "count": 176,
+   "value": "DigitalOcean, LLC"
+  },
+  {
+   "count": 173,
+   "value": "Cogent Communications, LLC"
+  },
+  {
+   "count": 145,
+   "value": "Linode"
+  },
+  {
+   "count": 105,
+   "value": "EMERSON MEDEIROS DE MELO ME"
+  },
+  {
+   "count": 95,
+   "value": "AIRE NETWORKS DEL MEDITERRANEO SL UNIPERSONAL"
+  },
+  {
+   "count": 69,
+   "value": "Asia Pacific Network Information Center, Pty. Ltd."
+  },
+  {
+   "count": 62,
+   "value": "Early registration addresses"
+  },
+  {
+   "count": 57,
+   "value": "Indonesia Network Information Center"
+  },
+  {
+   "count": 56,
+   "value": "Contabo GmbH"
+  },
+  {
+   "count": 46,
+   "value": "PT Biznet Gio Nusantara"
+  },
+  {
+   "count": 38,
+   "value": "PT Perwira Media Solusi"
+  },
+  {
+   "count": 29,
+   "value": "Emalangeni Technologies (Pty) Ltd"
+  },
+  {
+   "count": 29,
+   "value": "VEX TELECOM SERVIÇOS DE TELECOMUNICAÇÃO LTDA"
+  },
+  {
+   "count": 26,
+   "value": "PT Awinet Global Mandiri"
+  },
+  {
+   "count": 21,
+   "value": "ISPTEC Sistemas de Comunicação Eireli"
+  },
+  {
+   "count": 20,
+   "value": "PT Lintas Data Prima"
+  },
+  {
+   "count": 19,
+   "value": "PT Globaltech Jaya Nusantara"
+  },
+  {
+   "count": 18,
+   "value": "Tencent Building, Kejizhongyi Avenue"
+  },
+  {
+   "count": 17,
+   "value": "PT TELKOM INDONESIA"
+  },
+  {
+   "count": 17,
+   "value": "PT. Java Digital Nusantara"
+  },
+  {
+   "count": 16,
+   "value": "LDP-NET"
+  },
+  {
+   "count": 16,
+   "value": "Sinko IT Engineering Pvt. LTD"
+  },
+  {
+   "count": 15,
+   "value": "Oracle Corporation"
+  },
+  {
+   "count": 15,
+   "value": "PT Ikhlas Cipta Teknologi"
+  },
+  {
+   "count": 15,
+   "value": "UFINET COLOMBIA, S. A."
+  },
+  {
+   "count": 14,
+   "value": "Google LLC"
+  },
+  {
+   "count": 14,
+   "value": "Syangja Media"
+  },
+  {
+   "count": 13,
+   "value": "Otecel S.A."
+  },
+  {
+   "count": 13,
+   "value": "PT JAVA MEDIANET TEKHNOLOGI"
+  },
+  {
+   "count": 13,
+   "value": "PT Lintas Network Solusi"
+  },
+  {
+   "count": 11,
+   "value": "Indonesia Online Access"
+  },
+  {
+   "count": 11,
+   "value": "Internet Utilities NA LLC"
+  },
+  {
+   "count": 11,
+   "value": "PT Cloud Teknologi Nusantara"
+  },
+  {
+   "count": 11,
+   "value": "PT Data Buana Nusantara"
+  },
+  {
+   "count": 10,
+   "value": "PT Bantani Media Utama"
+  },
+  {
+   "count": 10,
+   "value": "PT.GRAHA SUMBER TEKNOLOGI"
+  },
+  {
+   "count": 9,
+   "value": "Chunghwa Telecom Data Communication Business Group"
+  },
+  {
+   "count": 9,
+   "value": "IONOS SE"
+  },
+  {
+   "count": 9,
+   "value": "Network infrastructure assignment"
+  },
+  {
+   "count": 9,
+   "value": "PT Jaringan Kabel Nusantara"
+  },
+  {
+   "count": 9,
+   "value": "PT Lintas Jaringan Nasional"
+  },
+  {
+   "count": 9,
+   "value": "PT Usaha Adi Sanggoro"
+  },
+  {
+   "count": 8,
+   "value": "Crisp Enterprises"
+  },
+  {
+   "count": 8,
+   "value": "PT Ard Management Group"
+  },
+  {
+   "count": 8,
+   "value": "PT Digital Registra Indonesia"
+  },
+  {
+   "count": 7,
+   "value": "China Mobile Communications Group Co., Ltd"
+  },
+  {
+   "count": 7,
+   "value": "Oracle Public Cloud"
+  },
+  {
+   "count": 7,
+   "value": "PT Erajaya Telco Indonesia"
+  },
+  {
+   "count": 7,
+   "value": "PT Persada Data Multimedia"
+  },
+  {
+   "count": 7,
+   "value": "PT. INDUSTRI KREATIF DIGITAL"
+  },
+  {
+   "count": 7,
+   "value": "Vultr Holdings, LLC"
+  },
+  {
+   "count": 6,
+   "value": "Fiberbyte"
+  },
+  {
+   "count": 6,
+   "value": "Fibranort Comunicação MultimídiaLtda"
+  },
+  {
+   "count": 6,
+   "value": "Hetzner Online GmbH"
+  },
+  {
+   "count": 6,
+   "value": "Net Service BG Ltd"
+  },
+  {
+   "count": 6,
+   "value": "OVH Hosting, Inc."
+  },
+  {
+   "count": 6,
+   "value": "PT Chiabinet Jaringan Multimedia"
+  },
+  {
+   "count": 6,
+   "value": "PT Gopal Network Solusindo"
+  },
+  {
+   "count": 6,
+   "value": "PT JARINGAN LINTAS ARTHA"
+  },
+  {
+   "count": 6,
+   "value": "PT Lintas Jaringan Nusantara"
+  },
+  {
+   "count": 6,
+   "value": "PT Netindo Persada Nusantara"
+  },
+  {
+   "count": 6,
+   "value": "PT Timor Lintas Nusantara"
+  },
+  {
+   "count": 6,
+   "value": "PT Web Hosting Indonesia"
+  },
+  {
+   "count": 6,
+   "value": "PT. ADEAKSA INDO JAYATAMA"
+  },
+  {
+   "count": 5,
+   "value": "ACEVILLE PTE.LTD."
+  },
+  {
+   "count": 5,
+   "value": "AZNET-ID - PT JARINGAN LINTAS ARTHA"
+  },
+  {
+   "count": 5,
+   "value": "Corporate / Direct Member IDNIC"
+  },
+  {
+   "count": 5,
+   "value": "FIBERLINK TELECOM LTDA"
+  },
+  {
+   "count": 5,
+   "value": "HostPapa"
+  },
+  {
+   "count": 5,
+   "value": "If your whois search has returned this message, then you have"
+  },
+  {
+   "count": 5,
+   "value": "NetGo Telecomunicações do Brasil"
+  },
+  {
+   "count": 5,
+   "value": "OVH SAS"
+  },
+  {
+   "count": 5,
+   "value": "PT Data Arta Sedaya"
+  },
+  {
+   "count": 5,
+   "value": "PT Inter Koneksi Media"
+  },
+  {
+   "count": 5,
+   "value": "PT. GEMILANG SARANA MANDIRI"
+  },
+  {
+   "count": 5,
+   "value": "PT. Lintas Data Prima"
+  },
+  {
+   "count": 5,
+   "value": "leased=false"
+  },
+  {
+   "count": 4,
+   "value": "Airtel Networks Kenya Limited - Airtel Networks Kenya Limited"
+  },
+  {
+   "count": 4,
+   "value": "CHINANET Sichuan province network"
+  },
+  {
+   "count": 4,
+   "value": "China Unicom Henan province network"
+  },
+  {
+   "count": 4,
+   "value": "Datalix"
+  },
+  {
+   "count": 4,
+   "value": "HOME_DSL"
+  },
+  {
+   "count": 4,
+   "value": "Infrastruktur Terabit Jawa Tengah"
+  },
+  {
+   "count": 4,
+   "value": "NETLATIN S.R.L."
+  },
+  {
+   "count": 4,
+   "value": "PT Azvi Multi Teknologi"
+  },
+  {
+   "count": 4,
+   "value": "PT Gaisar Teknologi Bersama"
+  },
+  {
+   "count": 4,
+   "value": "PT Gerbang Nasional Akses Prima"
+  },
+  {
+   "count": 4,
+   "value": "PT Hepra Teknologi Indonesia"
+  },
+  {
+   "count": 4,
+   "value": "PT JARINGANKU SARANA NUSANTARA"
+  },
+  {
+   "count": 4,
+   "value": "PT Nesta Indo Media"
+  },
+  {
+   "count": 4,
+   "value": "PT Ryndo Jaringan Nusantara"
+  },
+  {
+   "count": 4,
+   "value": "PT SELARAS CITRA TERABIT"
+  },
+  {
+   "count": 4,
+   "value": "PT Sakti Wijaya Network"
+  },
+  {
+   "count": 4,
+   "value": "PT Telekomunikasi Network Nusantara"
+  },
+  {
+   "count": 4,
+   "value": "PT Trimitra Aditama Koneksindo"
+  },
+  {
+   "count": 4,
+   "value": "PT. Eka Mas Republik"
+  },
+  {
+   "count": 4,
+   "value": "PT. Jinom Network Indonesia"
+  },
+  {
+   "count": 4,
+   "value": "Rumahweb"
+  },
+  {
+   "count": 4,
+   "value": "Tencent cloud computing (Beijing) Co., Ltd."
+  },
+  {
+   "count": 4,
+   "value": "WIFIAN ID"
+  }
+ ],
+ "id": "fact-genieacs-admin-ui-0365d63da7",
+ "parent": "genieacs-admin-ui",
+ "group": "facts",
+ "label": {
+  "ru": "версии 1.2.x",
+  "en": "Versions 1.2.x",
+  "es": "Versiones 1.2.x",
+  "zh": "版本 1.2.x"
+ },
+ "source": {
+  "file": "NOTES.md"
+ },
+ "denominator": null
+}

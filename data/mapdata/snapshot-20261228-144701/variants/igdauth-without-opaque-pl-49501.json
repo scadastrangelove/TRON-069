@@ -1,0 +1,72 @@
+{
+ "dork": "\"IgdAuthentication\" -\"opaque\" country:PL port:49501",
+ "total": 282601,
+ "taken": "2026-12-26T00:57:39+00:00",
+ "run_id": "164334b0-6e5b-4370-958f-0faa096ee888",
+ "collection_status": "ok",
+ "requested_facets": "country:250,org:100,asn:100,port:100",
+ "facet_meta": {
+  "country": {
+   "values_returned": 1,
+   "covered": 282601,
+   "remainder": 0
+  },
+  "org": {
+   "values_returned": 2,
+   "covered": 282601,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 1,
+   "covered": 282601,
+   "remainder": 0
+  },
+  "port": {
+   "values_returned": 1,
+   "covered": 282601,
+   "remainder": 0
+  }
+ },
+ "countries": [
+  {
+   "count": 282601,
+   "value": "PL"
+  }
+ ],
+ "asn": [
+  {
+   "count": 282601,
+   "value": "as9141"
+  }
+ ],
+ "ports": [
+  {
+   "count": 282601,
+   "value": 49501
+  }
+ ],
+ "orgs": [
+  {
+   "count": 279788,
+   "value": "P4 Sp. z o.o."
+  },
+  {
+   "count": 2813,
+   "value": "PLAY"
+  }
+ ],
+ "id": "igdauth-without-opaque-pl-49501",
+ "parent": "igdauthentication",
+ "group": "response-forms",
+ "label": {
+  "ru": "IgdAuthentication · без opaque · PL:49501",
+  "en": "IgdAuthentication · without opaque · PL:49501",
+  "es": "IgdAuthentication · sin opaque · PL:49501",
+  "zh": "IgdAuthentication · 不含 opaque · PL:49501"
+ },
+ "source": {
+  "file": "DEANON-IGDAUTH.md",
+  "anchor": "responses-without-opaque"
+ },
+ "denominator": null
+}

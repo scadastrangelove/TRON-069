@@ -1,0 +1,188 @@
+{
+ "dork": "\"mini_httpd\" port:30005",
+ "total": 23,
+ "taken": "2026-12-25T22:10:22+00:00",
+ "run_id": "f6f25d4d-5c71-4798-b2af-551fb2357f39",
+ "collection_status": "ok",
+ "requested_facets": "country:250,org:100,asn:100,port:100",
+ "facet_meta": {
+  "country": {
+   "values_returned": 12,
+   "covered": 23,
+   "remainder": 0
+  },
+  "org": {
+   "values_returned": 14,
+   "covered": 23,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 7,
+   "covered": 23,
+   "remainder": 0
+  },
+  "port": {
+   "values_returned": 1,
+   "covered": 23,
+   "remainder": 0
+  }
+ },
+ "countries": [
+  {
+   "count": 8,
+   "value": "US"
+  },
+  {
+   "count": 3,
+   "value": "DE"
+  },
+  {
+   "count": 2,
+   "value": "CA"
+  },
+  {
+   "count": 2,
+   "value": "SG"
+  },
+  {
+   "count": 1,
+   "value": "FR"
+  },
+  {
+   "count": 1,
+   "value": "HK"
+  },
+  {
+   "count": 1,
+   "value": "IE"
+  },
+  {
+   "count": 1,
+   "value": "IT"
+  },
+  {
+   "count": 1,
+   "value": "JP"
+  },
+  {
+   "count": 1,
+   "value": "PL"
+  },
+  {
+   "count": 1,
+   "value": "RU"
+  },
+  {
+   "count": 1,
+   "value": "ZA"
+  }
+ ],
+ "asn": [
+  {
+   "count": 11,
+   "value": "as16509"
+  },
+  {
+   "count": 5,
+   "value": "as63949"
+  },
+  {
+   "count": 3,
+   "value": "as45102"
+  },
+  {
+   "count": 1,
+   "value": "as20473"
+  },
+  {
+   "count": 1,
+   "value": "as36007"
+  },
+  {
+   "count": 1,
+   "value": "as57169"
+  },
+  {
+   "count": 1,
+   "value": "as8075"
+  }
+ ],
+ "ports": [
+  {
+   "count": 23,
+   "value": 30005
+  }
+ ],
+ "orgs": [
+  {
+   "count": 4,
+   "value": "Amazon Technologies Inc."
+  },
+  {
+   "count": 4,
+   "value": "Linode"
+  },
+  {
+   "count": 3,
+   "value": "Alibaba Cloud LLC"
+  },
+  {
+   "count": 2,
+   "value": "Amazon.com, Inc."
+  },
+  {
+   "count": 1,
+   "value": "A100 ROW GmbH"
+  },
+  {
+   "count": 1,
+   "value": "Amazon Data Services Canada"
+  },
+  {
+   "count": 1,
+   "value": "Amazon Data Services Hong Kong"
+  },
+  {
+   "count": 1,
+   "value": "Amazon Data Services Italy"
+  },
+  {
+   "count": 1,
+   "value": "Amazon Data Services South Africa"
+  },
+  {
+   "count": 1,
+   "value": "EDIS GmbH"
+  },
+  {
+   "count": 1,
+   "value": "Kamatera, Inc."
+  },
+  {
+   "count": 1,
+   "value": "Linode, LLC"
+  },
+  {
+   "count": 1,
+   "value": "Microsoft Corporation"
+  },
+  {
+   "count": 1,
+   "value": "The Constant Company, LLC"
+  }
+ ],
+ "id": "mini-httpd-port-30005",
+ "parent": "mini-httpd",
+ "group": "legacy-http",
+ "label": {
+  "en": "All versions · port 30005",
+  "ru": "Все версии · порт 30005",
+  "es": "Todas las versiones · puerto 30005",
+  "zh": "所有版本 · 端口 30005"
+ },
+ "source": {
+  "file": "LEGACY-HTTP.md",
+  "anchor": "mini-httpd"
+ },
+ "denominator": null
+}

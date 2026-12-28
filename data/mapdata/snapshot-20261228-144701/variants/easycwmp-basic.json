@@ -1,0 +1,211 @@
+{
+ "dork": "port:7547 \"WWW-Authenticate: Basic\" \"realm@easycwmp\"",
+ "total": 105,
+ "taken": "2026-12-25T22:08:41+00:00",
+ "run_id": "f6f25d4d-5c71-4798-b2af-551fb2357f39",
+ "collection_status": "ok",
+ "requested_facets": "country:250,org:100,asn:100,port:100",
+ "facet_meta": {
+  "country": {
+   "values_returned": 4,
+   "covered": 105,
+   "remainder": 0
+  },
+  "org": {
+   "values_returned": 21,
+   "covered": 105,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 14,
+   "covered": 105,
+   "remainder": 0
+  },
+  "port": {
+   "values_returned": 1,
+   "covered": 105,
+   "remainder": 0
+  }
+ },
+ "countries": [
+  {
+   "count": 89,
+   "value": "CN"
+  },
+  {
+   "count": 12,
+   "value": "PL"
+  },
+  {
+   "count": 2,
+   "value": "CA"
+  },
+  {
+   "count": 2,
+   "value": "IR"
+  }
+ ],
+ "asn": [
+  {
+   "count": 57,
+   "value": "as9808"
+  },
+  {
+   "count": 21,
+   "value": "as4134"
+  },
+  {
+   "count": 12,
+   "value": "as9141"
+  },
+  {
+   "count": 2,
+   "value": "as17621"
+  },
+  {
+   "count": 2,
+   "value": "as24139"
+  },
+  {
+   "count": 2,
+   "value": "as54614"
+  },
+  {
+   "count": 2,
+   "value": "as56042"
+  },
+  {
+   "count": 1,
+   "value": "as132525"
+  },
+  {
+   "count": 1,
+   "value": "as137266"
+  },
+  {
+   "count": 1,
+   "value": "as34369"
+  },
+  {
+   "count": 1,
+   "value": "as44244"
+  },
+  {
+   "count": 1,
+   "value": "as4812"
+  },
+  {
+   "count": 1,
+   "value": "as4837"
+  },
+  {
+   "count": 1,
+   "value": "as56041"
+  }
+ ],
+ "ports": [
+  {
+   "count": 105,
+   "value": 7547
+  }
+ ],
+ "orgs": [
+  {
+   "count": 56,
+   "value": "China Mobile Communications Group Co., Ltd"
+  },
+  {
+   "count": 12,
+   "value": "P4 Sp. z o.o."
+  },
+  {
+   "count": 8,
+   "value": "CHINANET-ZJ Hangzhou node network"
+  },
+  {
+   "count": 5,
+   "value": "China Mobile Communications Corporation - shanxi"
+  },
+  {
+   "count": 3,
+   "value": "CHINANET jiangsu province network"
+  },
+  {
+   "count": 2,
+   "value": "CHINA UNICOM Shanghai city network"
+  },
+  {
+   "count": 2,
+   "value": "CHINANET-ZJ Jinhua node network"
+  },
+  {
+   "count": 2,
+   "value": "CIK Telecom INC"
+  },
+  {
+   "count": 2,
+   "value": "Chinanet Jiangsu Province Network"
+  },
+  {
+   "count": 2,
+   "value": "Huashu media&Network Limited"
+  },
+  {
+   "count": 1,
+   "value": "CHINANET Hubei province network"
+  },
+  {
+   "count": 1,
+   "value": "CHINANET SHANGHAI PROVINCE NETWORK"
+  },
+  {
+   "count": 1,
+   "value": "CHINANET Zhejiang province network"
+  },
+  {
+   "count": 1,
+   "value": "CHINANET anhui province network"
+  },
+  {
+   "count": 1,
+   "value": "CHINANET-ZJ Zhongxin node network"
+  },
+  {
+   "count": 1,
+   "value": "China Unicom Guizhou province network"
+  },
+  {
+   "count": 1,
+   "value": "Hangzhou Weibo Training School"
+  },
+  {
+   "count": 1,
+   "value": "Iran Cell Service and Communication Company"
+  },
+  {
+   "count": 1,
+   "value": "SHTL-NET"
+  },
+  {
+   "count": 1,
+   "value": "WLMQ-JYWANGBA"
+  },
+  {
+   "count": 1,
+   "value": "Yuyao Hualing Appliances Co.,Ltd"
+  }
+ ],
+ "id": "easycwmp-basic",
+ "parent": "easycwmp-vanilla",
+ "group": "easycwmp",
+ "label": {
+  "ru": "Basic на CR-порту",
+  "en": "Basic on CR port",
+  "es": "Basic en puerto CR",
+  "zh": "CR 端口 Basic"
+ },
+ "source": {
+  "file": "NOTES.md"
+ },
+ "denominator": null
+}

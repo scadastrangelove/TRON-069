@@ -1,6 +1,6 @@
 # Passive and active fingerprinting
 
-Public research edition, updated 26 December 2026. Fingerprints describe response behavior
+Public research edition, updated 28 December 2026. Fingerprints describe response behavior
 and implementation families. They are not vulnerability tests or affected-device
 counts. The shipped collector reads Shodan Count; it does not perform these active
 experiments. The separate probe implementation is not included.
@@ -506,6 +506,32 @@ This also completes the 21 November result for V9.0.11P1N40. That search covered
 `cspd` and found neither ZTE marker. The `httpd` file of the same build contains
 both `CPE-SERVER/1.0` and `cpe@zte.com`. No response from an F670L on port 58000
 has been checked yet.
+
+<a id="oktopus-dhonomos"></a>
+## Oktopus and Dhonomos: two open-source controllers
+
+[Oktopus](https://github.com/OktopUSP/oktopus) and
+[Dhonomos](https://github.com/pdh0085/dhonomos) are open-source servers that
+manage devices over both TR-069 and USP. The markers below come from their source
+code. Counts are Shodan matches from 28 December 2026.
+
+| Part | Marker | Source | Matches |
+| --- | --- | --- | ---: |
+| Oktopus web console | Icon hash `-577291962` | [favicon.ico](https://github.com/OktopUSP/oktopus/blob/b2cec2c2c97884e7f5376f61c41afbd558138465/frontend/public/favicon.ico) | 20 |
+| Oktopus web console | Page title `Oktopus \| Controller` | [_app.js](https://github.com/OktopUSP/oktopus/blob/b2cec2c2c97884e7f5376f61c41afbd558138465/frontend/src/pages/_app.js) | 5 |
+| Oktopus ACS | `Server: Oktopus` | [cwmp.go](https://github.com/OktopUSP/oktopus/blob/b2cec2c2c97884e7f5376f61c41afbd558138465/backend/services/acs/internal/server/handler/cwmp.go) | 1 |
+| Dhonomos ACS | Default Digest realm `dhonomos` | [server.rs](https://github.com/pdh0085/dhonomos/blob/a352bec88ce046ecd44b316ef880a8ed6bb09036/crates/cwmp-server/src/server.rs) | 0 |
+
+The icon finds more consoles than the title. The current console draws the page,
+including its title, only after a script runs in the browser, so the HTML that
+Shodan saves often has no title. All 20 icon matches are Next.js pages, the
+framework the console is built with, and all five title matches are among them.
+
+The ACS adds a version to its `Server` header. In the source it is the constant
+`1.0.0`, so it does not show which release is running.
+
+These markers name the software. They do not show how a server is configured. An
+ACS that listens only inside an operator network will not appear in these counts.
 
 <a id="challenge-layouts"></a>
 ## Challenge layouts side by side

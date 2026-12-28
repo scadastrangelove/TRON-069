@@ -1,0 +1,45 @@
+{
+ "dork": "\"authenticate@cwmp\" country:AX",
+ "total": 29,
+ "taken": "2026-12-25T21:17:36+00:00",
+ "run_id": "f6f25d4d-5c71-4798-b2af-551fb2357f39",
+ "collection_status": "ok",
+ "requested_facets": "org:100,asn:100",
+ "facet_meta": {
+  "org": {
+   "values_returned": 3,
+   "covered": 29,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 1,
+   "covered": 29,
+   "remainder": 0
+  }
+ },
+ "countries": [],
+ "asn": [
+  {
+   "count": 29,
+   "value": "as3238"
+  }
+ ],
+ "ports": [],
+ "orgs": [
+  {
+   "count": 24,
+   "value": "Residential broadband access, DHCP addressing."
+  },
+  {
+   "count": 4,
+   "value": "ALCOM"
+  },
+  {
+   "count": 1,
+   "value": "Small and midsize business customer assignments /32"
+  }
+ ],
+ "line": "icwmp (iopsys)",
+ "line_id": "icwmp-iopsys",
+ "cc": "AX"
+}

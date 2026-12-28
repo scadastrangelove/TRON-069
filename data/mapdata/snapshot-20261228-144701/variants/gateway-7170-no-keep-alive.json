@@ -1,0 +1,112 @@
+{
+ "dork": "port:7170 \"Gateway\" -\"keep-alive\"",
+ "total": 26,
+ "taken": "2026-12-26T00:57:45+00:00",
+ "run_id": "164334b0-6e5b-4370-958f-0faa096ee888",
+ "collection_status": "ok",
+ "requested_facets": "country:250,org:100,asn:100,port:100",
+ "facet_meta": {
+  "country": {
+   "values_returned": 4,
+   "covered": 26,
+   "remainder": 0
+  },
+  "org": {
+   "values_returned": 5,
+   "covered": 26,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 5,
+   "covered": 26,
+   "remainder": 0
+  },
+  "port": {
+   "values_returned": 1,
+   "covered": 26,
+   "remainder": 0
+  }
+ },
+ "countries": [
+  {
+   "count": 22,
+   "value": "RU"
+  },
+  {
+   "count": 2,
+   "value": "DE"
+  },
+  {
+   "count": 1,
+   "value": "ID"
+  },
+  {
+   "count": 1,
+   "value": "US"
+  }
+ ],
+ "asn": [
+  {
+   "count": 22,
+   "value": "as35048"
+  },
+  {
+   "count": 1,
+   "value": "as16509"
+  },
+  {
+   "count": 1,
+   "value": "as24940"
+  },
+  {
+   "count": 1,
+   "value": "as36352"
+  },
+  {
+   "count": 1,
+   "value": "as62240"
+  }
+ ],
+ "ports": [
+  {
+   "count": 26,
+   "value": 7170
+  }
+ ],
+ "orgs": [
+  {
+   "count": 22,
+   "value": "Biterika Group LLC"
+  },
+  {
+   "count": 1,
+   "value": "Amazon Data Services Jakarta"
+  },
+  {
+   "count": 1,
+   "value": "Clouvider Limited"
+  },
+  {
+   "count": 1,
+   "value": "Hetzner Online GmbH"
+  },
+  {
+   "count": 1,
+   "value": "HostPapa"
+  }
+ ],
+ "id": "gateway-7170-no-keep-alive",
+ "parent": "gateway-realm",
+ "group": "response-forms",
+ "label": {
+  "ru": "Текст Gateway · 7170 · без keep-alive",
+  "en": "Gateway text · 7170 · no keep-alive",
+  "es": "Texto Gateway · 7170 · sin keep-alive",
+  "zh": "Gateway 文本 · 7170 · 无 keep-alive"
+ },
+ "source": {
+  "file": "FINGERPRINTS.md",
+  "anchor": "sercomm-response-layout"
+ },
+ "denominator": null
+}

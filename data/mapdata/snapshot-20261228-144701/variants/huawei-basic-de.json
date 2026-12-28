@@ -1,0 +1,159 @@
+{
+ "dork": "\"HuaweiHomeGateway\" \"WWW-Authenticate: Basic\" country:DE",
+ "total": 28291,
+ "taken": "2026-12-25T22:08:28+00:00",
+ "run_id": "f6f25d4d-5c71-4798-b2af-551fb2357f39",
+ "collection_status": "ok",
+ "requested_facets": "country:250,org:100,asn:100,port:100",
+ "facet_meta": {
+  "country": {
+   "values_returned": 1,
+   "covered": 28291,
+   "remainder": 0
+  },
+  "org": {
+   "values_returned": 6,
+   "covered": 28291,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 3,
+   "covered": 28291,
+   "remainder": 0
+  },
+  "port": {
+   "values_returned": 17,
+   "covered": 28291,
+   "remainder": 0
+  }
+ },
+ "countries": [
+  {
+   "count": 28291,
+   "value": "DE"
+  }
+ ],
+ "asn": [
+  {
+   "count": 28271,
+   "value": "as3320"
+  },
+  {
+   "count": 16,
+   "value": "as16509"
+  },
+  {
+   "count": 4,
+   "value": "as6805"
+  }
+ ],
+ "ports": [
+  {
+   "count": 28275,
+   "value": 7547
+  },
+  {
+   "count": 1,
+   "value": 2181
+  },
+  {
+   "count": 1,
+   "value": 3100
+  },
+  {
+   "count": 1,
+   "value": 5900
+  },
+  {
+   "count": 1,
+   "value": 8200
+  },
+  {
+   "count": 1,
+   "value": 8505
+  },
+  {
+   "count": 1,
+   "value": 8999
+  },
+  {
+   "count": 1,
+   "value": 9092
+  },
+  {
+   "count": 1,
+   "value": 9229
+  },
+  {
+   "count": 1,
+   "value": 12379
+  },
+  {
+   "count": 1,
+   "value": 16400
+  },
+  {
+   "count": 1,
+   "value": 21264
+  },
+  {
+   "count": 1,
+   "value": 22609
+  },
+  {
+   "count": 1,
+   "value": 23809
+  },
+  {
+   "count": 1,
+   "value": 50050
+  },
+  {
+   "count": 1,
+   "value": 51000
+  },
+  {
+   "count": 1,
+   "value": 55550
+  }
+ ],
+ "orgs": [
+  {
+   "count": 28271,
+   "value": "Deutsche Telekom AG"
+  },
+  {
+   "count": 12,
+   "value": "A100 ROW GmbH"
+  },
+  {
+   "count": 3,
+   "value": "Amazon.com, Inc."
+  },
+  {
+   "count": 3,
+   "value": "NCC"
+  },
+  {
+   "count": 1,
+   "value": "Amazon Technologies Inc."
+  },
+  {
+   "count": 1,
+   "value": "Telefonica O2 Germany GmbH & Co. OHG"
+  }
+ ],
+ "id": "huawei-basic-de",
+ "parent": "huaweihomegateway",
+ "group": "huawei-auth",
+ "label": {
+  "ru": "Ответы Basic · DE",
+  "en": "Basic responses · DE",
+  "es": "Respuestas Basic · DE",
+  "zh": "Basic 响应 · DE"
+ },
+ "source": {
+  "file": "DEANON-HUAWEI-CR.md"
+ },
+ "denominator": null
+}

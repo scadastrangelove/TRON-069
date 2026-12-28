@@ -1626,6 +1626,42 @@
         "note": "The same cloud networks are collected as a reference cohort for mini_httpd. The RomPager banner-sample evidence does not classify these mini_httpd services as honeypots."
       },
       "query_kind": "http-component"
+    },
+    "oktopus": {
+      "badge": "proven",
+      "vendor": "OktopUSP",
+      "role": "ACS",
+      "findings": [
+        "The query matches the icon of the Oktopus web console. The console sets its page title in the browser, so a title search finds only some copies. The matches do not show the version or how the server is configured."
+      ],
+      "sources": [
+        {
+          "file": "FINGERPRINTS.md",
+          "anchor": "oktopus-dhonomos"
+        },
+        {
+          "file": "METHOD.md"
+        }
+      ],
+      "query_kind": "signature"
+    },
+    "dhonomos": {
+      "badge": "proven",
+      "vendor": "Dhonomos",
+      "role": "ACS",
+      "findings": [
+        "The query looks for the default Digest realm of Dhonomos. The first collection, on 28 December 2026, returned no matches."
+      ],
+      "sources": [
+        {
+          "file": "FINGERPRINTS.md",
+          "anchor": "oktopus-dhonomos"
+        },
+        {
+          "file": "METHOD.md"
+        }
+      ],
+      "query_kind": "signature"
     }
   }
 }

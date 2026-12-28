@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "timezone": "UTC",
- "latest_complete": "snapshot-20261226-005735",
+ "latest_complete": "snapshot-20261228-144701",
  "snapshots": [
   {
    "snapshot": "snapshot-20261008-1451",
@@ -567,6 +567,30 @@
    "research_queries": {
     "expected": 8,
     "completed": 8,
+    "pending": 0
+   }
+  },
+  {
+   "snapshot": "snapshot-20261228-144701",
+   "status": "complete",
+   "started_at": "2026-12-28T14:47:02+00:00",
+   "completed_at": "2026-12-28T14:47:15+00:00",
+   "updated_at": "2026-12-28T14:47:15+00:00",
+   "source_snapshot": "data/mapdata/snapshot-20261226-005735",
+   "mode": "full",
+   "errors": 0,
+   "lines": 57,
+   "operator_pairs": {
+    "scope": "selected",
+    "expected": 8,
+    "completed": 8,
+    "pending": 0,
+    "org_limit": 100,
+    "asn_limit": 100
+   },
+   "research_queries": {
+    "expected": 2,
+    "completed": 2,
     "pending": 0
    }
   }

@@ -1,0 +1,96 @@
+{
+ "dork": "\"DSLForum CPE Management\" country:SG port:8085",
+ "total": 2204,
+ "taken": "2026-12-25T22:09:49+00:00",
+ "run_id": "f6f25d4d-5c71-4798-b2af-551fb2357f39",
+ "collection_status": "ok",
+ "requested_facets": "country:250,org:100,asn:100,port:100",
+ "facet_meta": {
+  "country": {
+   "values_returned": 1,
+   "covered": 2204,
+   "remainder": 0
+  },
+  "org": {
+   "values_returned": 6,
+   "covered": 2204,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 3,
+   "covered": 2204,
+   "remainder": 0
+  },
+  "port": {
+   "values_returned": 1,
+   "covered": 2204,
+   "remainder": 0
+  }
+ },
+ "countries": [
+  {
+   "count": 2204,
+   "value": "SG"
+  }
+ ],
+ "asn": [
+  {
+   "count": 2096,
+   "value": "as9506"
+  },
+  {
+   "count": 106,
+   "value": "as3758"
+  },
+  {
+   "count": 2,
+   "value": "as55430"
+  }
+ ],
+ "ports": [
+  {
+   "count": 2204,
+   "value": 8085
+  }
+ ],
+ "orgs": [
+  {
+   "count": 1959,
+   "value": "SingNET Broadband"
+  },
+  {
+   "count": 165,
+   "value": "SINGTEL BUSINESS INTERNET"
+  },
+  {
+   "count": 64,
+   "value": "SingNet Pte Ltd"
+  },
+  {
+   "count": 14,
+   "value": "Singapore Telecommunications Ltd, Magix Services"
+  },
+  {
+   "count": 1,
+   "value": "StarHub Cable Vision Ltd"
+  },
+  {
+   "count": 1,
+   "value": "Starhub Ltd."
+  }
+ ],
+ "id": "dslforum-sg-8085",
+ "parent": "dt-speedport-sdk",
+ "group": "fingerprint-followup",
+ "label": {
+  "en": "DSLForum · SG:8085",
+  "ru": "DSLForum · SG:8085",
+  "es": "DSLForum · SG:8085",
+  "zh": "DSLForum · SG:8085"
+ },
+ "source": {
+  "file": "FINGERPRINTS.md",
+  "anchor": "dslforum-cpe-management"
+ },
+ "denominator": null
+}

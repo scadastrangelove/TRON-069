@@ -1,0 +1,648 @@
+{
+ "dork": "\"mini_httpd\" port:58000",
+ "total": 633,
+ "taken": "2026-12-25T22:10:25+00:00",
+ "run_id": "f6f25d4d-5c71-4798-b2af-551fb2357f39",
+ "collection_status": "ok",
+ "requested_facets": "country:250,org:100,asn:100,port:100",
+ "facet_meta": {
+  "country": {
+   "values_returned": 10,
+   "covered": 633,
+   "remainder": 0
+  },
+  "org": {
+   "values_returned": 75,
+   "covered": 633,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 63,
+   "covered": 633,
+   "remainder": 0
+  },
+  "port": {
+   "values_returned": 1,
+   "covered": 633,
+   "remainder": 0
+  }
+ },
+ "countries": [
+  {
+   "count": 616,
+   "value": "RU"
+  },
+  {
+   "count": 6,
+   "value": "US"
+  },
+  {
+   "count": 3,
+   "value": "SG"
+  },
+  {
+   "count": 2,
+   "value": "JP"
+  },
+  {
+   "count": 1,
+   "value": "AU"
+  },
+  {
+   "count": 1,
+   "value": "CN"
+  },
+  {
+   "count": 1,
+   "value": "ES"
+  },
+  {
+   "count": 1,
+   "value": "HU"
+  },
+  {
+   "count": 1,
+   "value": "NL"
+  },
+  {
+   "count": 1,
+   "value": "TW"
+  }
+ ],
+ "asn": [
+  {
+   "count": 58,
+   "value": "as42682"
+  },
+  {
+   "count": 37,
+   "value": "as12768"
+  },
+  {
+   "count": 33,
+   "value": "as41668"
+  },
+  {
+   "count": 28,
+   "value": "as41843"
+  },
+  {
+   "count": 25,
+   "value": "as51604"
+  },
+  {
+   "count": 24,
+   "value": "as34533"
+  },
+  {
+   "count": 23,
+   "value": "as43478"
+  },
+  {
+   "count": 21,
+   "value": "as50498"
+  },
+  {
+   "count": 21,
+   "value": "as50543"
+  },
+  {
+   "count": 20,
+   "value": "as42116"
+  },
+  {
+   "count": 20,
+   "value": "as57044"
+  },
+  {
+   "count": 19,
+   "value": "as41727"
+  },
+  {
+   "count": 18,
+   "value": "as51035"
+  },
+  {
+   "count": 17,
+   "value": "as41682"
+  },
+  {
+   "count": 16,
+   "value": "as34590"
+  },
+  {
+   "count": 16,
+   "value": "as41786"
+  },
+  {
+   "count": 16,
+   "value": "as51570"
+  },
+  {
+   "count": 16,
+   "value": "as56420"
+  },
+  {
+   "count": 15,
+   "value": "as41661"
+  },
+  {
+   "count": 15,
+   "value": "as56330"
+  },
+  {
+   "count": 13,
+   "value": "as42683"
+  },
+  {
+   "count": 13,
+   "value": "as50542"
+  },
+  {
+   "count": 11,
+   "value": "as50512"
+  },
+  {
+   "count": 11,
+   "value": "as52207"
+  },
+  {
+   "count": 11,
+   "value": "as59713"
+  },
+  {
+   "count": 10,
+   "value": "as39435"
+  },
+  {
+   "count": 10,
+   "value": "as41754"
+  },
+  {
+   "count": 9,
+   "value": "as51819"
+  },
+  {
+   "count": 8,
+   "value": "as49048"
+  },
+  {
+   "count": 8,
+   "value": "as57026"
+  },
+  {
+   "count": 6,
+   "value": "as12389"
+  },
+  {
+   "count": 6,
+   "value": "as50544"
+  },
+  {
+   "count": 5,
+   "value": "as56377"
+  },
+  {
+   "count": 4,
+   "value": "as39028"
+  },
+  {
+   "count": 4,
+   "value": "as51645"
+  },
+  {
+   "count": 4,
+   "value": "as57378"
+  },
+  {
+   "count": 4,
+   "value": "as63949"
+  },
+  {
+   "count": 4,
+   "value": "as8427"
+  },
+  {
+   "count": 3,
+   "value": "as15640"
+  },
+  {
+   "count": 3,
+   "value": "as16509"
+  },
+  {
+   "count": 3,
+   "value": "as8369"
+  },
+  {
+   "count": 2,
+   "value": "as12714"
+  },
+  {
+   "count": 2,
+   "value": "as28840"
+  },
+  {
+   "count": 2,
+   "value": "as4657"
+  },
+  {
+   "count": 1,
+   "value": "as14061"
+  },
+  {
+   "count": 1,
+   "value": "as15774"
+  },
+  {
+   "count": 1,
+   "value": "as197298"
+  },
+  {
+   "count": 1,
+   "value": "as21127"
+  },
+  {
+   "count": 1,
+   "value": "as22773"
+  },
+  {
+   "count": 1,
+   "value": "as31028"
+  },
+  {
+   "count": 1,
+   "value": "as3462"
+  },
+  {
+   "count": 1,
+   "value": "as35558"
+  },
+  {
+   "count": 1,
+   "value": "as35807"
+  },
+  {
+   "count": 1,
+   "value": "as36007"
+  },
+  {
+   "count": 1,
+   "value": "as396948"
+  },
+  {
+   "count": 1,
+   "value": "as39927"
+  },
+  {
+   "count": 1,
+   "value": "as41436"
+  },
+  {
+   "count": 1,
+   "value": "as43274"
+  },
+  {
+   "count": 1,
+   "value": "as47165"
+  },
+  {
+   "count": 1,
+   "value": "as48481"
+  },
+  {
+   "count": 1,
+   "value": "as5483"
+  },
+  {
+   "count": 1,
+   "value": "as8359"
+  },
+  {
+   "count": 1,
+   "value": "as9808"
+  }
+ ],
+ "ports": [
+  {
+   "count": 633,
+   "value": 58000
+  }
+ ],
+ "orgs": [
+  {
+   "count": 57,
+   "value": "JSC \"ER-Telecom Holding\" Nizhny Novgorod"
+  },
+  {
+   "count": 41,
+   "value": "JSC \"ER-Telecom Holding\""
+  },
+  {
+   "count": 33,
+   "value": "JSC \"ER-Telecom Holding\" Kazan' Branch"
+  },
+  {
+   "count": 28,
+   "value": "JSC \"ER-Telecom Holding\" Omsk Branch"
+  },
+  {
+   "count": 24,
+   "value": "JSC \"ER-Telecom Holding\" Samara Branch"
+  },
+  {
+   "count": 23,
+   "value": "JSC \"ER-Telecom Holding\" Novosibirsk branch"
+  },
+  {
+   "count": 23,
+   "value": "JSC \"ER-Telecom Holding\" Saratov Branch"
+  },
+  {
+   "count": 22,
+   "value": "JSC \"ER-Telecom Holding\" Yekaterinburg Branch"
+  },
+  {
+   "count": 21,
+   "value": "JSC \"ER-Telecom Holding\" Lipetsk Branch"
+  },
+  {
+   "count": 20,
+   "value": "JSC \"ER-Telecom Holding\" Bryansk Branch"
+  },
+  {
+   "count": 20,
+   "value": "JSC \"ER-Telecom Holding\" Naberezhnye Chelny branch"
+  },
+  {
+   "count": 19,
+   "value": "JSC \"ER-Telecom Holding\" Kirov Branch"
+  },
+  {
+   "count": 18,
+   "value": "JSC \"ER-Telecom Holding\" Ufa Branch"
+  },
+  {
+   "count": 17,
+   "value": "JSC \"ER-Telecom Holding\" Tyumen' branch"
+  },
+  {
+   "count": 16,
+   "value": "JSC \"ER-Telecom Holding\" Izhevsk branch"
+  },
+  {
+   "count": 16,
+   "value": "JSC \"ER-Telecom Holding\" Yoshkar-Ola Branch"
+  },
+  {
+   "count": 15,
+   "value": "JSC \"ER-Telecom Holding\" Chelyabinsk Branch"
+  },
+  {
+   "count": 15,
+   "value": "JSC \"ER-Telecom Holding\" Kurgan Branch"
+  },
+  {
+   "count": 15,
+   "value": "JSC \"ER-Telecom Holding\" Ryazan' Branch"
+  },
+  {
+   "count": 13,
+   "value": "JSC \"ER-Telecom Holding\" Voronezh Branch"
+  },
+  {
+   "count": 11,
+   "value": "JSC \"ER-Telecom Holding\" Barnaul Branch"
+  },
+  {
+   "count": 11,
+   "value": "JSC \"ER-Telecom Holding\" Kursk Branch"
+  },
+  {
+   "count": 11,
+   "value": "JSC \"ER-Telecom Holding\" Orenburg branch"
+  },
+  {
+   "count": 11,
+   "value": "JSC \"ER-Telecom Holding\" Saint-Petersburg Branch"
+  },
+  {
+   "count": 11,
+   "value": "JSC \"ER-Telecom Holding\" Tula Branch"
+  },
+  {
+   "count": 10,
+   "value": "JSC \"ER-Telecom Holding\" Penza Branch"
+  },
+  {
+   "count": 10,
+   "value": "JSC \"ER-Telecom Holding\" Volgograd Branch"
+  },
+  {
+   "count": 9,
+   "value": "JSC \"ER-Telecom Holding\" Yaroslavl' Branch"
+  },
+  {
+   "count": 8,
+   "value": "JSC \"ER-Telecom Holding\" Cheboksary Branch"
+  },
+  {
+   "count": 8,
+   "value": "JSC \"ER-Telecom Holding\" Tver' Branch"
+  },
+  {
+   "count": 6,
+   "value": "JSC \"ER-Telecom Holding\" Krasnoyarsk Branch"
+  },
+  {
+   "count": 5,
+   "value": "JSC \"ER-Telecom Holding\" Magnitogorsk Branch"
+  },
+  {
+   "count": 4,
+   "value": "JSC \"Company TransTeleCom\" Magnitogorsk branch"
+  },
+  {
+   "count": 4,
+   "value": "JSC \"ER-Telecom Holding\" Rostov-na-Donu Branch"
+  },
+  {
+   "count": 4,
+   "value": "JSC \"ER-Telecom Holding\" Ul'yanovsk Branch"
+  },
+  {
+   "count": 3,
+   "value": "Intersvyaz-2 JSC"
+  },
+  {
+   "count": 3,
+   "value": "Linode"
+  },
+  {
+   "count": 3,
+   "value": "Perspectiva Ltd."
+  },
+  {
+   "count": 2,
+   "value": "For PPPoE Customers"
+  },
+  {
+   "count": 2,
+   "value": "JSC \"ER-Telecom Holding\" Irkutsk Branch"
+  },
+  {
+   "count": 2,
+   "value": "JSC \"Zap-Sib TransTeleCom\""
+  },
+  {
+   "count": 2,
+   "value": "Kamatera, Inc."
+  },
+  {
+   "count": 2,
+   "value": "Kazan Broad-band access pools"
+  },
+  {
+   "count": 2,
+   "value": "Net By Net Holding LLC"
+  },
+  {
+   "count": 2,
+   "value": "StarHub Cable Vision Ltd"
+  },
+  {
+   "count": 2,
+   "value": "irknet.ru"
+  },
+  {
+   "count": 1,
+   "value": "ADSL pool Kirov"
+  },
+  {
+   "count": 1,
+   "value": "Amazon Data Services Australia"
+  },
+  {
+   "count": 1,
+   "value": "Amazon Data Services Osaka"
+  },
+  {
+   "count": 1,
+   "value": "Amazon.com, Inc."
+  },
+  {
+   "count": 1,
+   "value": "China Mobile Communications Group Co., Ltd"
+  },
+  {
+   "count": 1,
+   "value": "Chunghwa Telecom Data Communication Business Group"
+  },
+  {
+   "count": 1,
+   "value": "CloudWebManage-EU Kamatera Inc"
+  },
+  {
+   "count": 1,
+   "value": "Cox Communications, LLC"
+  },
+  {
+   "count": 1,
+   "value": "DigitalOcean, LLC"
+  },
+  {
+   "count": 1,
+   "value": "Dyn clients Yaroslavl region"
+  },
+  {
+   "count": 1,
+   "value": "Dynamic IP Pools for customers in the"
+  },
+  {
+   "count": 1,
+   "value": "Dynamic Service"
+  },
+  {
+   "count": 1,
+   "value": "E-Light-Telecom"
+  },
+  {
+   "count": 1,
+   "value": "EDIS GmbH"
+  },
+  {
+   "count": 1,
+   "value": "Izhevsk Network Technologies Ltd"
+  },
+  {
+   "count": 1,
+   "value": "JSC \"ER-Telecom Holding\" Nizhny Novgorod branch"
+  },
+  {
+   "count": 1,
+   "value": "KINGISEPP-ONLINE Ltd."
+  },
+  {
+   "count": 1,
+   "value": "LTD \"Olympus NSP\""
+  },
+  {
+   "count": 1,
+   "value": "Linode, LLC"
+  },
+  {
+   "count": 1,
+   "value": "Network of Saratov branch of OJSC \"Volgatelecom\""
+  },
+  {
+   "count": 1,
+   "value": "Novoe Kabelnoe Television Ltd."
+  },
+  {
+   "count": 1,
+   "value": "OJSC \"North-West Telecom\""
+  },
+  {
+   "count": 1,
+   "value": "OJSC \"Sibirtelecom\""
+  },
+  {
+   "count": 1,
+   "value": "OJSC Rostelecom Macroregional Branch South"
+  },
+  {
+   "count": 1,
+   "value": "Olympus NSP Ltd"
+  },
+  {
+   "count": 1,
+   "value": "Omskie kabelnye seti Ltd."
+  },
+  {
+   "count": 1,
+   "value": "PJSC \"Mobile TeleSystems\""
+  },
+  {
+   "count": 1,
+   "value": "SkyNet Ltd."
+  },
+  {
+   "count": 1,
+   "value": "Teleradiocompany Teleos-1 Ltd"
+  }
+ ],
+ "id": "mini-httpd-port-58000",
+ "parent": "mini-httpd",
+ "group": "legacy-http",
+ "label": {
+  "en": "All versions · port 58000",
+  "ru": "Все версии · порт 58000",
+  "es": "Todas las versiones · puerto 58000",
+  "zh": "所有版本 · 端口 58000"
+ },
+ "source": {
+  "file": "LEGACY-HTTP.md",
+  "anchor": "mini-httpd"
+ },
+ "denominator": null
+}

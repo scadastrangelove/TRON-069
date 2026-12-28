@@ -1,0 +1,123 @@
+{
+ "dork": "\"HuaweiHomeGateway\" port:9090",
+ "total": 16,
+ "taken": "2026-12-25T22:10:31+00:00",
+ "run_id": "f6f25d4d-5c71-4798-b2af-551fb2357f39",
+ "collection_status": "ok",
+ "requested_facets": "country:250,org:100,asn:100,port:100",
+ "facet_meta": {
+  "country": {
+   "values_returned": 4,
+   "covered": 16,
+   "remainder": 0
+  },
+  "org": {
+   "values_returned": 8,
+   "covered": 16,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 5,
+   "covered": 16,
+   "remainder": 0
+  },
+  "port": {
+   "values_returned": 1,
+   "covered": 16,
+   "remainder": 0
+  }
+ },
+ "countries": [
+  {
+   "count": 7,
+   "value": "TH"
+  },
+  {
+   "count": 6,
+   "value": "IN"
+  },
+  {
+   "count": 2,
+   "value": "MX"
+  },
+  {
+   "count": 1,
+   "value": "BR"
+  }
+ ],
+ "asn": [
+  {
+   "count": 6,
+   "value": "as9829"
+  },
+  {
+   "count": 5,
+   "value": "as7470"
+  },
+  {
+   "count": 2,
+   "value": "as4618"
+  },
+  {
+   "count": 2,
+   "value": "as8151"
+  },
+  {
+   "count": 1,
+   "value": "as28198"
+  }
+ ],
+ "ports": [
+  {
+   "count": 16,
+   "value": 9090
+  }
+ ],
+ "orgs": [
+  {
+   "count": 4,
+   "value": "Broadband Multiplay Project, O/o DGM BB, NOC BSNL Bangalore"
+  },
+  {
+   "count": 3,
+   "value": "TRUE INTERNET CORPORATION CO. LTD."
+  },
+  {
+   "count": 2,
+   "value": "Bharat Sanchar Nigam Ltd"
+  },
+  {
+   "count": 2,
+   "value": "Fix ip for coporate customer"
+  },
+  {
+   "count": 2,
+   "value": "Internet Thailand Company Limited"
+  },
+  {
+   "count": 1,
+   "value": "Gestión de direccionamiento UniNet"
+  },
+  {
+   "count": 1,
+   "value": "SEMPRE TELECOMUNICACOES LTDA"
+  },
+  {
+   "count": 1,
+   "value": "Uninet S.A. de C.V."
+  }
+ ],
+ "id": "huawei-port-9090",
+ "parent": "huaweihomegateway",
+ "group": "huawei-deployment",
+ "label": {
+  "en": "CR port 9090",
+  "ru": "CR-порт 9090",
+  "es": "Puerto CR 9090",
+  "zh": "CR 端口 9090"
+ },
+ "source": {
+  "file": "MANAGEMENT-INFRASTRUCTURE.md"
+ },
+ "denominator": null
+}

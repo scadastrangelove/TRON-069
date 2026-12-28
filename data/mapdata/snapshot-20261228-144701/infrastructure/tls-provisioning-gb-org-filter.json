@@ -1,0 +1,201 @@
+{
+ "dork": "ssl.cert.subject.CN:*provisioning* -org:\"Amazon*\" -org:\"Microsoft*\" -org:\"Google*\" country:GB",
+ "total": 19,
+ "taken": "2026-12-25T22:11:04+00:00",
+ "run_id": "f6f25d4d-5c71-4798-b2af-551fb2357f39",
+ "collection_status": "ok",
+ "requested_facets": "country:250,org:100,asn:100,port:100,ssl.cert.fingerprint:100",
+ "facet_meta": {
+  "country": {
+   "values_returned": 1,
+   "covered": 19,
+   "remainder": 0
+  },
+  "org": {
+   "values_returned": 8,
+   "covered": 19,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 7,
+   "covered": 19,
+   "remainder": 0
+  },
+  "port": {
+   "values_returned": 3,
+   "covered": 19,
+   "remainder": 0
+  },
+  "ssl.cert.fingerprint": {
+   "values_returned": 17,
+   "covered": 19,
+   "remainder": 0
+  }
+ },
+ "countries": [
+  {
+   "count": 19,
+   "value": "GB"
+  }
+ ],
+ "asn": [
+  {
+   "count": 8,
+   "value": "as31472"
+  },
+  {
+   "count": 4,
+   "value": "as41495"
+  },
+  {
+   "count": 2,
+   "value": "as14061"
+  },
+  {
+   "count": 2,
+   "value": "as16509"
+  },
+  {
+   "count": 1,
+   "value": "as16276"
+  },
+  {
+   "count": 1,
+   "value": "as39458"
+  },
+  {
+   "count": 1,
+   "value": "as51561"
+  }
+ ],
+ "ports": [
+  {
+   "count": 17,
+   "value": 443
+  },
+  {
+   "count": 1,
+   "value": 25
+  },
+  {
+   "count": 1,
+   "value": 587
+  }
+ ],
+ "orgs": [
+  {
+   "count": 8,
+   "value": "VoiceHost Ltd"
+  },
+  {
+   "count": 4,
+   "value": "Faelix Limited"
+  },
+  {
+   "count": 2,
+   "value": "Amazon.com, Inc."
+  },
+  {
+   "count": 1,
+   "value": "DigitalOcean London"
+  },
+  {
+   "count": 1,
+   "value": "DigitalOcean, LLC"
+  },
+  {
+   "count": 1,
+   "value": "ICUK Computing Services Limited"
+  },
+  {
+   "count": 1,
+   "value": "OVH Ltd"
+  },
+  {
+   "count": 1,
+   "value": "RealHosts-Management"
+  }
+ ],
+ "id": "tls-provisioning-gb-org-filter",
+ "group": "management-infrastructure",
+ "label": {
+  "en": "Provisioning · UK organization filter",
+  "ru": "Provisioning · Великобритания с фильтром организаций",
+  "es": "Provisioning · Reino Unido con filtro de organizaciones",
+  "zh": "Provisioning · 英国组织筛选"
+ },
+ "source": {
+  "file": "MANAGEMENT-INFRASTRUCTURE.md"
+ },
+ "classification": "broad-discovery",
+ "fingerprints": [
+  {
+   "count": 3,
+   "value": "0d2ef5fecf9a17fe04d6da4faded5949a7d45a05"
+  },
+  {
+   "count": 1,
+   "value": "0ee81fc742b0207c017685679c1167605076d57f"
+  },
+  {
+   "count": 1,
+   "value": "45144c3082e33d99f5420c0a4b622fc0a520f755"
+  },
+  {
+   "count": 1,
+   "value": "5ffdc97f318dbadfcbab8d513831562447cde721"
+  },
+  {
+   "count": 1,
+   "value": "6bc9d93c89485fe82af6167451967cbb0eaf2e41"
+  },
+  {
+   "count": 1,
+   "value": "6d085c2805f08dd6ca73bdb1469c04239adfc04a"
+  },
+  {
+   "count": 1,
+   "value": "7a3167e3df4cfbd35f969f22fde0c41497d3e0e3"
+  },
+  {
+   "count": 1,
+   "value": "9c744cd95c2718505abe52553ea363f4155eb795"
+  },
+  {
+   "count": 1,
+   "value": "aacf59ee0d92dfdd4247b8b9d197ea1e2d5a1bfb"
+  },
+  {
+   "count": 1,
+   "value": "aadef778ace38e1b39bda7505c8cae25bea23433"
+  },
+  {
+   "count": 1,
+   "value": "acd3a40524e0b98e081a8808dab399244a23a04a"
+  },
+  {
+   "count": 1,
+   "value": "bb363a4cea664acdb1cb2918a0e4eb043acbba09"
+  },
+  {
+   "count": 1,
+   "value": "d2fbb9395448807748aa3c6fc436e196315b4a93"
+  },
+  {
+   "count": 1,
+   "value": "d8c40e5908a93bd77625b8cb8a6bcbc09b13feeb"
+  },
+  {
+   "count": 1,
+   "value": "dbe97bd98064d7ce9ae26c75ca2049af89dba37c"
+  },
+  {
+   "count": 1,
+   "value": "e5240b8186e44b16809bd080d9e2b050a2f7e0fd"
+  },
+  {
+   "count": 1,
+   "value": "f62fb56f59057193ed7606fd8fecb99eb597871f"
+  }
+ ]
+}

@@ -52,7 +52,10 @@ the manifesto remains first in the full feed.
 2,840 country–line operator slices, 142 research queries and
 48 additional observations. Full collection ran from 21:14:02 to
 22:11:05 UTC. Eight response-form queries were added on 26 December;
-that snapshot reuses the other counts from the day before. Earlier snapshots are preserved with their original timestamps.
+that snapshot reuses the other counts from the day before. Two open-source
+controllers, Oktopus and Dhonomos, were added on 28 December with two more
+queries. The 28 December snapshot also reuses the earlier counts and brings the
+total to 57 signature lines and 2,848 operator slices. Earlier snapshots are preserved with their original timestamps.
 RomPager and mini_httpd cover all ports. [Cloud-network cohorts](LEGACY-HTTP.md#honeypots)
 make suspected honeypot contamination visible alongside the raw component counts.
 These are search matches, not a census of unique devices or vulnerable systems.

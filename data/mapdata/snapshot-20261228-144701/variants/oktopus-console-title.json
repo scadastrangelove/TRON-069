@@ -1,0 +1,88 @@
+{
+ "dork": "http.title:\"Oktopus | Controller\"",
+ "total": 5,
+ "taken": "2026-12-28T14:47:14+00:00",
+ "run_id": "83365c07-8e5c-4418-aa39-fb8ce02ac43d",
+ "collection_status": "ok",
+ "requested_facets": "country:250,org:100,asn:100,port:100",
+ "facet_meta": {
+  "country": {
+   "values_returned": 3,
+   "covered": 5,
+   "remainder": 0
+  },
+  "org": {
+   "values_returned": 2,
+   "covered": 5,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 3,
+   "covered": 5,
+   "remainder": 0
+  },
+  "port": {
+   "values_returned": 1,
+   "covered": 5,
+   "remainder": 0
+  }
+ },
+ "countries": [
+  {
+   "count": 3,
+   "value": "DE"
+  },
+  {
+   "count": 1,
+   "value": "GB"
+  },
+  {
+   "count": 1,
+   "value": "US"
+  }
+ ],
+ "asn": [
+  {
+   "count": 3,
+   "value": "as24940"
+  },
+  {
+   "count": 1,
+   "value": "as213230"
+  },
+  {
+   "count": 1,
+   "value": "as396982"
+  }
+ ],
+ "ports": [
+  {
+   "count": 5,
+   "value": 443
+  }
+ ],
+ "orgs": [
+  {
+   "count": 4,
+   "value": "Hetzner Online GmbH"
+  },
+  {
+   "count": 1,
+   "value": "Google LLC"
+  }
+ ],
+ "id": "oktopus-console-title",
+ "parent": "oktopus",
+ "group": "controller-markers",
+ "label": {
+  "ru": "Заголовок консоли Oktopus",
+  "en": "Oktopus console title",
+  "es": "Título de la consola Oktopus",
+  "zh": "Oktopus 控制台标题"
+ },
+ "source": {
+  "file": "FINGERPRINTS.md",
+  "anchor": "oktopus-dhonomos"
+ },
+ "denominator": null
+}

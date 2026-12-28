@@ -1345,5 +1345,17 @@
     "ru": "Изменение этого числа нельзя считать ростом. Shodan сопоставляет двузначное значение в запросе нестрого: другие значения дают от 12 до 48 тысяч совпадений, в основном в тех же странах.",
     "es": "No interprete los cambios de esta cifra como crecimiento. Shodan no trata el valor de dos dígitos de la consulta como un prefijo estricto: otros valores devuelven entre 12.000 y 48.000 coincidencias, en su mayoría en los mismos países.",
     "zh": "不应将该数值的变化视为增长。Shodan 不会把查询中的两位数值当作严格前缀匹配：换用其他数值也会返回 12,000 至 48,000 条匹配，且大多位于相同国家。"
+  },
+  "The query matches the icon of the Oktopus web console. The console sets its page title in the browser, so a title search finds only some copies. The matches do not show the version or how the server is configured.": {
+    "en": "The query matches the icon of the Oktopus web console. The console sets its page title in the browser, so a title search finds only some copies. The matches do not show the version or how the server is configured.",
+    "ru": "Запрос находит иконку веб-консоли Oktopus. Заголовок страницы консоль ставит уже в браузере, поэтому поиск по заголовку находит только часть копий. Версию и настройки сервера совпадения не показывают.",
+    "es": "La consulta busca el icono de la consola web de Oktopus. La consola fija el título de la página en el navegador, por lo que una búsqueda por título solo encuentra algunas copias. Las coincidencias no indican la versión ni la configuración del servidor.",
+    "zh": "该查询匹配 Oktopus Web 控制台的图标。控制台在浏览器中才设置页面标题，因此按标题搜索只能找到部分实例。匹配结果不显示版本或服务器配置。"
+  },
+  "The query looks for the default Digest realm of Dhonomos. The first collection, on 28 December 2026, returned no matches.": {
+    "en": "The query looks for the default Digest realm of Dhonomos. The first collection, on 28 December 2026, returned no matches.",
+    "ru": "Запрос ищет стандартный Digest realm сервера Dhonomos. Первый сбор, 28 декабря 2026 года, совпадений не дал.",
+    "es": "La consulta busca el realm Digest predeterminado de Dhonomos. La primera recopilación, del 28 de diciembre de 2026, no devolvió coincidencias.",
+    "zh": "该查询查找 Dhonomos 的默认 Digest realm。2026 年 12 月 28 日的首次采集没有匹配结果。"
   }
 }

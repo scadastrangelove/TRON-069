@@ -2612,6 +2612,42 @@
         "anchor": "kt-plain-401"
       },
       "overlap": "possible"
+    },
+    {
+      "id": "oktopus-console-title",
+      "parent": "oktopus",
+      "group": "controller-markers",
+      "query": "http.title:\"Oktopus | Controller\"",
+      "facets": "country:250,org:100,asn:100,port:100",
+      "label": {
+        "ru": "Заголовок консоли Oktopus",
+        "en": "Oktopus console title",
+        "es": "Título de la consola Oktopus",
+        "zh": "Oktopus 控制台标题"
+      },
+      "source": {
+        "file": "FINGERPRINTS.md",
+        "anchor": "oktopus-dhonomos"
+      },
+      "overlap": "possible"
+    },
+    {
+      "id": "oktopus-acs-server",
+      "parent": "oktopus",
+      "group": "controller-markers",
+      "query": "\"Server: Oktopus\"",
+      "facets": "country:250,org:100,asn:100,port:100",
+      "label": {
+        "ru": "Заголовок Server сервера ACS Oktopus",
+        "en": "Oktopus ACS Server header",
+        "es": "Cabecera Server del ACS Oktopus",
+        "zh": "Oktopus ACS 的 Server 响应头"
+      },
+      "source": {
+        "file": "FINGERPRINTS.md",
+        "anchor": "oktopus-dhonomos"
+      },
+      "overlap": "possible"
     }
   ]
 }

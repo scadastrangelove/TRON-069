@@ -1,0 +1,255 @@
+{
+ "dork": "\"HuaweiHomeGateway\" port:7548",
+ "total": 3488,
+ "taken": "2026-12-25T22:08:24+00:00",
+ "run_id": "f6f25d4d-5c71-4798-b2af-551fb2357f39",
+ "collection_status": "ok",
+ "requested_facets": "country:250,org:100,asn:100,port:100",
+ "facet_meta": {
+  "country": {
+   "values_returned": 9,
+   "covered": 3488,
+   "remainder": 0
+  },
+  "org": {
+   "values_returned": 31,
+   "covered": 3488,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 10,
+   "covered": 3488,
+   "remainder": 0
+  },
+  "port": {
+   "values_returned": 1,
+   "covered": 3488,
+   "remainder": 0
+  }
+ },
+ "countries": [
+  {
+   "count": 3461,
+   "value": "FR"
+  },
+  {
+   "count": 15,
+   "value": "DK"
+  },
+  {
+   "count": 5,
+   "value": "MX"
+  },
+  {
+   "count": 2,
+   "value": "VE"
+  },
+  {
+   "count": 1,
+   "value": "DE"
+  },
+  {
+   "count": 1,
+   "value": "ES"
+  },
+  {
+   "count": 1,
+   "value": "FI"
+  },
+  {
+   "count": 1,
+   "value": "GB"
+  },
+  {
+   "count": 1,
+   "value": "LT"
+  }
+ ],
+ "asn": [
+  {
+   "count": 3460,
+   "value": "as60032"
+  },
+  {
+   "count": 15,
+   "value": "as3292"
+  },
+  {
+   "count": 5,
+   "value": "as8151"
+  },
+  {
+   "count": 2,
+   "value": "as8048"
+  },
+  {
+   "count": 1,
+   "value": "as1257"
+  },
+  {
+   "count": 1,
+   "value": "as13285"
+  },
+  {
+   "count": 1,
+   "value": "as16509"
+  },
+  {
+   "count": 1,
+   "value": "as3320"
+  },
+  {
+   "count": 1,
+   "value": "as719"
+  },
+  {
+   "count": 1,
+   "value": "as8362"
+  }
+ ],
+ "ports": [
+  {
+   "count": 3488,
+   "value": 7548
+  }
+ ],
+ "orgs": [
+  {
+   "count": 2000,
+   "value": "Coriolis Telecom SAS"
+  },
+  {
+   "count": 237,
+   "value": "FTTH Customers - 18"
+  },
+  {
+   "count": 216,
+   "value": "FTTH Customers - 19"
+  },
+  {
+   "count": 191,
+   "value": "FTTH Customers - 20"
+  },
+  {
+   "count": 133,
+   "value": "FTTH Customers - 16"
+  },
+  {
+   "count": 124,
+   "value": "FTTH Customers - 17"
+  },
+  {
+   "count": 67,
+   "value": "FTTH Customers - 10"
+  },
+  {
+   "count": 64,
+   "value": "FTTH Customers - 09"
+  },
+  {
+   "count": 57,
+   "value": "FTTH Customers - 12"
+  },
+  {
+   "count": 55,
+   "value": "FTTH Customers - 11"
+  },
+  {
+   "count": 47,
+   "value": "FTTH Customers - 01"
+  },
+  {
+   "count": 46,
+   "value": "FTTH Customers - 04"
+  },
+  {
+   "count": 44,
+   "value": "FTTH Customers - 05"
+  },
+  {
+   "count": 36,
+   "value": "FTTH Customers - 03"
+  },
+  {
+   "count": 34,
+   "value": "FTTH Customers - 02"
+  },
+  {
+   "count": 34,
+   "value": "FTTH Customers - 06"
+  },
+  {
+   "count": 34,
+   "value": "FTTH Customers - 08"
+  },
+  {
+   "count": 27,
+   "value": "FTTH Customers - 07"
+  },
+  {
+   "count": 14,
+   "value": "FTTH Customers - 13"
+  },
+  {
+   "count": 11,
+   "value": "TDC Holding A/S"
+  },
+  {
+   "count": 3,
+   "value": "Gestión de direccionamiento UniNet"
+  },
+  {
+   "count": 3,
+   "value": "TDC BB-ADSL users"
+  },
+  {
+   "count": 2,
+   "value": "CANTV Servicios, Venezuela"
+  },
+  {
+   "count": 2,
+   "value": "Uninet S.A. de C.V."
+  },
+  {
+   "count": 1,
+   "value": "ADSL customers"
+  },
+  {
+   "count": 1,
+   "value": "Amazon Data Services Spain"
+  },
+  {
+   "count": 1,
+   "value": "Customer Dynamic IPs"
+  },
+  {
+   "count": 1,
+   "value": "Elisa Oyj"
+  },
+  {
+   "count": 1,
+   "value": "Mobile Services Lithuania"
+  },
+  {
+   "count": 1,
+   "value": "TDC IP telephony users"
+  },
+  {
+   "count": 1,
+   "value": "Telekom Deutschland GmbH"
+  }
+ ],
+ "id": "huawei-port-7548",
+ "parent": "huaweihomegateway",
+ "group": "huawei-ports",
+ "label": {
+  "ru": "CR-порт 7548",
+  "en": "CR port 7548",
+  "es": "Puerto CR 7548",
+  "zh": "CR 端口 7548"
+ },
+ "source": {
+  "file": "DEANON-HUAWEI-CR.md"
+ },
+ "denominator": null
+}

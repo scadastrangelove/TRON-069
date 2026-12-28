@@ -1,0 +1,68 @@
+{
+ "dork": "\"Server: Oktopus\"",
+ "total": 1,
+ "taken": "2026-12-28T14:47:15+00:00",
+ "run_id": "83365c07-8e5c-4418-aa39-fb8ce02ac43d",
+ "collection_status": "ok",
+ "requested_facets": "country:250,org:100,asn:100,port:100",
+ "facet_meta": {
+  "country": {
+   "values_returned": 1,
+   "covered": 1,
+   "remainder": 0
+  },
+  "org": {
+   "values_returned": 1,
+   "covered": 1,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 1,
+   "covered": 1,
+   "remainder": 0
+  },
+  "port": {
+   "values_returned": 1,
+   "covered": 1,
+   "remainder": 0
+  }
+ },
+ "countries": [
+  {
+   "count": 1,
+   "value": "US"
+  }
+ ],
+ "asn": [
+  {
+   "count": 1,
+   "value": "as54853"
+  }
+ ],
+ "ports": [
+  {
+   "count": 1,
+   "value": 7547
+  }
+ ],
+ "orgs": [
+  {
+   "count": 1,
+   "value": "Impact Internet"
+  }
+ ],
+ "id": "oktopus-acs-server",
+ "parent": "oktopus",
+ "group": "controller-markers",
+ "label": {
+  "ru": "Заголовок Server сервера ACS Oktopus",
+  "en": "Oktopus ACS Server header",
+  "es": "Cabecera Server del ACS Oktopus",
+  "zh": "Oktopus ACS 的 Server 响应头"
+ },
+ "source": {
+  "file": "FINGERPRINTS.md",
+  "anchor": "oktopus-dhonomos"
+ },
+ "denominator": null
+}

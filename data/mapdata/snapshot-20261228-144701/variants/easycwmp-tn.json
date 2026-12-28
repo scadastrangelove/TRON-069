@@ -1,0 +1,79 @@
+{
+ "dork": "\"realm@easycwmp\" country:TN",
+ "total": 15302,
+ "taken": "2026-12-25T22:08:49+00:00",
+ "run_id": "f6f25d4d-5c71-4798-b2af-551fb2357f39",
+ "collection_status": "ok",
+ "requested_facets": "country:250,org:100,asn:100,port:100",
+ "facet_meta": {
+  "country": {
+   "values_returned": 1,
+   "covered": 15302,
+   "remainder": 0
+  },
+  "org": {
+   "values_returned": 3,
+   "covered": 15302,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 2,
+   "covered": 15302,
+   "remainder": 0
+  },
+  "port": {
+   "values_returned": 1,
+   "covered": 15302,
+   "remainder": 0
+  }
+ },
+ "countries": [
+  {
+   "count": 15302,
+   "value": "TN"
+  }
+ ],
+ "asn": [
+  {
+   "count": 15295,
+   "value": "as37492"
+  },
+  {
+   "count": 7,
+   "value": "as327934"
+  }
+ ],
+ "ports": [
+  {
+   "count": 15302,
+   "value": 7547
+  }
+ ],
+ "orgs": [
+  {
+   "count": 9962,
+   "value": "Orange Tunisie - Orange Tunisie"
+  },
+  {
+   "count": 5338,
+   "value": "ATI - Agence Tunisienne Internet"
+  },
+  {
+   "count": 2,
+   "value": "NATIONALE DES TELECOMMUNICATIONS (Tunisie Telecom) - SOCIETE NATIONALE DES TELECOMMUNICATIONS (Tunisie Telecom)"
+  }
+ ],
+ "id": "easycwmp-tn",
+ "parent": "easycwmp-vanilla",
+ "group": "easycwmp",
+ "label": {
+  "ru": "Тунис",
+  "en": "Tunisia",
+  "es": "Túnez",
+  "zh": "突尼斯"
+ },
+ "source": {
+  "file": "NOTES.md"
+ },
+ "denominator": null
+}

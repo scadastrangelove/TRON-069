@@ -1,0 +1,48 @@
+{
+ "dork": "\"tr069 http server\" -\"Content-Length: 15\"",
+ "total": 0,
+ "taken": "2026-12-26T00:57:43+00:00",
+ "run_id": "164334b0-6e5b-4370-958f-0faa096ee888",
+ "collection_status": "ok",
+ "requested_facets": "country:250,org:100,asn:100,port:100",
+ "facet_meta": {
+  "country": {
+   "values_returned": 0,
+   "covered": 0,
+   "remainder": 0
+  },
+  "org": {
+   "values_returned": 0,
+   "covered": 0,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 0,
+   "covered": 0,
+   "remainder": 0
+  },
+  "port": {
+   "values_returned": 0,
+   "covered": 0,
+   "remainder": 0
+  }
+ },
+ "countries": [],
+ "asn": [],
+ "ports": [],
+ "orgs": [],
+ "id": "tr069-http-server-other-length",
+ "parent": "tr069-http-server",
+ "group": "response-forms",
+ "label": {
+  "ru": "tr069 http server · другая длина тела",
+  "en": "tr069 http server · any other length",
+  "es": "tr069 http server · otra longitud",
+  "zh": "tr069 http server · 其他正文长度"
+ },
+ "source": {
+  "file": "FINGERPRINTS.md",
+  "anchor": "tplink-reply-uniformity"
+ },
+ "denominator": null
+}

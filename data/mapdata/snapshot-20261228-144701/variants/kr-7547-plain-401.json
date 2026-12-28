@@ -1,0 +1,128 @@
+{
+ "dork": "port:7547 country:KR \"HTTP/1.1 401\" \"Content-length: 0\" -\"WWW-Authenticate\"",
+ "total": 2538172,
+ "taken": "2026-12-26T00:57:48+00:00",
+ "run_id": "164334b0-6e5b-4370-958f-0faa096ee888",
+ "collection_status": "ok",
+ "requested_facets": "country:250,org:100,asn:100,port:100",
+ "facet_meta": {
+  "country": {
+   "values_returned": 1,
+   "covered": 2538172,
+   "remainder": 0
+  },
+  "org": {
+   "values_returned": 6,
+   "covered": 2538172,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 11,
+   "covered": 2538172,
+   "remainder": 0
+  },
+  "port": {
+   "values_returned": 1,
+   "covered": 2538172,
+   "remainder": 0
+  }
+ },
+ "countries": [
+  {
+   "count": 2538172,
+   "value": "KR"
+  }
+ ],
+ "asn": [
+  {
+   "count": 2538139,
+   "value": "as4766"
+  },
+  {
+   "count": 18,
+   "value": "as9318"
+  },
+  {
+   "count": 5,
+   "value": "as7562"
+  },
+  {
+   "count": 3,
+   "value": "as9981"
+  },
+  {
+   "count": 1,
+   "value": "as10054"
+  },
+  {
+   "count": 1,
+   "value": "as10175"
+  },
+  {
+   "count": 1,
+   "value": "as17854"
+  },
+  {
+   "count": 1,
+   "value": "as17864"
+  },
+  {
+   "count": 1,
+   "value": "as45374"
+  },
+  {
+   "count": 1,
+   "value": "as9319"
+  },
+  {
+   "count": 1,
+   "value": "as9756"
+  }
+ ],
+ "ports": [
+  {
+   "count": 2538172,
+   "value": 7547
+  }
+ ],
+ "orgs": [
+  {
+   "count": 2538139,
+   "value": "Korea Telecom"
+  },
+  {
+   "count": 21,
+   "value": "SK Broadband Co Ltd"
+  },
+  {
+   "count": 6,
+   "value": "kt HCN Co.,Ltd."
+  },
+  {
+   "count": 4,
+   "value": "LG DACOM Corporation"
+  },
+  {
+   "count": 1,
+   "value": "CMB Kwangju Broadcasting"
+  },
+  {
+   "count": 1,
+   "value": "SEJONG NETWORKS"
+  }
+ ],
+ "id": "kr-7547-plain-401",
+ "parent": "kt-cems",
+ "group": "response-forms",
+ "label": {
+  "ru": "Отдельный корейский класс · 401 без запроса аутентификации · протокол не подтверждён",
+  "en": "Separate Korean class · 401 without a challenge · protocol not confirmed",
+  "es": "Clase coreana aparte · 401 sin desafío · protocolo no confirmado",
+  "zh": "韩国独立类别 · 401 无认证质询 · 协议未确认"
+ },
+ "source": {
+  "file": "FINGERPRINTS.md",
+  "anchor": "kt-plain-401"
+ },
+ "denominator": null
+}

@@ -2084,7 +2084,7 @@ function renderLinesTable(){
    <td style="display:flex;align-items:center;gap:8px"><i style="width:9px;height:9px;border-radius:3px;background:${lineColor(s)};flex:none"></i>${esc(DATA.lines[s].name)} ${serviceBadge(s)} ${queryBadges(s)}</td>
    <td class="vendorcell"><span class="badge ${b}">${{proven:t("b_proven"),hypothesis:t("b_hyp"),anonymous:t("b_anon"),class:t("b_class")}[b]}</span> ${esc(loc(M.vendor||"—"))}</td>
    <td class="num">${fmtF(DATA.lines[s].collection_status==="ok"?l.total:null)}</td><td class="num" style="color:var(--faint)">${fmtF(DATA.lines[s].total)}</td>
-   <td class="vendorcell">${esc(top)}</td></tr>`;
+   <td class="vendorcell">${esc(top||"—")}</td></tr>`;
  }).join("");
  tb.querySelectorAll("tr").forEach(tr=>tr.onclick=e=>{
   const s=tr.dataset.slug;
@@ -2449,7 +2449,7 @@ function renderRegistry(){
   const top=Object.entries(L.countries).sort((a,b)=>b[1]-a[1]).slice(0,2).map(([cc,n])=>ccName(cc)).join(", ");
   return`<tr tabindex="0" data-slug="${esc(s)}" style="${sel?"background:#f0ecfd":""}"><td>${esc(L.name)} ${serviceBadge(s)} ${queryBadges(s)}</td>
   <td class="vendorcell"><span class="badge ${b}">${{proven:t("b_proven"),hypothesis:t("b_hyp"),anonymous:t("b_anon"),class:t("b_class")}[b]}</span> ${esc(loc(M.vendor||"—"))}</td>
-  <td class="num">${fmtF(L.total)}</td><td class="vendorcell">${esc(top)} · ${t("countries_count",Object.keys(L.countries).length)}</td>
+  <td class="num">${fmtF(L.total)}</td><td class="vendorcell">${esc(top||"—")} · ${t("countries_count",Object.keys(L.countries).length)}</td>
   <td><button class="show">${sel?t("deselect"):t("select")}</button> <a class="shodanlink" target="_blank" rel="noopener" href="https://www.shodan.io/search?query=${encodeURIComponent(L.dork)}">↗ shodan</a></td></tr>`;
  }).join("");
  $$("#regBody tr[data-slug]").forEach(tr=>{

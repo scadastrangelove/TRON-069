@@ -1,0 +1,95 @@
+{
+ "dork": "\"TR069 client TCP connection request Server\" country:SG port:1027",
+ "total": 4507,
+ "taken": "2026-12-25T22:09:34+00:00",
+ "run_id": "f6f25d4d-5c71-4798-b2af-551fb2357f39",
+ "collection_status": "ok",
+ "requested_facets": "country:250,org:100,asn:100,port:100",
+ "facet_meta": {
+  "country": {
+   "values_returned": 1,
+   "covered": 4507,
+   "remainder": 0
+  },
+  "org": {
+   "values_returned": 6,
+   "covered": 4507,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 3,
+   "covered": 4507,
+   "remainder": 0
+  },
+  "port": {
+   "values_returned": 1,
+   "covered": 4507,
+   "remainder": 0
+  }
+ },
+ "countries": [
+  {
+   "count": 4507,
+   "value": "SG"
+  }
+ ],
+ "asn": [
+  {
+   "count": 4274,
+   "value": "as9506"
+  },
+  {
+   "count": 227,
+   "value": "as3758"
+  },
+  {
+   "count": 6,
+   "value": "as135600"
+  }
+ ],
+ "ports": [
+  {
+   "count": 4507,
+   "value": 1027
+  }
+ ],
+ "orgs": [
+  {
+   "count": 3972,
+   "value": "SingNET Broadband"
+  },
+  {
+   "count": 349,
+   "value": "SINGTEL BUSINESS INTERNET"
+  },
+  {
+   "count": 163,
+   "value": "SingNet Pte Ltd"
+  },
+  {
+   "count": 17,
+   "value": "Singapore Telecommunications Ltd, Magix Services"
+  },
+  {
+   "count": 5,
+   "value": "Whiz Communications Pte Ltd"
+  },
+  {
+   "count": 1,
+   "value": "Cogent Communications, LLC"
+  }
+ ],
+ "id": "tr069-singtel-port-1027",
+ "parent": "tr069-client",
+ "group": "writeup-followups",
+ "label": {
+  "ru": "TR069 Client · Singtel / SG · 1027",
+  "en": "TR069 Client · Singtel / SG · 1027",
+  "es": "TR069 Client · Singtel / SG · 1027",
+  "zh": "TR069 Client · Singtel / SG · 1027"
+ },
+ "source": {
+  "file": "DEANON-TR069CLIENT.md"
+ },
+ "denominator": null
+}

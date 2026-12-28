@@ -1,0 +1,45 @@
+{
+ "dork": "port:7547 \"algorithm=\\\"MD5\\\",qop=\\\"auth\\\"\" \"nonce=\\\"17\" country:PR",
+ "total": 3166,
+ "taken": "2026-12-25T21:55:59+00:00",
+ "run_id": "f6f25d4d-5c71-4798-b2af-551fb2357f39",
+ "collection_status": "ok",
+ "requested_facets": "org:100,asn:100",
+ "facet_meta": {
+  "org": {
+   "values_returned": 2,
+   "covered": 3166,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 2,
+   "covered": 3166,
+   "remainder": 0
+  }
+ },
+ "countries": [],
+ "asn": [
+  {
+   "count": 3158,
+   "value": "as14638"
+  },
+  {
+   "count": 8,
+   "value": "as22581"
+  }
+ ],
+ "ports": [],
+ "orgs": [
+  {
+   "count": 3156,
+   "value": "Liberty Communications of Puerto Rico LLC"
+  },
+  {
+   "count": 10,
+   "value": "Broadband VI, LLC"
+  }
+ ],
+ "line": "decimal-nonce class",
+ "line_id": "decimal-nonce-class",
+ "cc": "PR"
+}

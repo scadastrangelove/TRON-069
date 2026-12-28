@@ -1,0 +1,53 @@
+{
+ "dork": "\"authenticate@cwmp\" country:CH",
+ "total": 2153,
+ "taken": "2026-12-25T21:17:23+00:00",
+ "run_id": "f6f25d4d-5c71-4798-b2af-551fb2357f39",
+ "collection_status": "ok",
+ "requested_facets": "org:100,asn:100",
+ "facet_meta": {
+  "org": {
+   "values_returned": 5,
+   "covered": 2153,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 1,
+   "covered": 2153,
+   "remainder": 0
+  }
+ },
+ "countries": [],
+ "asn": [
+  {
+   "count": 2153,
+   "value": "as3303"
+  }
+ ],
+ "ports": [],
+ "orgs": [
+  {
+   "count": 1013,
+   "value": "Bluewin is an LIR and ISP in Switzerland."
+  },
+  {
+   "count": 406,
+   "value": "Swisscom (Schweiz) AG is an LIR and ISP in Switzerland."
+  },
+  {
+   "count": 370,
+   "value": "Swisscom (Schweiz) AG"
+  },
+  {
+   "count": 223,
+   "value": "Swisscom (Schweiz) AG is an internet service provider in CH."
+  },
+  {
+   "count": 141,
+   "value": "Swisscom AG is a full service provider in CH"
+  }
+ ],
+ "line": "icwmp (iopsys)",
+ "line_id": "icwmp-iopsys",
+ "cc": "CH"
+}

@@ -1,0 +1,147 @@
+{
+ "dork": "\"HuaweiHomeGateway\" port:7548 country:FR",
+ "total": 3461,
+ "taken": "2026-12-25T22:08:26+00:00",
+ "run_id": "f6f25d4d-5c71-4798-b2af-551fb2357f39",
+ "collection_status": "ok",
+ "requested_facets": "country:250,org:100,asn:100,port:100",
+ "facet_meta": {
+  "country": {
+   "values_returned": 1,
+   "covered": 3461,
+   "remainder": 0
+  },
+  "org": {
+   "values_returned": 20,
+   "covered": 3461,
+   "remainder": 0
+  },
+  "asn": {
+   "values_returned": 2,
+   "covered": 3461,
+   "remainder": 0
+  },
+  "port": {
+   "values_returned": 1,
+   "covered": 3461,
+   "remainder": 0
+  }
+ },
+ "countries": [
+  {
+   "count": 3461,
+   "value": "FR"
+  }
+ ],
+ "asn": [
+  {
+   "count": 3460,
+   "value": "as60032"
+  },
+  {
+   "count": 1,
+   "value": "as8362"
+  }
+ ],
+ "ports": [
+  {
+   "count": 3461,
+   "value": 7548
+  }
+ ],
+ "orgs": [
+  {
+   "count": 2000,
+   "value": "Coriolis Telecom SAS"
+  },
+  {
+   "count": 237,
+   "value": "FTTH Customers - 18"
+  },
+  {
+   "count": 216,
+   "value": "FTTH Customers - 19"
+  },
+  {
+   "count": 191,
+   "value": "FTTH Customers - 20"
+  },
+  {
+   "count": 133,
+   "value": "FTTH Customers - 16"
+  },
+  {
+   "count": 124,
+   "value": "FTTH Customers - 17"
+  },
+  {
+   "count": 67,
+   "value": "FTTH Customers - 10"
+  },
+  {
+   "count": 64,
+   "value": "FTTH Customers - 09"
+  },
+  {
+   "count": 57,
+   "value": "FTTH Customers - 12"
+  },
+  {
+   "count": 55,
+   "value": "FTTH Customers - 11"
+  },
+  {
+   "count": 47,
+   "value": "FTTH Customers - 01"
+  },
+  {
+   "count": 46,
+   "value": "FTTH Customers - 04"
+  },
+  {
+   "count": 44,
+   "value": "FTTH Customers - 05"
+  },
+  {
+   "count": 36,
+   "value": "FTTH Customers - 03"
+  },
+  {
+   "count": 34,
+   "value": "FTTH Customers - 02"
+  },
+  {
+   "count": 34,
+   "value": "FTTH Customers - 06"
+  },
+  {
+   "count": 34,
+   "value": "FTTH Customers - 08"
+  },
+  {
+   "count": 27,
+   "value": "FTTH Customers - 07"
+  },
+  {
+   "count": 14,
+   "value": "FTTH Customers - 13"
+  },
+  {
+   "count": 1,
+   "value": "ADSL customers"
+  }
+ ],
+ "id": "huawei-port-7548-fr",
+ "parent": "huaweihomegateway",
+ "group": "huawei-ports",
+ "label": {
+  "ru": "CR-порт 7548 · FR",
+  "en": "CR port 7548 · FR",
+  "es": "Puerto CR 7548 · FR",
+  "zh": "CR 端口 7548 · FR"
+ },
+ "source": {
+  "file": "DEANON-HUAWEI-CR.md"
+ },
+ "denominator": null
+}
