@@ -6,12 +6,13 @@ import vm from 'node:vm';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
+import { readAtlasData } from './atlas-data.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const target = process.argv[2] || 'atlas/tr-atlas.html';
 const html = fs.readFileSync(path.join(root, target), 'utf8');
 const source = html.match(/<script>([\s\S]*?)<\/script>/)[1];
-const data = JSON.parse(source.match(/^const DATA = (.*);$/m)[1]);
+const data = readAtlasData(path.join(root, target));
 const operatorFixture = JSON.parse(fs.readFileSync(path.join(root,'data/mapdata',`snapshot-${data.snapshot}`,'org-drill','igdauthentication--US.json'),'utf8'));
 const blueStreamCount = operatorFixture.orgs.find(org=>org.value==='Blue Stream').count;
 function sourceOrgTotal(cc, labels) {
@@ -545,8 +546,10 @@ test('json-export', 'JSON export creates a nonempty downloadable blob', () => {
   return expect(c.sandbox.download.name==='tron-069-slice.json'&&c.sandbox.download.blob.size>0,'JSON blob generated');
 });
 test('snapshot-only-fetch', 'Only the selected same-origin archive can be fetched at runtime', () => {
-  const external=/<script\b[^>]*\bsrc=|new\s+(?:XMLHttpRequest|WebSocket)\s*\(/.test(html);
-  expect(!external,'No external scripts, XHR or WebSocket');
+  const scripts=[...html.matchAll(/<script\b[^>]*\bsrc="([^"]*)"/g)].map(match=>match[1]);
+  expect(scripts.every(src=>/^atlas\/data\/part-\d+\.js\?v=[0-9a-f]{12}$/.test(src)),'Only the atlas data files may be loaded as scripts');
+  expect(scripts.length>0===(target==='index.html'),'Only the public page loads separate data files');
+  expect(!/new\s+(?:XMLHttpRequest|WebSocket)\s*\(/.test(html),'No XHR or WebSocket');
   expect((source.match(/\bfetch\s*\(/g)||[]).length===1&&source.includes('fetch(snapshotURL(id)'), 'Unexpected fetch outside snapshot loader');
   return 'One allowlisted snapshot request; the embedded date needs no network';
 });

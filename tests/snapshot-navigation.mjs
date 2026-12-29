@@ -3,9 +3,10 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import vm from 'node:vm';
-const html=fs.readFileSync(new URL('../index.html',import.meta.url),'utf8');
+import {fileURLToPath} from 'node:url';
+import {readAtlasData} from './atlas-data.mjs';
 const template=fs.readFileSync(new URL('../atlas/map-template.html',import.meta.url),'utf8');
-const embedded=JSON.parse(html.match(/^const DATA = (.*);$/m)[1]);
+const embedded=readAtlasData(fileURLToPath(new URL('../index.html',import.meta.url)));
 const loader=template.split('/* SNAPSHOT LOADER */')[1].split('/* SNAPSHOT LOADER END */')[0];
 const old=JSON.parse(fs.readFileSync(new URL('../atlas/snapshots/20261010-102121.json',import.meta.url),'utf8'));
 function setup(response={ok:true,json:async()=>structuredClone(old)},pathname='/TRON-069/index.html'){

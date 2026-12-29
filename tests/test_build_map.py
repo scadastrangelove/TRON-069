@@ -1,9 +1,11 @@
 """Offline build regression checks. Never runs the Shodan collector."""
 import copy
 import csv
+from html import unescape
 import importlib.util
 import json
 from pathlib import Path
+import re
 import shutil
 import subprocess
 import tempfile
@@ -33,13 +35,63 @@ class BuildTests(unittest.TestCase):
     def test_reproducible_from_unrelated_working_directory(self):
         subprocess.run(['python3', str(ROOT/'tools/build-map.py'), '--output-dir', str(self.root)],
                        cwd=self.root, check=True, capture_output=True)
-        expected = (ROOT/'index.html').read_bytes()
-        self.assertEqual((self.root/'index.html').read_bytes(), expected)
-        self.assertEqual((self.root/'atlas/tr-atlas.html').read_bytes(), expected)
-        self.assertEqual((ROOT/'atlas/tr-atlas.html').read_bytes(), expected)
+        generated = ['index.html', 'atlas/tr-atlas.html', 'sitemap.xml']
+        generated += [str(path.relative_to(ROOT)) for path in sorted((ROOT/'atlas/data').glob('*'))]
+        generated += [str(path.relative_to(ROOT)) for path in sorted((ROOT/'publications').glob('news-*.html'))]
+        for name in generated:
+            self.assertEqual((self.root/name).read_bytes(), (ROOT/name).read_bytes(), name)
+        for folder, pattern in (('atlas/data', '*'), ('publications', '*.html')):
+            self.assertEqual({p.name for p in (self.root/folder).glob(pattern)}, {p.name for p in (ROOT/folder).glob(pattern)})
         self.assertEqual((self.root/'WANTED.md').read_bytes(), (ROOT/'WANTED.md').read_bytes())
         self.assertEqual((self.root/'ATTRIBUTIONS.md').read_bytes(), (ROOT/'ATTRIBUTIONS.md').read_bytes())
         self.assertEqual((self.root/'SPECIMENS.md').read_bytes(), (ROOT/'SPECIMENS.md').read_bytes())
+
+    def test_data_files_split_without_loss_or_partial_items(self):
+        import site_pages
+        data = {'a': 1, 'big': {str(n): 'x'*40 for n in range(20)}, 'b': [1, 2]}
+        parts = site_pages.data_parts(data, limit=200)
+        joined = {}
+        for part in parts:
+            self.assertLessEqual(len(site_pages.js_json(part).encode()), 220)
+            for key, value in part.items():
+                joined[key] = {**joined[key], **value} if key in joined else value
+        self.assertEqual(json.dumps(joined), json.dumps(data))
+        for invalid in ({'list': ['x'*300]}, {'big': {'one': 'x'*300}}):
+            with self.assertRaisesRegex(ValueError, 'too large'):
+                site_pages.data_parts(invalid, limit=200)
+
+    def test_public_pages_are_described_linked_and_listed(self):
+        from publications import BASE, LANGS, news_file, news_pages
+        sitemap = (ROOT/'sitemap.xml').read_text(encoding='utf-8')
+        listed = set(re.findall('<loc>([^<]+)</loc>', sitemap))
+        files = {BASE+'publications/'+path.name for path in (ROOT/'publications').glob('*.html')}
+        self.assertEqual(listed, files | {BASE})
+        titles, descriptions = {}, {}
+        for path in sorted((ROOT/'publications').glob('*.html')):
+            text = path.read_text(encoding='utf-8')
+            url = BASE+'publications/'+path.name
+            self.assertIn(f'<link rel="canonical" href="{url}">', text)
+            title = re.search('<title>(.*?)</title>', text)[1]
+            description = re.search('<meta name="description" content="([^"]*)">', text)[1]
+            self.assertGreaterEqual(len(description), 40, path.name)
+            self.assertLessEqual(len(unescape(description)), 160, path.name)
+            self.assertNotIn(title, titles, path.name)
+            self.assertNotIn(description, descriptions, path.name)
+            titles[title] = descriptions[description] = path.name
+            for target in re.findall('hreflang="[^"]+" href="([^"]+)"', text):
+                self.assertIn(target, files)
+                self.assertIn(f'hreflang="{re.search("<html lang=.(..).", text)[1]}" href="{url}"',
+                              (ROOT/'publications'/target.rsplit('/', 1)[1]).read_text(encoding='utf-8'))
+            for block in re.findall('<script type="application/ld\\+json">(.*?)</script>', text):
+                self.assertEqual(json.loads(block)['mainEntityOfPage'], url)
+        news = builder.read_news()
+        own = news_pages(news)
+        self.assertTrue(own)
+        for lang in LANGS:
+            feed = (ROOT/f'publications/news-{lang}.html').read_text(encoding='utf-8')
+            for item in news:
+                self.assertIn(f'<article id="{item["id"]}">', feed)
+                self.assertEqual(f'href="{news_file(item["id"], lang)}"' in feed, item['id'] in own)
 
     def test_attribution_evidence_is_pinned_validated_and_editorial(self):
         import attribution

@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ru">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -8,6 +8,10 @@
 <link rel="canonical" href="https://scadastrangelove.github.io/TRON-069/">
 <title>TRON-069 by SCADA StrangeLove — A Global TR-069 Atlas</title>
 <meta name="description" content="TRON-069 by SCADA StrangeLove: a global atlas of TR-069/CWMP signatures, countries and operators built from dated Shodan aggregates.">
+<meta property="og:site_name" content="TRON-069"><meta property="og:type" content="website"><meta property="og:url" content="https://scadastrangelove.github.io/TRON-069/">
+<meta property="og:title" content="TRON-069 by SCADA StrangeLove — A Global TR-069 Atlas"><meta property="og:description" content="TRON-069 by SCADA StrangeLove: a global atlas of TR-069/CWMP signatures, countries and operators built from dated Shodan aggregates.">
+<noscript><style>#tab-news{display:block!important}#newsFilters,#newsBack,#facetsRow{display:none!important}</style></noscript>
+<!--__JSON_LD__-->
 <style>
 :root{
  --bg:#f4f7fc; --surface:#ffffff; --ink:#22334e; --ink2:#42557a; --muted:#66799b;
@@ -331,6 +335,7 @@ td.num,th.num{text-align:right;font-family:ui-monospace,monospace;font-size:11px
 .index-comparison small{font-size:10px;font-weight:400;color:var(--muted)}
 footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:#9daac2;font:10px ui-monospace,monospace;padding:22px 2px}
 footer b{font-weight:400;padding:0 8px;opacity:.5}
+footer .feeds a+a{margin-left:8px}
 
 /* ── ⌘K ─────────────────────────────────── */
 .kk-overlay{position:fixed;inset:0;z-index:100;background:rgba(26,38,66,.34);backdrop-filter:blur(3px);display:flex;justify-content:center;padding-top:12vh}
@@ -389,6 +394,7 @@ dialog b{color:var(--ink)}
 .news-tag{padding:4px 7px;border-radius:6px;background:var(--accent-soft);color:var(--accent)}
 .news-pin{color:var(--accent);font-weight:700}
 .news-card h3{font-size:17px;line-height:1.35;margin:0 0 10px;letter-spacing:-.3px}
+.news-card h3 a{color:inherit;text-decoration:none}.news-card h3 a:hover,.news-card h3 a:focus-visible{text-decoration:underline}
 .news-card p{font-size:12px;line-height:1.8;color:var(--muted);margin:0;max-width:850px}
 .news-card p+p{margin-top:12px}
 .news-links{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:14px;font-size:12px;color:var(--accent)}
@@ -678,10 +684,10 @@ dialog b{color:var(--ink)}
   <button class="fbtn" aria-haspopup="listbox" aria-expanded="false"><span><span class="flabel" data-i18n="f_lines">Линейки</span><span class="fval" id="fv-lines"></span></span></button>
  </div>
  <div class="facet" id="facet-geo">
-  <button class="fbtn" aria-haspopup="listbox" aria-expanded="false"><span><span class="flabel" data-i18n="f_geo">География</span><span class="fval" id="fv-geo">Весь мир</span></span></button>
+  <button class="fbtn" aria-haspopup="listbox" aria-expanded="false"><span><span class="flabel" data-i18n="f_geo">География</span><span class="fval" id="fv-geo">Whole world</span></span></button>
  </div>
  <div class="facet" id="facet-org">
-  <button class="fbtn" aria-haspopup="listbox" aria-expanded="false"><span><span class="flabel" data-i18n="f_org">Операторы · собранные срезы</span><span class="fval" id="fv-org">Все</span></span></button>
+  <button class="fbtn" aria-haspopup="listbox" aria-expanded="false"><span><span class="flabel" data-i18n="f_org">Операторы · собранные срезы</span><span class="fval" id="fv-org">All</span></span></button>
  </div>
  <div class="segmented" role="group" aria-label="Режим карты" data-i18n-aria="map_mode" id="modeSeg">
   <button class="active" data-mode="clouds">◌ <span data-i18n="m_clouds">Облака</span></button>
@@ -709,7 +715,7 @@ dialog b{color:var(--ink)}
  <div id="infrastructureControls" class="management-controls" hidden><label><span data-i18n="mgmt_query"></span><select id="infrastructureQuery" class="service-select"></select></label><p class="note" data-i18n="mgmt_scope"></p></div>
  <div class="mapcard" id="mapcard">
   <div class="maphead">
-   <div><div class="eyebrow" id="mapEyebrow">GLOBAL OVERVIEW</div><h2 id="mapTitle">География компонентов</h2></div>
+   <div><div class="eyebrow" id="mapEyebrow">GLOBAL OVERVIEW</div><h2 id="mapTitle">Component geography</h2></div>
    <div style="display:flex;gap:12px;align-items:center">
     <span class="maphint" id="mapHint"></span>
     <button class="iconbtn" id="fitBtn" title="Вписать срез" data-i18n-title="zoom_fit">⤢</button>
@@ -894,7 +900,7 @@ dialog b{color:var(--ink)}
  <div class="news-grid" id="newsGrid"></div>
 </section>
 
-<footer><a id="readerNews" href="https://scadastrangelove.github.io/TRON-069/publications/news-en.html" data-i18n="news_title">TR-069 news</a><a id="readerReports" href="https://scadastrangelove.github.io/TRON-069/publications/index.html" data-i18n="news_kind_disclosure">TR-069 public disclosures</a><span>TRON-069 by SCADA StrangeLove <b>·</b> <span data-i18n="footer_l">локальный исследовательский срез</span></span><span><span data-i18n="footer_r">пассивные агрегаты Shodan · без запросов к устройствам · OFFLINE READY</span></span></footer>
+<footer><a id="readerNews" href="https://scadastrangelove.github.io/TRON-069/publications/news-en.html" data-i18n="news_title">TR-069 news</a><a id="readerReports" href="https://scadastrangelove.github.io/TRON-069/publications/index.html" data-i18n="news_kind_disclosure">TR-069 public disclosures</a><span class="feeds"><a lang="en" href="https://scadastrangelove.github.io/TRON-069/publications/news-en.html">News</a><a lang="ru" href="https://scadastrangelove.github.io/TRON-069/publications/news-ru.html">Новости</a><a lang="es" href="https://scadastrangelove.github.io/TRON-069/publications/news-es.html">Noticias</a><a lang="zh" href="https://scadastrangelove.github.io/TRON-069/publications/news-zh.html">新闻</a></span><span>TRON-069 by SCADA StrangeLove <b>·</b> <span data-i18n="footer_l">локальный исследовательский срез</span></span><span><span data-i18n="footer_r">пассивные агрегаты Shodan · без запросов к устройствам · OFFLINE READY</span></span></footer>
 </main>
 
 <dialog id="aboutDlg"><button class="iconbtn" id="aboutX" data-i18n-aria="close" style="position:absolute;top:12px;right:12px">×</button>
@@ -912,6 +918,7 @@ dialog b{color:var(--ink)}
 </div>
 <div class="toast" id="toast" hidden></div>
 
+<!--__DATA_SCRIPTS__-->
 <script>
 (async function(){
 /* ══ i18n ══ */
@@ -1187,7 +1194,7 @@ function setLang(l){
  closePanel();LANG=Object.hasOwn(I18N,l)?l:"en";
  try{DNcur=new Intl.DisplayNames([LANG==="zh"?"zh-Hans":LANG],{type:"region"});}catch(e){DNcur=null;}
  try{localStorage.setItem("atlas-lang",LANG);}catch(e){}
- document.title="TRON-069 by SCADA StrangeLove — "+t("title_def");
+ document.title="TRON-069 by SCADA StrangeLove — "+t("page_title");
  const p=new URLSearchParams(location.hash.slice(1)); p.set("lang",LANG);
  history.replaceState(null,"","#"+p.toString());
  applyStaticI18N(); $$(".langbtn").forEach(b=>b.classList.toggle("on",b.dataset.lang===LANG));
@@ -1202,11 +1209,24 @@ function applyStaticI18N(){
  $$("[data-i18n-aria]").forEach(el=>el.setAttribute("aria-label",t(el.dataset.i18nAria)));
 }
 
-document.title = "TRON-069 by SCADA StrangeLove — " + t("title_def");
+document.title = "TRON-069 by SCADA StrangeLove — " + t("page_title");
 
 "use strict";
 /* ════════ TRON-069 v3 — клик = выбор ════════ */
+/* The public page loads its data as separate files; the offline copy embeds it. */
+function joinDataParts(parts,count){
+ if(!Array.isArray(parts)||parts.length!==count)return null;
+ const joined={};
+ for(const part of parts)for(const [key,value] of Object.entries(part))
+  if(Object.hasOwn(joined,key))Object.assign(joined[key],value);else joined[key]=value;
+ return joined;
+}
 const DATA = /*__DATA__*/{};
+if(!DATA){
+ const status=document.querySelector('#snapshotStatus');
+ status.hidden=false;status.textContent=t('data_load_error');
+ return;
+}
 /* SNAPSHOT LOADER */
 const INITIAL_SNAPSHOT=DATA.snapshot;
 const SNAPSHOT_INDEX=DATA.history||{snapshots:[{id:DATA.snapshot}],latest:DATA.snapshot,lines:{},countries:[],orgs:{}};
@@ -3059,12 +3079,16 @@ function renderNews(){
   const reader=DATA.readerRoutes?.[source];
   return reader?prefix+"publications/"+reader:link.url;
  }
+ function newsTitle(item){
+  const title=esc(newsText(item,'title'));
+  return DATA.newsPages?.includes(item.id)?`<a href="${esc(prefix+"publications/news-"+LANG+"-"+item.id+".html")}">${title}</a>`:title;
+ }
  let items=DATA.news||[];
  if(S.newsFilter==='related')items=relatedNewsItems().map(row=>row.item);
  else if(S.newsFilter!=='all')items=items.filter(item=>(item.kind==='fleet')===(S.newsFilter==='fleet'));
  $$('#newsFilters button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.newsFilter===S.newsFilter)));
  $('#newsEmpty').hidden=!!items.length;
- $('#newsGrid').innerHTML=items.map(item=>`<article class="news-card${newsImportant(item)?' important':''}${S.newsId===item.id?' news-selected':''}" id="news-${esc(item.id)}" tabindex="-1"><div class="news-meta">${item.pinned?`<span class="news-pin">${esc(t('news_pinned'))}</span>`:''}${newsImportant(item)?`<span class="news-important">${esc(t('news_important'))}</span>`:''}<time datetime="${esc(item.date)}">${esc(newsDate(item.date))}</time><span class="news-tag">${esc(t('news_kind_'+item.kind))}</span></div><h3>${esc(newsText(item,'title'))}</h3>${newsText(item,'body').split(/\n\n+/).map(p=>`<p>${esc(p)}</p>`).join('')}${newsRelations(item).length?`<div class="news-relations">${esc(t('news_related_to'))}: ${esc(newsRelations(item).join(' · '))}</div>`:''}${item.links?.length?`<div class="news-links">${item.links.map(link=>`<a href="${esc(newsLinkUrl(link))}" target="_blank" rel="noopener">${esc(link.label)}</a>`).join('')}</div>`:''}${sourcesHtml(item.evidence)}<div class="news-links"><a data-news-open="${esc(item.id)}" href="${esc(newsHref(item.id))}">${esc(t('news_permalink'))} ↗</a></div>${item.view==='scenarios'?`<div class="actrow"><a class="btn soft" href="${esc(newsHref(item.id,'scenarios'))}">${esc(t('eco_scenarios'))} →</a></div>`:''}${item.view==='ecosystem'?`<div class="actrow"><button class="btn soft" ${item.ecosystem_node?`data-eco-open="${esc(item.ecosystem_node)}"`:"data-eco-news"}>${t('eco_news_link')}</button></div>`:''}${item.view==='wanted'?`<div class="actrow"><button class="btn soft" data-wanted-open>${t('wanted_news_link')}</button></div>`:''}</article>`).join('');
+ $('#newsGrid').innerHTML=items.map(item=>`<article class="news-card${newsImportant(item)?' important':''}${S.newsId===item.id?' news-selected':''}" id="news-${esc(item.id)}" tabindex="-1"><div class="news-meta">${item.pinned?`<span class="news-pin">${esc(t('news_pinned'))}</span>`:''}${newsImportant(item)?`<span class="news-important">${esc(t('news_important'))}</span>`:''}<time datetime="${esc(item.date)}">${esc(newsDate(item.date))}</time><span class="news-tag">${esc(t('news_kind_'+item.kind))}</span></div><h3>${newsTitle(item)}</h3>${newsText(item,'body').split(/\n\n+/).map(p=>`<p>${esc(p)}</p>`).join('')}${newsRelations(item).length?`<div class="news-relations">${esc(t('news_related_to'))}: ${esc(newsRelations(item).join(' · '))}</div>`:''}${item.links?.length?`<div class="news-links">${item.links.map(link=>`<a href="${esc(newsLinkUrl(link))}" target="_blank" rel="noopener">${esc(link.label)}</a>`).join('')}</div>`:''}${sourcesHtml(item.evidence)}<div class="news-links"><a data-news-open="${esc(item.id)}" href="${esc(newsHref(item.id))}">${esc(t('news_permalink'))} ↗</a></div>${item.view==='scenarios'?`<div class="actrow"><a class="btn soft" href="${esc(newsHref(item.id,'scenarios'))}">${esc(t('eco_scenarios'))} →</a></div>`:''}${item.view==='ecosystem'?`<div class="actrow"><button class="btn soft" ${item.ecosystem_node?`data-eco-open="${esc(item.ecosystem_node)}"`:"data-eco-news"}>${t('eco_news_link')}</button></div>`:''}${item.view==='wanted'?`<div class="actrow"><button class="btn soft" data-wanted-open>${t('wanted_news_link')}</button></div>`:''}</article>`).join('');
  renderNewsTicker();
  renderRelatedNews();
 }

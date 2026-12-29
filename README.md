@@ -78,9 +78,14 @@ Confirmed results receive an atlas source, a news entry and credit as requested.
 
 ## Open the atlas
 
-`index.html` is the public entry point. `atlas/tr-atlas.html` is an identical copy.
-Both include their data and map geometry, so the interactive atlas works offline.
+`index.html` is the public entry point. It loads its data from `atlas/data/`, so
+publish that directory with it. `atlas/tr-atlas.html` is the same atlas in one file
+with its data and map geometry included; use it offline.
 Source-document links require the accompanying repository files.
+
+Search crawlers read only the first 2 MB of a page or script. The build keeps the
+public page and each data file below that size and writes the signature lines and
+latest news into the HTML, where they can be read without JavaScript.
 
 ```bash
 python3 -m http.server 8766 --bind 127.0.0.1
@@ -117,9 +122,11 @@ Read [METHOD.md](METHOD.md) for the evidence model and limitations.
 The [HTML disclosure library](publications/index.html) and the [news archive](publications/news-en.html)
 can be read without JavaScript. After editing a disclosure in
 `PUBLIC-DISCLOSURES.md`, `EASY-CWMP-ADVISORY.md` or `ACS-LANDSCAPE.md`,
-regenerate its reading edition and sitemap with `python3 tools/publications.py`
+regenerate its reading edition with `python3 tools/publications.py`
 (using `markdown-it-py==4.0.0` in your environment). Then run the normal atlas
-build below to refresh the news archives and links in both atlas entry points.
+build below to refresh the news archives, sitemap and links in both atlas entry
+points. Disclosures and longer news items also get a page of their own in each
+language; shorter notes stay in the archive.
 
 Use Python 3.10+ and a current Node.js runtime. The builder and Count collector
 use the Python standard library. No Shodan credentials are needed to rebuild or
@@ -133,7 +140,7 @@ python3 tests/test_sync_facts.py
 python3 tests/test_index_comparison.py
 node tests/atlas-audit.mjs index.html
 node tests/atlas-audit.mjs atlas/tr-atlas.html
-node --test tests/map-gestures.mjs tests/network-gestures.mjs tests/network-connections.mjs tests/snapshot-navigation.mjs
+node --test tests/map-gestures.mjs tests/network-gestures.mjs tests/network-connections.mjs tests/snapshot-navigation.mjs tests/public-page.mjs
 python3 tools/audit-publication.py
 ```
 
@@ -152,10 +159,10 @@ with unavailable counts rather than falling back to the whole map.
 
 The build also generates compact measurement files in `atlas/snapshots/`. Publish
 that directory alongside the HTML files. Historical dates load these files from
-the same site; the embedded snapshot still opens offline. News, attribution and
-the documented ACS relationships use the current editorial catalog, with their
-own evidence dates. Switching snapshots changes measured counts and operator
-observations, not the revision of those documents.
+the same site; the latest snapshot in `atlas/tr-atlas.html` still opens offline.
+News, attribution and the documented ACS relationships use the current editorial
+catalog, with their own evidence dates. Switching snapshots changes measured
+counts and operator observations, not the revision of those documents.
 
 ## Collect fresh aggregates
 

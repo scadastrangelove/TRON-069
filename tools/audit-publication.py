@@ -49,8 +49,14 @@ def main():
     for name in ('LICENSE', 'NOTICE'):
         if not (ROOT/name).is_file():
             errors.append(f'Missing {name}')
-    if (ROOT/'index.html').read_bytes() != (ROOT/'atlas/tr-atlas.html').read_bytes():
-        errors.append('Atlas entry points differ')
+    # The entry points differ only in how they receive the same data.
+    shell = [re.sub(r'(?m)^(const DATA = ).*;$|^<script src="atlas/data/[^"]+"></script>\n|^\n(?=<script>$)', r'\1',
+                    (ROOT/name).read_text(encoding='utf-8')) for name in ('index.html', 'atlas/tr-atlas.html')]
+    if shell[0] != shell[1]:
+        errors.append('Atlas entry points differ outside their data')
+    for path in (ROOT/'index.html', *(ROOT/'atlas/data').glob('*')):
+        if path.stat().st_size >= 2_000_000:
+            errors.append(f'Too large for search crawlers: {path.relative_to(ROOT)}')
     print(json.dumps({'markdown_files': len(docs), 'research_findings': len(coverage['findings']),
                       'lines': len(meta), 'queries': len(catalog), 'errors': errors}, indent=2))
     return bool(errors)
